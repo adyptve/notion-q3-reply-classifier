@@ -1,0 +1,14 @@
+{
+  "name": "notion-q3-reply-classifier",
+  "version": "1.0.0",
+  "description": "Classifies 840 Q3 2026 outbound email replies by buying intent via OpenRouter and audits results for downstream account ranking.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "classify": "node src/classify.js",
+    "audit": "node src/audit.js",
+    "all": "node src/classify.js && node src/audit.js"
+  }
+}

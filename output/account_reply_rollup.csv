@@ -1,0 +1,604 @@
+account_id,reply_count,domain_types_seen,highest_intent_label,highest_intent_priority,has_dnc_opt_out,latest_reply_date,all_labels
+ACC-10002,2,company,Active Evaluation,2,false,2026-09-20,Active Evaluation
+ACC-10003,1,k12_school,Active Evaluation,2,false,2026-07-25,Active Evaluation
+ACC-10007,4,company;university,Active Evaluation,2,false,2026-09-12,Active Evaluation; Timing / Not Now; Out of Office / Auto-Reply
+ACC-10010,2,company;k12_school,Not Interested / Competitor,5,false,2026-09-24,Out of Office / Auto-Reply; Not Interested / Competitor
+ACC-10012,1,company,Ready to Buy,1,false,2026-08-05,Ready to Buy
+ACC-10016,1,personal,Unsubscribe / Do Not Contact,7,true,2026-07-13,Unsubscribe / Do Not Contact
+ACC-10017,1,university,Wrong Person / Referral,3,false,2026-09-14,Wrong Person / Referral
+ACC-10018,1,company,Active Evaluation,2,false,2026-07-12,Active Evaluation
+ACC-10019,2,company,Active Evaluation,2,true,2026-08-30,Active Evaluation; Unsubscribe / Do Not Contact
+ACC-10020,2,k12_school;university,Timing / Not Now,4,false,2026-08-07,Not Interested / Competitor; Timing / Not Now
+ACC-10022,1,company,Active Evaluation,2,false,2026-07-26,Active Evaluation
+ACC-10023,1,company,Active Evaluation,2,false,2026-08-20,Active Evaluation
+ACC-10025,1,university,Timing / Not Now,4,false,2026-07-24,Timing / Not Now
+ACC-10027,2,company;university,Active Evaluation,2,false,2026-09-21,Active Evaluation
+ACC-10028,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-07,Unsubscribe / Do Not Contact
+ACC-10030,1,university,Active Evaluation,2,false,2026-07-31,Active Evaluation
+ACC-10034,1,company,Wrong Person / Referral,3,false,2026-09-29,Wrong Person / Referral
+ACC-10036,1,k12_school,Active Evaluation,2,false,2026-08-08,Active Evaluation
+ACC-10039,1,personal,Unsubscribe / Do Not Contact,7,true,2026-08-12,Unsubscribe / Do Not Contact
+ACC-10040,1,company,Active Evaluation,2,false,2026-08-02,Active Evaluation
+ACC-10041,1,company,Active Evaluation,2,false,2026-08-04,Active Evaluation
+ACC-10042,1,company,Active Evaluation,2,false,2026-08-23,Active Evaluation
+ACC-10044,2,company;k12_school,Ready to Buy,1,false,2026-08-11,Ready to Buy; Student / Education Inquiry
+ACC-10046,1,university,Not Interested / Competitor,5,false,2026-08-30,Not Interested / Competitor
+ACC-10047,5,company;k12_school;university,Active Evaluation,2,false,2026-09-22,Timing / Not Now; Wrong Person / Referral; Active Evaluation; Out of Office / Auto-Reply
+ACC-10049,1,company,Active Evaluation,2,false,2026-07-01,Active Evaluation
+ACC-10050,1,personal,Timing / Not Now,4,false,2026-09-22,Timing / Not Now
+ACC-10052,1,university,Active Evaluation,2,false,2026-08-10,Active Evaluation
+ACC-10053,1,personal,Not Interested / Competitor,5,false,2026-08-03,Not Interested / Competitor
+ACC-10054,1,company,Active Evaluation,2,false,2026-08-08,Active Evaluation
+ACC-10056,1,company,Timing / Not Now,4,false,2026-09-13,Timing / Not Now
+ACC-10058,3,company;university,Active Evaluation,2,true,2026-09-06,Active Evaluation; Timing / Not Now; Unsubscribe / Do Not Contact
+ACC-10059,2,personal;university,Active Evaluation,2,false,2026-08-16,Timing / Not Now; Active Evaluation
+ACC-10060,1,company,Wrong Person / Referral,3,false,2026-09-07,Wrong Person / Referral
+ACC-10064,1,company,Wrong Person / Referral,3,false,2026-07-29,Wrong Person / Referral
+ACC-10066,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-06,Unsubscribe / Do Not Contact
+ACC-10067,1,personal,Not Interested / Competitor,5,false,2026-09-12,Not Interested / Competitor
+ACC-10071,1,company,Active Evaluation,2,false,2026-08-17,Active Evaluation
+ACC-10072,1,personal,Timing / Not Now,4,false,2026-08-04,Timing / Not Now
+ACC-10076,2,company;university,Student / Education Inquiry,6,true,2026-07-21,Student / Education Inquiry; Unsubscribe / Do Not Contact
+ACC-10078,2,company,Active Evaluation,2,false,2026-07-02,Active Evaluation; Timing / Not Now
+ACC-10081,1,personal,Timing / Not Now,4,false,2026-07-27,Timing / Not Now
+ACC-10083,1,company,Ready to Buy,1,false,2026-08-08,Ready to Buy
+ACC-10085,1,company,Timing / Not Now,4,false,2026-07-21,Timing / Not Now
+ACC-10086,1,k12_school,Wrong Person / Referral,3,false,2026-07-03,Wrong Person / Referral
+ACC-10089,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-11,Unsubscribe / Do Not Contact
+ACC-10090,1,company,Timing / Not Now,4,false,2026-09-22,Timing / Not Now
+ACC-10091,1,university,Student / Education Inquiry,6,false,2026-08-08,Student / Education Inquiry
+ACC-10092,2,company;university,Timing / Not Now,4,false,2026-09-17,Timing / Not Now
+ACC-10093,1,company,Wrong Person / Referral,3,false,2026-07-09,Wrong Person / Referral
+ACC-10094,1,personal,Active Evaluation,2,false,2026-09-10,Active Evaluation
+ACC-10099,1,company,Active Evaluation,2,false,2026-09-06,Active Evaluation
+ACC-10101,1,k12_school,Active Evaluation,2,false,2026-09-18,Active Evaluation
+ACC-10103,1,personal,Out of Office / Auto-Reply,8,false,2026-08-02,Out of Office / Auto-Reply
+ACC-10104,3,company;k12_school;university,Active Evaluation,2,false,2026-09-11,Active Evaluation; Timing / Not Now
+ACC-10107,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-11,Unsubscribe / Do Not Contact
+ACC-10108,1,company,Wrong Person / Referral,3,false,2026-08-21,Wrong Person / Referral
+ACC-10110,1,company,Active Evaluation,2,false,2026-09-20,Active Evaluation
+ACC-10111,1,university,Timing / Not Now,4,false,2026-07-26,Timing / Not Now
+ACC-10113,1,university,Active Evaluation,2,false,2026-07-06,Active Evaluation
+ACC-10115,1,company,Wrong Person / Referral,3,false,2026-09-09,Wrong Person / Referral
+ACC-10117,3,company;personal,Active Evaluation,2,false,2026-08-26,Out of Office / Auto-Reply; Timing / Not Now; Active Evaluation
+ACC-10118,1,company,Ready to Buy,1,false,2026-09-22,Ready to Buy
+ACC-10119,2,university,Wrong Person / Referral,3,false,2026-09-17,Timing / Not Now; Wrong Person / Referral
+ACC-10121,1,company,Wrong Person / Referral,3,false,2026-09-15,Wrong Person / Referral
+ACC-10122,1,company,Not Interested / Competitor,5,false,2026-07-22,Not Interested / Competitor
+ACC-10123,3,company,Ready to Buy,1,false,2026-09-22,Active Evaluation; Ready to Buy
+ACC-10125,2,company;university,Unsubscribe / Do Not Contact,7,true,2026-07-12,Unsubscribe / Do Not Contact
+ACC-10126,2,company;university,Active Evaluation,2,false,2026-08-03,Active Evaluation; Wrong Person / Referral
+ACC-10127,2,company,Ready to Buy,1,false,2026-08-29,Out of Office / Auto-Reply; Ready to Buy
+ACC-10128,1,company,Wrong Person / Referral,3,false,2026-09-29,Wrong Person / Referral
+ACC-10134,1,company,Ready to Buy,1,false,2026-09-18,Ready to Buy
+ACC-10139,2,company;personal,Timing / Not Now,4,false,2026-09-21,Timing / Not Now; Out of Office / Auto-Reply
+ACC-10141,1,company,Timing / Not Now,4,false,2026-07-10,Timing / Not Now
+ACC-10143,1,company,Out of Office / Auto-Reply,8,false,2026-09-15,Out of Office / Auto-Reply
+ACC-10144,1,personal,Out of Office / Auto-Reply,8,false,2026-08-20,Out of Office / Auto-Reply
+ACC-10146,2,company;university,Active Evaluation,2,true,2026-07-20,Active Evaluation; Unsubscribe / Do Not Contact
+ACC-10150,1,company,Timing / Not Now,4,false,2026-07-05,Timing / Not Now
+ACC-10151,1,company,Not Interested / Competitor,5,false,2026-07-26,Not Interested / Competitor
+ACC-10152,1,personal,Out of Office / Auto-Reply,8,false,2026-09-17,Out of Office / Auto-Reply
+ACC-10153,1,company,Ready to Buy,1,false,2026-07-14,Ready to Buy
+ACC-10155,2,company;personal,Not Interested / Competitor,5,true,2026-08-02,Not Interested / Competitor; Unsubscribe / Do Not Contact
+ACC-10156,1,company,Ready to Buy,1,false,2026-07-15,Ready to Buy
+ACC-10158,1,company,Active Evaluation,2,false,2026-09-25,Active Evaluation
+ACC-10160,1,company,Active Evaluation,2,false,2026-09-05,Active Evaluation
+ACC-10163,1,university,Active Evaluation,2,false,2026-08-01,Active Evaluation
+ACC-10164,3,company,Active Evaluation,2,false,2026-09-15,Not Interested / Competitor; Active Evaluation
+ACC-10165,1,company,Not Interested / Competitor,5,false,2026-08-15,Not Interested / Competitor
+ACC-10166,2,company;university,Active Evaluation,2,false,2026-09-20,Active Evaluation; Timing / Not Now
+ACC-10168,1,company,Ready to Buy,1,false,2026-07-06,Ready to Buy
+ACC-10169,1,personal,Timing / Not Now,4,false,2026-07-25,Timing / Not Now
+ACC-10170,1,company,Timing / Not Now,4,false,2026-08-20,Timing / Not Now
+ACC-10177,2,company,Not Interested / Competitor,5,true,2026-07-30,Not Interested / Competitor; Unsubscribe / Do Not Contact
+ACC-10180,1,company,Ready to Buy,1,false,2026-09-09,Ready to Buy
+ACC-10181,1,company,Not Interested / Competitor,5,false,2026-07-14,Not Interested / Competitor
+ACC-10191,1,company,Ready to Buy,1,false,2026-08-08,Ready to Buy
+ACC-10192,1,company,Active Evaluation,2,false,2026-07-12,Active Evaluation
+ACC-10193,1,personal,Not Interested / Competitor,5,false,2026-08-19,Not Interested / Competitor
+ACC-10194,1,personal,Active Evaluation,2,false,2026-07-26,Active Evaluation
+ACC-10195,1,company,Ready to Buy,1,false,2026-08-16,Ready to Buy
+ACC-10197,1,company,Active Evaluation,2,false,2026-07-19,Active Evaluation
+ACC-10198,1,personal,Out of Office / Auto-Reply,8,false,2026-08-15,Out of Office / Auto-Reply
+ACC-10199,1,university,Out of Office / Auto-Reply,8,false,2026-09-09,Out of Office / Auto-Reply
+ACC-10200,1,company,Active Evaluation,2,false,2026-09-10,Active Evaluation
+ACC-10201,1,company,Wrong Person / Referral,3,false,2026-07-01,Wrong Person / Referral
+ACC-10202,1,company,Timing / Not Now,4,false,2026-07-02,Timing / Not Now
+ACC-10203,1,company,Active Evaluation,2,false,2026-09-10,Active Evaluation
+ACC-10204,2,company;university,Timing / Not Now,4,false,2026-07-28,Timing / Not Now; Student / Education Inquiry
+ACC-10207,1,university,Not Interested / Competitor,5,false,2026-09-02,Not Interested / Competitor
+ACC-10208,1,k12_school,Timing / Not Now,4,false,2026-09-12,Timing / Not Now
+ACC-10209,2,company,Timing / Not Now,4,true,2026-08-05,Unsubscribe / Do Not Contact; Timing / Not Now
+ACC-10211,1,personal,Active Evaluation,2,false,2026-08-28,Active Evaluation
+ACC-10215,1,k12_school,Active Evaluation,2,false,2026-08-31,Active Evaluation
+ACC-10216,2,company,Timing / Not Now,4,true,2026-08-02,Timing / Not Now; Unsubscribe / Do Not Contact
+ACC-10218,1,company,Wrong Person / Referral,3,false,2026-07-07,Wrong Person / Referral
+ACC-10219,1,company,Active Evaluation,2,false,2026-08-19,Active Evaluation
+ACC-10220,1,company,Not Interested / Competitor,5,false,2026-08-24,Not Interested / Competitor
+ACC-10221,1,company,Timing / Not Now,4,false,2026-09-15,Timing / Not Now
+ACC-10223,2,company,Timing / Not Now,4,true,2026-09-29,Unsubscribe / Do Not Contact; Timing / Not Now
+ACC-10224,1,university,Not Interested / Competitor,5,false,2026-09-19,Not Interested / Competitor
+ACC-10225,1,company,Timing / Not Now,4,false,2026-09-27,Timing / Not Now
+ACC-10226,2,company,Wrong Person / Referral,3,false,2026-09-26,Wrong Person / Referral
+ACC-10229,2,company;k12_school,Wrong Person / Referral,3,false,2026-09-30,Out of Office / Auto-Reply; Wrong Person / Referral
+ACC-10230,1,university,Student / Education Inquiry,6,false,2026-07-26,Student / Education Inquiry
+ACC-10232,1,company,Active Evaluation,2,false,2026-08-02,Active Evaluation
+ACC-10235,3,company;university,Active Evaluation,2,false,2026-08-15,Active Evaluation; Out of Office / Auto-Reply
+ACC-10237,1,company,Timing / Not Now,4,false,2026-07-17,Timing / Not Now
+ACC-10238,2,company,Ready to Buy,1,false,2026-09-11,Ready to Buy; Not Interested / Competitor
+ACC-10239,1,company,Ready to Buy,1,false,2026-09-12,Ready to Buy
+ACC-10240,1,personal,Not Interested / Competitor,5,false,2026-08-16,Not Interested / Competitor
+ACC-10243,1,company,Active Evaluation,2,false,2026-08-12,Active Evaluation
+ACC-10249,1,personal,Active Evaluation,2,false,2026-08-08,Active Evaluation
+ACC-10253,1,company,Ready to Buy,1,false,2026-07-20,Ready to Buy
+ACC-10258,1,company,Not Interested / Competitor,5,false,2026-08-30,Not Interested / Competitor
+ACC-10259,1,company,Active Evaluation,2,false,2026-07-11,Active Evaluation
+ACC-10260,1,company,Timing / Not Now,4,false,2026-09-13,Timing / Not Now
+ACC-10261,2,company;university,Active Evaluation,2,false,2026-09-10,Active Evaluation; Timing / Not Now
+ACC-10262,1,company,Wrong Person / Referral,3,false,2026-09-03,Wrong Person / Referral
+ACC-10263,1,company,Active Evaluation,2,false,2026-09-23,Active Evaluation
+ACC-10265,1,company,Ready to Buy,1,false,2026-08-30,Ready to Buy
+ACC-10267,1,university,Out of Office / Auto-Reply,8,false,2026-07-07,Out of Office / Auto-Reply
+ACC-10270,1,university,Timing / Not Now,4,false,2026-09-11,Timing / Not Now
+ACC-10273,1,company,Active Evaluation,2,false,2026-07-12,Active Evaluation
+ACC-10277,1,company,Timing / Not Now,4,false,2026-08-13,Timing / Not Now
+ACC-10278,1,company,Wrong Person / Referral,3,false,2026-08-27,Wrong Person / Referral
+ACC-10280,2,company;personal,Active Evaluation,2,false,2026-09-13,Wrong Person / Referral; Active Evaluation
+ACC-10281,1,company,Not Interested / Competitor,5,false,2026-07-05,Not Interested / Competitor
+ACC-10283,2,company;university,Wrong Person / Referral,3,false,2026-09-27,Out of Office / Auto-Reply; Wrong Person / Referral
+ACC-10284,1,company,Timing / Not Now,4,false,2026-09-05,Timing / Not Now
+ACC-10286,1,company,Wrong Person / Referral,3,false,2026-09-26,Wrong Person / Referral
+ACC-10287,3,company;university,Active Evaluation,2,false,2026-08-06,Wrong Person / Referral; Active Evaluation; Student / Education Inquiry
+ACC-10290,1,company,Active Evaluation,2,false,2026-07-20,Active Evaluation
+ACC-10291,2,company,Not Interested / Competitor,5,true,2026-09-22,Unsubscribe / Do Not Contact; Not Interested / Competitor
+ACC-10292,2,company,Ready to Buy,1,false,2026-09-25,Ready to Buy; Timing / Not Now
+ACC-10293,2,company;personal,Active Evaluation,2,false,2026-09-17,Active Evaluation; Wrong Person / Referral
+ACC-10294,1,company,Timing / Not Now,4,false,2026-09-15,Timing / Not Now
+ACC-10296,1,personal,Unsubscribe / Do Not Contact,7,true,2026-09-14,Unsubscribe / Do Not Contact
+ACC-10297,1,company,Active Evaluation,2,false,2026-07-14,Active Evaluation
+ACC-10298,2,company;university,Active Evaluation,2,true,2026-09-08,Active Evaluation; Unsubscribe / Do Not Contact
+ACC-10299,1,company,Timing / Not Now,4,false,2026-07-23,Timing / Not Now
+ACC-10301,1,company,Timing / Not Now,4,false,2026-08-29,Timing / Not Now
+ACC-10307,1,university,Out of Office / Auto-Reply,8,false,2026-09-17,Out of Office / Auto-Reply
+ACC-10309,1,company,Active Evaluation,2,false,2026-07-26,Active Evaluation
+ACC-10312,1,company,Wrong Person / Referral,3,false,2026-07-05,Wrong Person / Referral
+ACC-10315,1,university,Student / Education Inquiry,6,false,2026-09-04,Student / Education Inquiry
+ACC-10318,1,university,Timing / Not Now,4,false,2026-09-01,Timing / Not Now
+ACC-10321,1,university,Timing / Not Now,4,false,2026-07-21,Timing / Not Now
+ACC-10322,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-09,Unsubscribe / Do Not Contact
+ACC-10324,4,company;personal;university,Active Evaluation,2,false,2026-09-22,Timing / Not Now; Active Evaluation
+ACC-10325,2,personal;university,Active Evaluation,2,false,2026-07-21,Timing / Not Now; Active Evaluation
+ACC-10327,1,university,Timing / Not Now,4,false,2026-09-30,Timing / Not Now
+ACC-10329,1,company,Not Interested / Competitor,5,false,2026-09-16,Not Interested / Competitor
+ACC-10331,1,company,Wrong Person / Referral,3,false,2026-07-14,Wrong Person / Referral
+ACC-10332,1,personal,Not Interested / Competitor,5,false,2026-07-19,Not Interested / Competitor
+ACC-10333,1,university,Timing / Not Now,4,false,2026-08-01,Timing / Not Now
+ACC-10334,2,company;university,Timing / Not Now,4,false,2026-09-27,Timing / Not Now; Student / Education Inquiry
+ACC-10335,4,company;personal,Ready to Buy,1,true,2026-09-15,Ready to Buy; Unsubscribe / Do Not Contact; Timing / Not Now; Not Interested / Competitor
+ACC-10340,1,k12_school,Timing / Not Now,4,false,2026-09-29,Timing / Not Now
+ACC-10342,2,company;k12_school,Timing / Not Now,4,false,2026-09-14,Out of Office / Auto-Reply; Timing / Not Now
+ACC-10343,2,personal,Out of Office / Auto-Reply,8,false,2026-07-13,Out of Office / Auto-Reply
+ACC-10345,1,company,Not Interested / Competitor,5,false,2026-07-23,Not Interested / Competitor
+ACC-10349,3,company;personal,Wrong Person / Referral,3,true,2026-09-19,Timing / Not Now; Unsubscribe / Do Not Contact; Wrong Person / Referral
+ACC-10350,2,company;university,Wrong Person / Referral,3,false,2026-09-18,Wrong Person / Referral; Not Interested / Competitor
+ACC-10352,1,university,Timing / Not Now,4,false,2026-08-11,Timing / Not Now
+ACC-10353,1,company,Active Evaluation,2,false,2026-07-08,Active Evaluation
+ACC-10354,2,company;personal,Active Evaluation,2,true,2026-09-21,Active Evaluation; Unsubscribe / Do Not Contact
+ACC-10355,1,personal,Not Interested / Competitor,5,false,2026-08-04,Not Interested / Competitor
+ACC-10357,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-17,Unsubscribe / Do Not Contact
+ACC-10361,1,personal,Ready to Buy,1,false,2026-08-29,Ready to Buy
+ACC-10362,3,company;personal,Wrong Person / Referral,3,true,2026-09-20,Wrong Person / Referral; Unsubscribe / Do Not Contact; Out of Office / Auto-Reply
+ACC-10369,1,university,Unsubscribe / Do Not Contact,7,true,2026-08-13,Unsubscribe / Do Not Contact
+ACC-10370,2,company,Active Evaluation,2,false,2026-08-31,Active Evaluation
+ACC-10373,2,company;k12_school,Ready to Buy,1,false,2026-08-30,Timing / Not Now; Ready to Buy
+ACC-10374,1,personal,Not Interested / Competitor,5,false,2026-07-10,Not Interested / Competitor
+ACC-10375,1,company,Out of Office / Auto-Reply,8,false,2026-09-20,Out of Office / Auto-Reply
+ACC-10377,1,company,Not Interested / Competitor,5,false,2026-08-04,Not Interested / Competitor
+ACC-10378,1,company,Out of Office / Auto-Reply,8,false,2026-09-24,Out of Office / Auto-Reply
+ACC-10379,1,university,Timing / Not Now,4,false,2026-07-19,Timing / Not Now
+ACC-10380,3,company;personal,Active Evaluation,2,true,2026-08-28,Unsubscribe / Do Not Contact; Wrong Person / Referral; Active Evaluation
+ACC-10381,3,company,Ready to Buy,1,true,2026-09-21,Active Evaluation; Unsubscribe / Do Not Contact; Ready to Buy
+ACC-10382,2,company;university,Timing / Not Now,4,false,2026-07-15,Out of Office / Auto-Reply; Timing / Not Now
+ACC-10384,1,company,Out of Office / Auto-Reply,8,false,2026-07-04,Out of Office / Auto-Reply
+ACC-10392,1,personal,Not Interested / Competitor,5,false,2026-08-17,Not Interested / Competitor
+ACC-10394,1,university,Timing / Not Now,4,false,2026-08-27,Timing / Not Now
+ACC-10395,1,company,Unsubscribe / Do Not Contact,7,true,2026-08-06,Unsubscribe / Do Not Contact
+ACC-10396,2,company;personal,Active Evaluation,2,false,2026-09-22,Active Evaluation; Wrong Person / Referral
+ACC-10397,1,personal,Wrong Person / Referral,3,false,2026-07-13,Wrong Person / Referral
+ACC-10401,1,company,Not Interested / Competitor,5,false,2026-07-03,Not Interested / Competitor
+ACC-10402,1,k12_school,Out of Office / Auto-Reply,8,false,2026-08-24,Out of Office / Auto-Reply
+ACC-10406,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-29,Unsubscribe / Do Not Contact
+ACC-10408,2,company,Wrong Person / Referral,3,false,2026-08-28,Timing / Not Now; Wrong Person / Referral
+ACC-10409,1,k12_school,Active Evaluation,2,false,2026-08-18,Active Evaluation
+ACC-10411,1,company,Wrong Person / Referral,3,false,2026-07-18,Wrong Person / Referral
+ACC-10413,2,company;k12_school,Timing / Not Now,4,false,2026-09-02,Timing / Not Now
+ACC-10419,1,university,Not Interested / Competitor,5,false,2026-07-26,Not Interested / Competitor
+ACC-10420,2,company;university,Timing / Not Now,4,true,2026-08-21,Unsubscribe / Do Not Contact; Timing / Not Now
+ACC-10429,1,personal,Out of Office / Auto-Reply,8,false,2026-09-15,Out of Office / Auto-Reply
+ACC-10430,2,company;personal,Active Evaluation,2,false,2026-08-27,Active Evaluation; Timing / Not Now
+ACC-10431,2,company;university,Timing / Not Now,4,false,2026-08-26,Timing / Not Now
+ACC-10432,1,company,Wrong Person / Referral,3,false,2026-07-01,Wrong Person / Referral
+ACC-10433,1,university,Active Evaluation,2,false,2026-08-08,Active Evaluation
+ACC-10434,2,company,Ready to Buy,1,false,2026-08-24,Active Evaluation; Ready to Buy
+ACC-10435,2,personal,Active Evaluation,2,false,2026-09-14,Wrong Person / Referral; Active Evaluation
+ACC-10443,2,company;k12_school,Active Evaluation,2,false,2026-09-28,Active Evaluation; Timing / Not Now
+ACC-10444,2,company;university,Timing / Not Now,4,false,2026-09-27,Timing / Not Now
+ACC-10445,1,university,Out of Office / Auto-Reply,8,false,2026-09-18,Out of Office / Auto-Reply
+ACC-10447,1,company,Active Evaluation,2,false,2026-07-04,Active Evaluation
+ACC-10448,1,personal,Not Interested / Competitor,5,false,2026-09-13,Not Interested / Competitor
+ACC-10449,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-24,Unsubscribe / Do Not Contact
+ACC-10451,1,university,Unsubscribe / Do Not Contact,7,true,2026-07-01,Unsubscribe / Do Not Contact
+ACC-10454,1,k12_school,Unsubscribe / Do Not Contact,7,true,2026-09-24,Unsubscribe / Do Not Contact
+ACC-10457,1,university,Out of Office / Auto-Reply,8,false,2026-09-25,Out of Office / Auto-Reply
+ACC-10458,1,company,Timing / Not Now,4,false,2026-08-28,Timing / Not Now
+ACC-10459,1,company,Active Evaluation,2,false,2026-08-15,Active Evaluation
+ACC-10461,3,company;university,Ready to Buy,1,true,2026-09-22,Unsubscribe / Do Not Contact; Ready to Buy; Active Evaluation
+ACC-10462,2,company,Active Evaluation,2,false,2026-09-23,Active Evaluation; Timing / Not Now
+ACC-10463,1,k12_school,Wrong Person / Referral,3,false,2026-09-29,Wrong Person / Referral
+ACC-10467,2,company,Timing / Not Now,4,false,2026-08-26,Timing / Not Now; Not Interested / Competitor
+ACC-10469,1,university,Wrong Person / Referral,3,false,2026-07-29,Wrong Person / Referral
+ACC-10472,3,company;university,Active Evaluation,2,false,2026-09-08,Student / Education Inquiry; Active Evaluation; Out of Office / Auto-Reply
+ACC-10474,1,university,Unsubscribe / Do Not Contact,7,true,2026-07-27,Unsubscribe / Do Not Contact
+ACC-10476,1,company,Timing / Not Now,4,false,2026-07-18,Timing / Not Now
+ACC-10479,1,university,Wrong Person / Referral,3,false,2026-09-03,Wrong Person / Referral
+ACC-10482,1,university,Timing / Not Now,4,false,2026-08-26,Timing / Not Now
+ACC-10483,1,company,Timing / Not Now,4,false,2026-07-26,Timing / Not Now
+ACC-10486,3,company,Wrong Person / Referral,3,false,2026-09-30,Wrong Person / Referral; Out of Office / Auto-Reply; Timing / Not Now
+ACC-10487,1,company,Active Evaluation,2,false,2026-07-08,Active Evaluation
+ACC-10488,2,k12_school;university,Wrong Person / Referral,3,false,2026-07-27,Wrong Person / Referral; Not Interested / Competitor
+ACC-10491,1,personal,Timing / Not Now,4,false,2026-07-12,Timing / Not Now
+ACC-10492,2,company,Out of Office / Auto-Reply,8,false,2026-09-11,Out of Office / Auto-Reply
+ACC-10493,2,university,Active Evaluation,2,false,2026-08-25,Active Evaluation; Timing / Not Now
+ACC-10495,2,company,Ready to Buy,1,false,2026-08-23,Ready to Buy
+ACC-10497,2,company;k12_school,Timing / Not Now,4,false,2026-09-24,Timing / Not Now
+ACC-10499,1,company,Wrong Person / Referral,3,false,2026-07-30,Wrong Person / Referral
+ACC-10500,2,personal;university,Timing / Not Now,4,false,2026-09-17,Student / Education Inquiry; Timing / Not Now
+ACC-10501,1,company,Timing / Not Now,4,false,2026-07-11,Timing / Not Now
+ACC-10503,1,company,Wrong Person / Referral,3,false,2026-07-16,Wrong Person / Referral
+ACC-10506,2,company;personal,Timing / Not Now,4,true,2026-08-13,Timing / Not Now; Unsubscribe / Do Not Contact
+ACC-10508,1,company,Active Evaluation,2,false,2026-08-22,Active Evaluation
+ACC-10510,2,company,Active Evaluation,2,false,2026-09-05,Out of Office / Auto-Reply; Active Evaluation
+ACC-10511,2,company;personal,Ready to Buy,1,true,2026-08-30,Unsubscribe / Do Not Contact; Ready to Buy
+ACC-10513,1,university,Active Evaluation,2,false,2026-08-18,Active Evaluation
+ACC-10521,2,company,Timing / Not Now,4,false,2026-09-29,Not Interested / Competitor; Timing / Not Now
+ACC-10522,1,university,Timing / Not Now,4,false,2026-07-13,Timing / Not Now
+ACC-10523,2,company,Ready to Buy,1,false,2026-09-16,Ready to Buy; Timing / Not Now
+ACC-10525,1,company,Ready to Buy,1,false,2026-09-17,Ready to Buy
+ACC-10528,2,company,Timing / Not Now,4,false,2026-09-23,Timing / Not Now
+ACC-10529,2,k12_school;university,Wrong Person / Referral,3,false,2026-09-22,Wrong Person / Referral; Timing / Not Now
+ACC-10530,2,k12_school;personal,Active Evaluation,2,false,2026-09-29,Timing / Not Now; Active Evaluation
+ACC-10531,1,personal,Wrong Person / Referral,3,false,2026-08-20,Wrong Person / Referral
+ACC-10535,2,personal;university,Timing / Not Now,4,false,2026-08-20,Timing / Not Now; Student / Education Inquiry
+ACC-10538,1,personal,Out of Office / Auto-Reply,8,false,2026-08-07,Out of Office / Auto-Reply
+ACC-10539,1,company,Active Evaluation,2,false,2026-09-21,Active Evaluation
+ACC-10541,1,company,Active Evaluation,2,false,2026-08-15,Active Evaluation
+ACC-10542,1,company,Active Evaluation,2,false,2026-07-28,Active Evaluation
+ACC-10546,1,company,Wrong Person / Referral,3,false,2026-07-26,Wrong Person / Referral
+ACC-10549,1,company,Active Evaluation,2,false,2026-09-02,Active Evaluation
+ACC-10550,1,university,Unsubscribe / Do Not Contact,7,true,2026-08-06,Unsubscribe / Do Not Contact
+ACC-10551,2,company,Wrong Person / Referral,3,false,2026-09-28,Timing / Not Now; Wrong Person / Referral
+ACC-10553,1,company,Active Evaluation,2,false,2026-07-19,Active Evaluation
+ACC-10555,1,company,Not Interested / Competitor,5,false,2026-09-29,Not Interested / Competitor
+ACC-10557,1,company,Active Evaluation,2,false,2026-07-19,Active Evaluation
+ACC-10558,1,personal,Unsubscribe / Do Not Contact,7,true,2026-09-03,Unsubscribe / Do Not Contact
+ACC-10559,3,company,Ready to Buy,1,false,2026-09-23,Wrong Person / Referral; Ready to Buy; Active Evaluation
+ACC-10561,1,company,Ready to Buy,1,false,2026-08-10,Ready to Buy
+ACC-10562,1,company,Timing / Not Now,4,false,2026-08-10,Timing / Not Now
+ACC-10570,1,university,Active Evaluation,2,false,2026-07-24,Active Evaluation
+ACC-10573,1,company,Wrong Person / Referral,3,false,2026-09-29,Wrong Person / Referral
+ACC-10574,1,company,Timing / Not Now,4,false,2026-08-09,Timing / Not Now
+ACC-10576,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-27,Unsubscribe / Do Not Contact
+ACC-10577,1,company,Ready to Buy,1,false,2026-08-27,Ready to Buy
+ACC-10578,1,company,Active Evaluation,2,false,2026-07-23,Active Evaluation
+ACC-10579,1,company,Active Evaluation,2,false,2026-09-04,Active Evaluation
+ACC-10580,1,company,Wrong Person / Referral,3,false,2026-09-28,Wrong Person / Referral
+ACC-10582,3,company;university,Active Evaluation,2,true,2026-09-25,Unsubscribe / Do Not Contact; Active Evaluation
+ACC-10583,2,company,Wrong Person / Referral,3,false,2026-08-26,Wrong Person / Referral; Timing / Not Now
+ACC-10584,3,company;personal,Wrong Person / Referral,3,false,2026-09-25,Not Interested / Competitor; Wrong Person / Referral
+ACC-10587,1,company,Active Evaluation,2,false,2026-08-22,Active Evaluation
+ACC-10589,1,k12_school,Timing / Not Now,4,false,2026-08-06,Timing / Not Now
+ACC-10591,1,k12_school,Timing / Not Now,4,false,2026-07-05,Timing / Not Now
+ACC-10592,2,company;personal,Timing / Not Now,4,true,2026-09-29,Timing / Not Now; Unsubscribe / Do Not Contact
+ACC-10593,2,company;university,Active Evaluation,2,false,2026-09-06,Wrong Person / Referral; Active Evaluation
+ACC-10594,1,company,Wrong Person / Referral,3,false,2026-09-13,Wrong Person / Referral
+ACC-10597,1,company,Active Evaluation,2,false,2026-09-29,Active Evaluation
+ACC-10600,1,company,Active Evaluation,2,false,2026-08-21,Active Evaluation
+ACC-10603,2,company;university,Not Interested / Competitor,5,true,2026-07-27,Not Interested / Competitor; Unsubscribe / Do Not Contact
+ACC-10604,1,company,Wrong Person / Referral,3,false,2026-07-30,Wrong Person / Referral
+ACC-10607,1,personal,Timing / Not Now,4,false,2026-09-30,Timing / Not Now
+ACC-10615,1,company,Active Evaluation,2,false,2026-09-26,Active Evaluation
+ACC-10618,1,personal,Timing / Not Now,4,false,2026-08-05,Timing / Not Now
+ACC-10619,2,company;university,Ready to Buy,1,true,2026-08-14,Ready to Buy; Unsubscribe / Do Not Contact
+ACC-10620,2,company;university,Wrong Person / Referral,3,false,2026-09-19,Timing / Not Now; Wrong Person / Referral
+ACC-10624,1,university,Unsubscribe / Do Not Contact,7,true,2026-08-08,Unsubscribe / Do Not Contact
+ACC-10625,1,university,Timing / Not Now,4,false,2026-07-21,Timing / Not Now
+ACC-10626,1,university,Timing / Not Now,4,false,2026-09-19,Timing / Not Now
+ACC-10629,1,company,Active Evaluation,2,false,2026-09-06,Active Evaluation
+ACC-10630,1,personal,Out of Office / Auto-Reply,8,false,2026-09-19,Out of Office / Auto-Reply
+ACC-10631,1,k12_school,Student / Education Inquiry,6,false,2026-08-05,Student / Education Inquiry
+ACC-10635,2,university,Active Evaluation,2,false,2026-08-22,Not Interested / Competitor; Active Evaluation
+ACC-10636,1,company,Timing / Not Now,4,false,2026-08-02,Timing / Not Now
+ACC-10637,1,company,Active Evaluation,2,false,2026-09-04,Active Evaluation
+ACC-10638,1,company,Timing / Not Now,4,false,2026-07-07,Timing / Not Now
+ACC-10639,1,company,Timing / Not Now,4,false,2026-09-19,Timing / Not Now
+ACC-10640,2,company,Timing / Not Now,4,false,2026-09-15,Out of Office / Auto-Reply; Timing / Not Now
+ACC-10641,1,company,Wrong Person / Referral,3,false,2026-07-28,Wrong Person / Referral
+ACC-10642,2,company;personal,Timing / Not Now,4,false,2026-07-26,Out of Office / Auto-Reply; Timing / Not Now
+ACC-10646,3,company;personal;university,Timing / Not Now,4,true,2026-09-18,Unsubscribe / Do Not Contact; Not Interested / Competitor; Timing / Not Now
+ACC-10649,1,company,Active Evaluation,2,false,2026-09-28,Active Evaluation
+ACC-10650,1,company,Active Evaluation,2,false,2026-07-14,Active Evaluation
+ACC-10652,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-11,Unsubscribe / Do Not Contact
+ACC-10654,2,company;personal,Wrong Person / Referral,3,true,2026-08-16,Unsubscribe / Do Not Contact; Wrong Person / Referral
+ACC-10657,2,company;personal,Wrong Person / Referral,3,false,2026-08-19,Not Interested / Competitor; Wrong Person / Referral
+ACC-10659,1,company,Timing / Not Now,4,false,2026-09-13,Timing / Not Now
+ACC-10661,1,company,Active Evaluation,2,false,2026-09-20,Active Evaluation
+ACC-10664,2,company;personal,Not Interested / Competitor,5,true,2026-08-29,Not Interested / Competitor; Unsubscribe / Do Not Contact
+ACC-10669,1,university,Out of Office / Auto-Reply,8,false,2026-07-09,Out of Office / Auto-Reply
+ACC-10670,1,university,Timing / Not Now,4,false,2026-07-13,Timing / Not Now
+ACC-10672,1,university,Active Evaluation,2,false,2026-07-27,Active Evaluation
+ACC-10674,1,company,Ready to Buy,1,false,2026-07-05,Ready to Buy
+ACC-10677,1,k12_school,Timing / Not Now,4,false,2026-09-03,Timing / Not Now
+ACC-10680,2,k12_school;personal,Active Evaluation,2,false,2026-08-15,Active Evaluation; Timing / Not Now
+ACC-10681,1,company,Wrong Person / Referral,3,false,2026-07-22,Wrong Person / Referral
+ACC-10684,1,company,Active Evaluation,2,false,2026-08-07,Active Evaluation
+ACC-10688,1,personal,Not Interested / Competitor,5,false,2026-09-04,Not Interested / Competitor
+ACC-10689,2,company;university,Wrong Person / Referral,3,false,2026-09-11,Wrong Person / Referral
+ACC-10690,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-21,Unsubscribe / Do Not Contact
+ACC-10692,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-11,Unsubscribe / Do Not Contact
+ACC-10693,1,university,Active Evaluation,2,false,2026-09-21,Active Evaluation
+ACC-10694,1,company,Timing / Not Now,4,false,2026-09-06,Timing / Not Now
+ACC-10695,4,company;personal;university,Active Evaluation,2,true,2026-09-04,Wrong Person / Referral; Timing / Not Now; Active Evaluation; Unsubscribe / Do Not Contact
+ACC-10696,1,personal,Ready to Buy,1,false,2026-09-02,Ready to Buy
+ACC-10699,1,company,Active Evaluation,2,false,2026-09-06,Active Evaluation
+ACC-10706,1,university,Timing / Not Now,4,false,2026-08-29,Timing / Not Now
+ACC-10709,1,university,Timing / Not Now,4,false,2026-08-30,Timing / Not Now
+ACC-10710,2,company;personal,Not Interested / Competitor,5,false,2026-08-29,Not Interested / Competitor
+ACC-10712,1,university,Student / Education Inquiry,6,false,2026-07-04,Student / Education Inquiry
+ACC-10713,1,company,Out of Office / Auto-Reply,8,false,2026-07-23,Out of Office / Auto-Reply
+ACC-10716,1,company,Not Interested / Competitor,5,false,2026-07-01,Not Interested / Competitor
+ACC-10717,1,personal,Wrong Person / Referral,3,false,2026-09-15,Wrong Person / Referral
+ACC-10722,2,personal,Timing / Not Now,4,false,2026-09-12,Timing / Not Now
+ACC-10723,1,university,Out of Office / Auto-Reply,8,false,2026-08-19,Out of Office / Auto-Reply
+ACC-10726,1,k12_school,Timing / Not Now,4,false,2026-08-01,Timing / Not Now
+ACC-10727,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-04,Unsubscribe / Do Not Contact
+ACC-10731,1,personal,Ready to Buy,1,false,2026-07-14,Ready to Buy
+ACC-10732,1,company,Wrong Person / Referral,3,false,2026-09-06,Wrong Person / Referral
+ACC-10733,3,company;university,Wrong Person / Referral,3,false,2026-09-11,Not Interested / Competitor; Timing / Not Now; Wrong Person / Referral
+ACC-10734,2,company,Wrong Person / Referral,3,false,2026-09-16,Wrong Person / Referral; Out of Office / Auto-Reply
+ACC-10736,1,company,Active Evaluation,2,false,2026-09-29,Active Evaluation
+ACC-10737,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-24,Unsubscribe / Do Not Contact
+ACC-10738,1,k12_school,Timing / Not Now,4,false,2026-08-09,Timing / Not Now
+ACC-10739,2,company,Ready to Buy,1,false,2026-08-03,Active Evaluation; Ready to Buy
+ACC-10740,3,company,Active Evaluation,2,false,2026-09-14,Not Interested / Competitor; Out of Office / Auto-Reply; Active Evaluation
+ACC-10741,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-04,Unsubscribe / Do Not Contact
+ACC-10744,1,company,Timing / Not Now,4,false,2026-09-27,Timing / Not Now
+ACC-10745,2,personal;university,Not Interested / Competitor,5,true,2026-08-06,Not Interested / Competitor; Unsubscribe / Do Not Contact
+ACC-10749,1,personal,Out of Office / Auto-Reply,8,false,2026-09-21,Out of Office / Auto-Reply
+ACC-10750,2,company,Wrong Person / Referral,3,false,2026-09-27,Timing / Not Now; Wrong Person / Referral
+ACC-10751,2,company;personal,Timing / Not Now,4,false,2026-09-11,Timing / Not Now; Out of Office / Auto-Reply
+ACC-10752,2,k12_school;university,Student / Education Inquiry,6,false,2026-08-17,Student / Education Inquiry
+ACC-10753,1,company,Wrong Person / Referral,3,false,2026-07-06,Wrong Person / Referral
+ACC-10754,1,company,Timing / Not Now,4,false,2026-07-16,Timing / Not Now
+ACC-10755,1,company,Active Evaluation,2,false,2026-08-17,Active Evaluation
+ACC-10756,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-11,Unsubscribe / Do Not Contact
+ACC-10757,1,company,Wrong Person / Referral,3,false,2026-07-27,Wrong Person / Referral
+ACC-10759,2,university,Active Evaluation,2,false,2026-09-30,Active Evaluation; Not Interested / Competitor
+ACC-10760,2,company,Wrong Person / Referral,3,false,2026-09-23,Wrong Person / Referral; Timing / Not Now
+ACC-10763,1,company,Out of Office / Auto-Reply,8,false,2026-08-22,Out of Office / Auto-Reply
+ACC-10764,2,company;personal,Not Interested / Competitor,5,false,2026-07-18,Not Interested / Competitor
+ACC-10765,2,university,Wrong Person / Referral,3,false,2026-09-10,Wrong Person / Referral; Student / Education Inquiry
+ACC-10771,1,personal,Out of Office / Auto-Reply,8,false,2026-09-24,Out of Office / Auto-Reply
+ACC-10772,1,company,Ready to Buy,1,false,2026-07-02,Ready to Buy
+ACC-10773,3,company;personal,Timing / Not Now,4,true,2026-09-25,Timing / Not Now; Unsubscribe / Do Not Contact
+ACC-10774,1,company,Active Evaluation,2,false,2026-07-19,Active Evaluation
+ACC-10776,1,company,Timing / Not Now,4,false,2026-09-27,Timing / Not Now
+ACC-10779,2,company;university,Wrong Person / Referral,3,false,2026-09-29,Wrong Person / Referral; Not Interested / Competitor
+ACC-10780,1,personal,Unsubscribe / Do Not Contact,7,true,2026-09-23,Unsubscribe / Do Not Contact
+ACC-10781,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-29,Unsubscribe / Do Not Contact
+ACC-10782,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-21,Unsubscribe / Do Not Contact
+ACC-10785,1,company,Wrong Person / Referral,3,false,2026-09-15,Wrong Person / Referral
+ACC-10786,1,company,Active Evaluation,2,false,2026-09-11,Active Evaluation
+ACC-10789,1,university,Timing / Not Now,4,false,2026-07-28,Timing / Not Now
+ACC-10791,1,company,Timing / Not Now,4,false,2026-09-21,Timing / Not Now
+ACC-10793,1,company,Timing / Not Now,4,false,2026-08-07,Timing / Not Now
+ACC-10795,1,k12_school,Out of Office / Auto-Reply,8,false,2026-08-27,Out of Office / Auto-Reply
+ACC-10797,2,company,Ready to Buy,1,false,2026-08-10,Active Evaluation; Ready to Buy
+ACC-10798,3,company;personal;university,Active Evaluation,2,false,2026-09-20,Active Evaluation; Timing / Not Now; Not Interested / Competitor
+ACC-10799,1,k12_school,Unsubscribe / Do Not Contact,7,true,2026-09-08,Unsubscribe / Do Not Contact
+ACC-10801,1,company,Ready to Buy,1,false,2026-08-10,Ready to Buy
+ACC-10802,2,company;k12_school,Active Evaluation,2,false,2026-09-19,Active Evaluation; Timing / Not Now
+ACC-10809,1,k12_school,Timing / Not Now,4,false,2026-07-05,Timing / Not Now
+ACC-10811,1,company,Timing / Not Now,4,false,2026-09-10,Timing / Not Now
+ACC-10813,1,company,Not Interested / Competitor,5,false,2026-07-25,Not Interested / Competitor
+ACC-10814,1,company,Not Interested / Competitor,5,false,2026-09-24,Not Interested / Competitor
+ACC-10816,1,university,Wrong Person / Referral,3,false,2026-07-26,Wrong Person / Referral
+ACC-10817,1,personal,Not Interested / Competitor,5,false,2026-08-02,Not Interested / Competitor
+ACC-10818,1,university,Not Interested / Competitor,5,false,2026-08-28,Not Interested / Competitor
+ACC-10822,4,company;personal,Active Evaluation,2,false,2026-09-26,Timing / Not Now; Active Evaluation; Not Interested / Competitor
+ACC-10825,1,company,Active Evaluation,2,false,2026-08-27,Active Evaluation
+ACC-10827,1,personal,Timing / Not Now,4,false,2026-07-29,Timing / Not Now
+ACC-10828,1,k12_school,Active Evaluation,2,false,2026-07-17,Active Evaluation
+ACC-10830,1,company,Active Evaluation,2,false,2026-07-28,Active Evaluation
+ACC-10834,1,university,Out of Office / Auto-Reply,8,false,2026-07-27,Out of Office / Auto-Reply
+ACC-10835,2,company,Active Evaluation,2,false,2026-09-24,Timing / Not Now; Active Evaluation
+ACC-10836,1,company,Ready to Buy,1,false,2026-07-31,Ready to Buy
+ACC-10839,1,company,Wrong Person / Referral,3,false,2026-08-10,Wrong Person / Referral
+ACC-10841,3,company;university,Active Evaluation,2,true,2026-09-14,Timing / Not Now; Active Evaluation; Unsubscribe / Do Not Contact
+ACC-10842,1,company,Timing / Not Now,4,false,2026-07-30,Timing / Not Now
+ACC-10843,1,company,Wrong Person / Referral,3,false,2026-08-31,Wrong Person / Referral
+ACC-10844,1,company,Active Evaluation,2,false,2026-07-26,Active Evaluation
+ACC-10845,1,personal,Active Evaluation,2,false,2026-07-26,Active Evaluation
+ACC-10846,1,company,Unsubscribe / Do Not Contact,7,true,2026-08-08,Unsubscribe / Do Not Contact
+ACC-10847,1,university,Active Evaluation,2,false,2026-09-08,Active Evaluation
+ACC-10848,1,company,Wrong Person / Referral,3,false,2026-07-06,Wrong Person / Referral
+ACC-10849,1,company,Timing / Not Now,4,false,2026-09-09,Timing / Not Now
+ACC-10850,1,company,Wrong Person / Referral,3,false,2026-07-07,Wrong Person / Referral
+ACC-10851,1,company,Wrong Person / Referral,3,false,2026-08-02,Wrong Person / Referral
+ACC-10852,1,university,Timing / Not Now,4,false,2026-09-15,Timing / Not Now
+ACC-10853,1,company,Timing / Not Now,4,false,2026-07-22,Timing / Not Now
+ACC-10857,2,company;university,Wrong Person / Referral,3,false,2026-09-26,Wrong Person / Referral; Timing / Not Now
+ACC-10858,1,personal,Not Interested / Competitor,5,false,2026-08-12,Not Interested / Competitor
+ACC-10859,1,company,Timing / Not Now,4,false,2026-09-25,Timing / Not Now
+ACC-10861,1,personal,Active Evaluation,2,false,2026-08-24,Active Evaluation
+ACC-10862,1,company,Active Evaluation,2,false,2026-09-21,Active Evaluation
+ACC-10865,1,company,Active Evaluation,2,false,2026-07-24,Active Evaluation
+ACC-10867,2,company,Active Evaluation,2,false,2026-07-30,Not Interested / Competitor; Active Evaluation
+ACC-10870,1,personal,Timing / Not Now,4,false,2026-07-31,Timing / Not Now
+ACC-10871,1,university,Unsubscribe / Do Not Contact,7,true,2026-08-31,Unsubscribe / Do Not Contact
+ACC-10875,1,company,Out of Office / Auto-Reply,8,false,2026-08-19,Out of Office / Auto-Reply
+ACC-10879,1,company,Ready to Buy,1,false,2026-08-31,Ready to Buy
+ACC-10880,2,company;personal,Timing / Not Now,4,false,2026-08-26,Out of Office / Auto-Reply; Timing / Not Now
+ACC-10882,2,company;university,Ready to Buy,1,false,2026-08-14,Ready to Buy; Wrong Person / Referral
+ACC-10883,1,company,Active Evaluation,2,false,2026-07-26,Active Evaluation
+ACC-10884,2,company;personal,Active Evaluation,2,false,2026-08-26,Not Interested / Competitor; Active Evaluation
+ACC-10887,1,company,Timing / Not Now,4,false,2026-09-14,Timing / Not Now
+ACC-10888,2,company;personal,Active Evaluation,2,false,2026-09-13,Active Evaluation
+ACC-10892,1,company,Ready to Buy,1,false,2026-08-15,Ready to Buy
+ACC-10896,1,company,Out of Office / Auto-Reply,8,false,2026-08-11,Out of Office / Auto-Reply
+ACC-10897,1,k12_school,Unsubscribe / Do Not Contact,7,true,2026-07-05,Unsubscribe / Do Not Contact
+ACC-10898,1,university,Timing / Not Now,4,false,2026-07-20,Timing / Not Now
+ACC-10899,1,university,Not Interested / Competitor,5,false,2026-07-27,Not Interested / Competitor
+ACC-10900,1,company,Ready to Buy,1,false,2026-09-09,Ready to Buy
+ACC-10902,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-25,Unsubscribe / Do Not Contact
+ACC-10903,1,company,Active Evaluation,2,false,2026-08-18,Active Evaluation
+ACC-10904,1,k12_school,Timing / Not Now,4,false,2026-09-14,Timing / Not Now
+ACC-10905,2,company;personal,Timing / Not Now,4,false,2026-09-29,Timing / Not Now; Not Interested / Competitor
+ACC-10910,1,company,Wrong Person / Referral,3,false,2026-07-23,Wrong Person / Referral
+ACC-10911,2,company,Ready to Buy,1,false,2026-09-03,Active Evaluation; Ready to Buy
+ACC-10915,1,company,Ready to Buy,1,false,2026-09-21,Ready to Buy
+ACC-10918,1,company,Active Evaluation,2,false,2026-08-19,Active Evaluation
+ACC-10922,1,company,Timing / Not Now,4,false,2026-08-30,Timing / Not Now
+ACC-10925,1,personal,Timing / Not Now,4,false,2026-08-07,Timing / Not Now
+ACC-10928,2,company;university,Wrong Person / Referral,3,false,2026-08-03,Not Interested / Competitor; Wrong Person / Referral
+ACC-10930,2,company,Active Evaluation,2,false,2026-09-05,Active Evaluation; Timing / Not Now
+ACC-10932,3,company,Active Evaluation,2,false,2026-08-13,Active Evaluation; Timing / Not Now; Not Interested / Competitor
+ACC-10934,1,company,Not Interested / Competitor,5,false,2026-08-18,Not Interested / Competitor
+ACC-10936,1,company,Wrong Person / Referral,3,false,2026-07-03,Wrong Person / Referral
+ACC-10937,1,company,Ready to Buy,1,false,2026-07-20,Ready to Buy
+ACC-10942,2,company,Active Evaluation,2,false,2026-08-20,Timing / Not Now; Active Evaluation
+ACC-10943,4,company;k12_school;personal,Active Evaluation,2,true,2026-08-29,Unsubscribe / Do Not Contact; Timing / Not Now; Wrong Person / Referral; Active Evaluation
+ACC-10947,1,k12_school,Active Evaluation,2,false,2026-07-23,Active Evaluation
+ACC-10949,2,company,Wrong Person / Referral,3,false,2026-08-03,Timing / Not Now; Wrong Person / Referral
+ACC-10951,1,company,Active Evaluation,2,false,2026-07-02,Active Evaluation
+ACC-10952,2,company,Active Evaluation,2,false,2026-07-21,Wrong Person / Referral; Active Evaluation
+ACC-10953,1,company,Active Evaluation,2,false,2026-07-17,Active Evaluation
+ACC-10954,3,company;k12_school,Wrong Person / Referral,3,true,2026-09-12,Wrong Person / Referral; Unsubscribe / Do Not Contact; Timing / Not Now
+ACC-10956,1,company,Out of Office / Auto-Reply,8,false,2026-07-17,Out of Office / Auto-Reply
+ACC-10957,1,personal,Unsubscribe / Do Not Contact,7,true,2026-08-29,Unsubscribe / Do Not Contact
+ACC-10959,1,personal,Out of Office / Auto-Reply,8,false,2026-08-12,Out of Office / Auto-Reply
+ACC-10961,2,company,Timing / Not Now,4,false,2026-09-12,Timing / Not Now
+ACC-10964,1,company,Timing / Not Now,4,false,2026-09-14,Timing / Not Now
+ACC-10965,3,company;personal,Unsubscribe / Do Not Contact,7,true,2026-08-23,Unsubscribe / Do Not Contact; Out of Office / Auto-Reply
+ACC-10968,1,company,Wrong Person / Referral,3,false,2026-08-12,Wrong Person / Referral
+ACC-10969,1,company,Active Evaluation,2,false,2026-09-19,Active Evaluation
+ACC-10970,1,company,Wrong Person / Referral,3,false,2026-08-02,Wrong Person / Referral
+ACC-10971,1,company,Out of Office / Auto-Reply,8,false,2026-08-26,Out of Office / Auto-Reply
+ACC-10972,2,company;university,Wrong Person / Referral,3,false,2026-08-07,Wrong Person / Referral; Student / Education Inquiry
+ACC-10973,1,company,Out of Office / Auto-Reply,8,false,2026-07-03,Out of Office / Auto-Reply
+ACC-10974,1,company,Ready to Buy,1,false,2026-08-24,Ready to Buy
+ACC-10975,2,university,Student / Education Inquiry,6,false,2026-07-27,Student / Education Inquiry
+ACC-10981,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-17,Unsubscribe / Do Not Contact
+ACC-10984,2,university,Timing / Not Now,4,false,2026-09-08,Not Interested / Competitor; Timing / Not Now
+ACC-10986,1,personal,Active Evaluation,2,false,2026-07-23,Active Evaluation
+ACC-10987,1,company,Active Evaluation,2,false,2026-08-09,Active Evaluation
+ACC-10989,1,personal,Timing / Not Now,4,false,2026-09-06,Timing / Not Now
+ACC-10992,1,university,Timing / Not Now,4,false,2026-09-26,Timing / Not Now
+ACC-10993,1,company,Unsubscribe / Do Not Contact,7,true,2026-08-07,Unsubscribe / Do Not Contact
+ACC-10995,1,university,Wrong Person / Referral,3,false,2026-08-11,Wrong Person / Referral
+ACC-10998,1,personal,Timing / Not Now,4,false,2026-07-31,Timing / Not Now
+ACC-11000,1,university,Active Evaluation,2,false,2026-07-20,Active Evaluation
+ACC-11001,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-18,Unsubscribe / Do Not Contact
+ACC-11002,1,company,Active Evaluation,2,false,2026-08-27,Active Evaluation
+ACC-11004,1,company,Not Interested / Competitor,5,false,2026-07-12,Not Interested / Competitor
+ACC-11005,1,company,Active Evaluation,2,false,2026-09-04,Active Evaluation
+ACC-11007,1,company,Wrong Person / Referral,3,false,2026-08-28,Wrong Person / Referral
+ACC-11009,2,company;personal,Active Evaluation,2,false,2026-09-26,Timing / Not Now; Active Evaluation
+ACC-11013,2,k12_school,Active Evaluation,2,false,2026-09-28,Timing / Not Now; Active Evaluation
+ACC-11015,1,k12_school,Unsubscribe / Do Not Contact,7,true,2026-08-09,Unsubscribe / Do Not Contact
+ACC-11016,1,university,Out of Office / Auto-Reply,8,false,2026-08-16,Out of Office / Auto-Reply
+ACC-11026,1,company,Out of Office / Auto-Reply,8,false,2026-07-15,Out of Office / Auto-Reply
+ACC-11027,2,company,Ready to Buy,1,false,2026-09-13,Ready to Buy; Out of Office / Auto-Reply
+ACC-11028,2,company;university,Wrong Person / Referral,3,true,2026-08-18,Wrong Person / Referral; Unsubscribe / Do Not Contact
+ACC-11031,1,company,Ready to Buy,1,false,2026-08-07,Ready to Buy
+ACC-11032,2,company,Active Evaluation,2,false,2026-08-12,Active Evaluation; Not Interested / Competitor
+ACC-11033,2,company,Active Evaluation,2,true,2026-09-20,Active Evaluation; Unsubscribe / Do Not Contact
+ACC-11034,4,company;personal;university,Ready to Buy,1,false,2026-09-26,Ready to Buy; Active Evaluation; Wrong Person / Referral
+ACC-11035,1,company,Active Evaluation,2,false,2026-07-17,Active Evaluation
+ACC-11036,2,personal;university,Active Evaluation,2,false,2026-09-13,Active Evaluation; Timing / Not Now
+ACC-11038,2,company,Ready to Buy,1,true,2026-09-14,Ready to Buy; Unsubscribe / Do Not Contact
+ACC-11042,1,company,Active Evaluation,2,false,2026-08-01,Active Evaluation
+ACC-11043,3,company;k12_school;university,Active Evaluation,2,false,2026-08-08,Active Evaluation; Timing / Not Now
+ACC-11045,1,university,Timing / Not Now,4,false,2026-07-09,Timing / Not Now
+ACC-11046,3,company;k12_school,Active Evaluation,2,false,2026-08-16,Active Evaluation; Timing / Not Now; Wrong Person / Referral
+ACC-11047,1,company,Active Evaluation,2,false,2026-09-24,Active Evaluation
+ACC-11051,1,company,Out of Office / Auto-Reply,8,false,2026-07-03,Out of Office / Auto-Reply
+ACC-11052,1,company,Timing / Not Now,4,false,2026-07-28,Timing / Not Now
+ACC-11053,1,company,Active Evaluation,2,false,2026-08-25,Active Evaluation
+ACC-11056,1,company,Timing / Not Now,4,false,2026-07-04,Timing / Not Now
+ACC-11057,1,company,Timing / Not Now,4,false,2026-07-13,Timing / Not Now
+ACC-11061,1,company,Active Evaluation,2,false,2026-07-11,Active Evaluation
+ACC-11063,1,university,Unsubscribe / Do Not Contact,7,true,2026-07-29,Unsubscribe / Do Not Contact
+ACC-11067,1,company,Wrong Person / Referral,3,false,2026-07-23,Wrong Person / Referral
+ACC-11070,1,company,Not Interested / Competitor,5,false,2026-09-07,Not Interested / Competitor
+ACC-11073,2,company;k12_school,Active Evaluation,2,false,2026-09-28,Active Evaluation
+ACC-11074,1,company,Not Interested / Competitor,5,false,2026-08-15,Not Interested / Competitor
+ACC-11075,3,company;university,Wrong Person / Referral,3,false,2026-09-08,Not Interested / Competitor; Timing / Not Now; Wrong Person / Referral
+ACC-11076,2,company;personal,Active Evaluation,2,false,2026-07-05,Active Evaluation; Timing / Not Now
+ACC-11078,1,company,Ready to Buy,1,false,2026-09-10,Ready to Buy
+ACC-11079,3,company;k12_school;university,Ready to Buy,1,false,2026-09-19,Timing / Not Now; Ready to Buy
+ACC-11081,1,k12_school,Unsubscribe / Do Not Contact,7,true,2026-07-03,Unsubscribe / Do Not Contact
+ACC-11082,1,company,Out of Office / Auto-Reply,8,false,2026-07-28,Out of Office / Auto-Reply
+ACC-11091,1,company,Not Interested / Competitor,5,false,2026-08-06,Not Interested / Competitor
+ACC-11092,1,company,Not Interested / Competitor,5,false,2026-08-11,Not Interested / Competitor
+ACC-11094,1,company,Timing / Not Now,4,false,2026-09-14,Timing / Not Now
+ACC-11097,2,personal;university,Timing / Not Now,4,false,2026-07-29,Timing / Not Now
+ACC-11099,2,company,Timing / Not Now,4,false,2026-07-14,Not Interested / Competitor; Timing / Not Now
+ACC-11100,1,university,Wrong Person / Referral,3,false,2026-07-12,Wrong Person / Referral
+ACC-11105,4,company;k12_school,Active Evaluation,2,false,2026-09-23,Active Evaluation; Wrong Person / Referral
+ACC-11107,1,k12_school,Wrong Person / Referral,3,false,2026-07-24,Wrong Person / Referral
+ACC-11108,1,personal,Timing / Not Now,4,false,2026-08-05,Timing / Not Now
+ACC-11109,1,company,Wrong Person / Referral,3,false,2026-09-22,Wrong Person / Referral
+ACC-11111,2,company;personal,Active Evaluation,2,true,2026-08-24,Active Evaluation; Unsubscribe / Do Not Contact
+ACC-11112,1,company,Active Evaluation,2,false,2026-08-27,Active Evaluation
+ACC-11113,2,company;personal,Active Evaluation,2,false,2026-09-02,Active Evaluation; Not Interested / Competitor
+ACC-11114,1,company,Active Evaluation,2,false,2026-09-03,Active Evaluation
+ACC-11115,1,personal,Timing / Not Now,4,false,2026-08-12,Timing / Not Now
+ACC-11116,1,university,Active Evaluation,2,false,2026-08-11,Active Evaluation
+ACC-11118,3,company;university,Ready to Buy,1,true,2026-07-29,Timing / Not Now; Unsubscribe / Do Not Contact; Ready to Buy
+ACC-11119,2,company,Not Interested / Competitor,5,false,2026-07-21,Not Interested / Competitor; Out of Office / Auto-Reply
+ACC-11120,1,personal,Active Evaluation,2,false,2026-09-30,Active Evaluation
+ACC-11123,2,company;k12_school,Active Evaluation,2,false,2026-09-21,Active Evaluation; Wrong Person / Referral
+ACC-11124,1,company,Timing / Not Now,4,false,2026-09-01,Timing / Not Now
+ACC-11125,1,company,Ready to Buy,1,false,2026-09-28,Ready to Buy
+ACC-11126,3,company;personal,Ready to Buy,1,false,2026-09-20,Not Interested / Competitor; Timing / Not Now; Ready to Buy
+ACC-11127,1,company,Ready to Buy,1,false,2026-07-25,Ready to Buy
+ACC-11130,2,company;personal,Ready to Buy,1,false,2026-09-30,Timing / Not Now; Ready to Buy
+ACC-11132,1,company,Active Evaluation,2,false,2026-07-06,Active Evaluation
+ACC-11134,1,company,Unsubscribe / Do Not Contact,7,true,2026-09-12,Unsubscribe / Do Not Contact
+ACC-11135,1,k12_school,Timing / Not Now,4,false,2026-07-30,Timing / Not Now
+ACC-11140,1,personal,Timing / Not Now,4,false,2026-09-03,Timing / Not Now
+ACC-11145,3,company;university,Wrong Person / Referral,3,true,2026-09-11,Wrong Person / Referral; Unsubscribe / Do Not Contact
+ACC-11150,2,company;university,Ready to Buy,1,false,2026-08-30,Ready to Buy; Out of Office / Auto-Reply
+ACC-11153,2,company,Timing / Not Now,4,false,2026-09-08,Not Interested / Competitor; Timing / Not Now
+ACC-11154,2,company;university,Active Evaluation,2,false,2026-09-01,Active Evaluation
+ACC-11155,2,company,Wrong Person / Referral,3,false,2026-07-31,Timing / Not Now; Wrong Person / Referral
+ACC-11156,1,company,Unsubscribe / Do Not Contact,7,true,2026-08-20,Unsubscribe / Do Not Contact
+ACC-11159,1,company,Active Evaluation,2,false,2026-09-17,Active Evaluation
+ACC-11160,1,company,Timing / Not Now,4,false,2026-09-11,Timing / Not Now
+ACC-11162,2,company,Ready to Buy,1,false,2026-09-22,Out of Office / Auto-Reply; Ready to Buy
+ACC-11164,1,company,Out of Office / Auto-Reply,8,false,2026-09-06,Out of Office / Auto-Reply
+ACC-11169,1,company,Active Evaluation,2,false,2026-08-01,Active Evaluation
+ACC-11171,1,company,Ready to Buy,1,false,2026-09-12,Ready to Buy
+ACC-11172,1,university,Wrong Person / Referral,3,false,2026-09-06,Wrong Person / Referral
+ACC-11179,1,personal,Active Evaluation,2,false,2026-09-06,Active Evaluation
+ACC-11180,1,k12_school,Timing / Not Now,4,false,2026-09-17,Timing / Not Now
+ACC-11181,1,company,Ready to Buy,1,false,2026-08-19,Ready to Buy
+ACC-11182,1,company,Not Interested / Competitor,5,false,2026-09-18,Not Interested / Competitor
+ACC-11183,2,company;university,Not Interested / Competitor,5,false,2026-09-03,Not Interested / Competitor
+ACC-11184,2,company;personal,Ready to Buy,1,false,2026-09-25,Ready to Buy; Wrong Person / Referral
+ACC-11185,2,company;k12_school,Active Evaluation,2,false,2026-09-20,Active Evaluation
+ACC-11188,1,personal,Out of Office / Auto-Reply,8,false,2026-07-06,Out of Office / Auto-Reply
+ACC-11189,1,company,Unsubscribe / Do Not Contact,7,true,2026-07-17,Unsubscribe / Do Not Contact
+ACC-11190,1,personal,Unsubscribe / Do Not Contact,7,true,2026-08-21,Unsubscribe / Do Not Contact
+ACC-11195,2,company,Ready to Buy,1,false,2026-09-11,Ready to Buy; Timing / Not Now
