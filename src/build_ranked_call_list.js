@@ -90,7 +90,11 @@ function buildReason(acc, scored, replySummary, movedDir) {
     : `${plural(seats, 'company seat')} and ${plural(wau, 'weekly active user')}`;
 
   if (replySummary.effect === 'dnc') {
-    return `Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); ${signalPhrase}.`;
+    const paidPrefix = acc.converted_to_paid === 'True' ? `Already paying (${acc.converted_plan || 'Paid'}) and ` : '';
+    return `Do not contact: ${paidPrefix}replied Unsubscribe / Do Not Contact (suppressed for compliance); ${signalPhrase}.`;
+  }
+  if (acc.converted_to_paid === 'True') {
+    return `Already paying (${acc.converted_plan || 'Paid'}, hand off to account team); ${signalPhrase}.`;
   }
   if (replySummary.effect === 'down') {
     const note = movedDir === 'down' ? ' (moved down a band)' : '';
@@ -166,6 +170,9 @@ function main() {
 
     if (replySummary.effect === 'dnc') {
       band = 'Do Not Contact';
+    } else if (acc.converted_to_paid === 'True') {
+      // Operational routing only (never used in score): move already-paying customers out of sales cold-call bands
+      band = 'Customer handoff';
     } else {
       if (acc.domain_type !== 'company') {
         // Every university, k12_school, and personal workspace goes to Nurture whatever its score
@@ -206,9 +213,12 @@ function main() {
     if (r._converted_to_paid === 'True') top100Converted++;
   }
 
-  const bandCounts = { 'Call first': 0, 'Call this week': 0, Nurture: 0, 'Do Not Contact': 0 };
+  const bandCounts = { 'Call first': 0, 'Call this week': 0, Nurture: 0, 'Customer handoff': 0, 'Do Not Contact': 0 };
   const nonCompanyOutsideNurture = outputRows.filter(
     (r) => r._domain_type !== 'company' && r.band !== 'Nurture' && r.band !== 'Do Not Contact'
+  ).length;
+  const payingInColdCallBands = outputRows.filter(
+    (r) => r._converted_to_paid === 'True' && (r.band === 'Call first' || r.band === 'Call this week')
   ).length;
   for (const r of outputRows) bandCounts[r.band]++;
 
@@ -217,6 +227,7 @@ function main() {
     outputPath: OUTPUT_PATH,
     bandCounts,
     nonCompanyOutsideNurture,
+    payingInColdCallBands,
     top100ByType,
     top100Converted,
     sampleTop10: outputRows.slice(0, 10).map(({ account_id, workspace_name, rep_owner, score, band, reason }) => ({

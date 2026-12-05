@@ -323,6 +323,7 @@
     .pill-call-first { background: var(--red-bg); color: var(--red); }
     .pill-call-week { background: var(--amber-bg); color: var(--amber); }
     .pill-nurture { background: var(--slate-bg); color: var(--slate); }
+    .pill-handoff { background: var(--green-bg); color: var(--green); }
     .pill-dnc { background: var(--ink); color: #ffffff; }
     .pill-paying { background: var(--green-bg); color: var(--green); }
 
@@ -545,20 +546,25 @@
     function pillClass(band) {
       if (band === 'Call first') return 'pill-call-first';
       if (band === 'Call this week') return 'pill-call-week';
+      if (band === 'Customer handoff') return 'pill-handoff';
       if (band === 'Do Not Contact') return 'pill-dnc';
       return 'pill-nurture';
     }
 
+    function isCallableNow(d) {
+      return d.score >= 80 && d.band !== 'Do Not Contact' && d.band !== 'Customer handoff';
+    }
+
     function renderSummary() {
-      const callNow = DATA.filter((d) => d.score >= 80).length;
-      const paying = DATA.filter((d) => d.converted_to_paid).length;
+      const callNow = DATA.filter(isCallableNow).length;
+      const handoff = DATA.filter((d) => d.band === 'Customer handoff').length;
       const topEdu = DATA.find((d) => d.domain_type === 'university' || d.domain_type === 'k12_school');
       document.getElementById('summaryStrip').innerHTML = `
         <span><strong>${DATA.length.toLocaleString()}</strong> accounts</span>
         <span>&middot;</span>
         <span><strong>${callNow}</strong> call now (80-100)</span>
         <span>&middot;</span>
-        <span><strong>${paying}</strong> already paying</span>
+        <span><strong>${handoff}</strong> customer handoff</span>
         <span>&middot;</span>
         <span>Top school <strong>#${topEdu ? topEdu.rank : 'N/A'}</strong></span>
       `;
@@ -579,11 +585,12 @@
     function renderControls() {
       const segs = [
         { id: 'all', label: 'All' },
-        { id: 'call_now', label: `Call now (${DATA.filter((d) => d.score >= 80).length})` },
+        { id: 'call_now', label: `Call now (${DATA.filter(isCallableNow).length})` },
         { id: 'call_first', label: `Call first (${DATA.filter((d) => d.band === 'Call first').length})` },
         { id: 'call_week', label: `Call this week (${DATA.filter((d) => d.band === 'Call this week').length})` },
         { id: 'nurture', label: `Nurture (${DATA.filter((d) => d.band === 'Nurture').length})` },
-        { id: 'dnc', label: `Do Not Contact (${DATA.filter((d) => d.band === 'Do Not Contact').length})` },
+        { id: 'handoff', label: `Handoff (${DATA.filter((d) => d.band === 'Customer handoff').length})` },
+        { id: 'dnc', label: `DNC (${DATA.filter((d) => d.band === 'Do Not Contact').length})` },
       ];
 
       const bar = document.getElementById('bandSegments');
@@ -651,16 +658,20 @@
       document.getElementById('accountInput').value = acc.account_id;
       document.getElementById('accountDropdown').value = acc.account_id;
 
+      const payingNote = acc.band === 'Do Not Contact'
+        ? `Converted ${escapeHtml(formatDate(acc.conversion_date))}. Opted out of outreach (Do Not Contact).`
+        : `Converted ${escapeHtml(formatDate(acc.conversion_date))}. Moved to customer handoff.`;
+
       const payingHtml = acc.converted_to_paid
         ? `
           <div class="paying-block">
             <div class="paying-pill"><span class="paying-dot"></span>Already paying &middot; ${escapeHtml(acc.converted_plan || 'Paid')}</div>
-            <div class="paying-sub">Converted ${escapeHtml(formatDate(acc.conversion_date))}. Existing customer, do not cold-call.</div>
+            <div class="paying-sub">${payingNote}</div>
           </div>
         `
         : '';
 
-      const tierNote = acc.score >= 80
+      const tierNote = isCallableNow(acc)
         ? `<span class="spec-unit">Call now (80-100)</span>`
         : '';
 
@@ -707,10 +718,11 @@
 
     function getFilteredRows() {
       return DATA.filter((d) => {
-        if (bandFilter === 'call_now' && d.score < 80) return false;
+        if (bandFilter === 'call_now' && !isCallableNow(d)) return false;
         if (bandFilter === 'call_first' && d.band !== 'Call first') return false;
         if (bandFilter === 'call_week' && d.band !== 'Call this week') return false;
         if (bandFilter === 'nurture' && d.band !== 'Nurture') return false;
+        if (bandFilter === 'handoff' && d.band !== 'Customer handoff') return false;
         if (bandFilter === 'dnc' && d.band !== 'Do Not Contact') return false;
 
         if (typeFilter === 'company' && d.domain_type !== 'company') return false;

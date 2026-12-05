@@ -17,8 +17,8 @@ Scores all 1,200 flagged Notion free workspaces from Q3 2026, classifies all 840
 - **Workspace score (0-100):** Uses only `company_domain_seats` (35), `weekly_active_users` (25), `integrations_connected` (15), `pricing_page_visits_30d` (15), and `teamspaces` (10). Excludes `total_members` and all post-conversion columns (`converted_to_paid`, `converted_plan`, `conversion_date`) to prevent education inflation and data leakage.
 - **Hard gates:** Every `university`, `k12_school`, and `personal` workspace is gated to score `0` and routed to `Nurture`.
 - **Base bands:** Ranks 1-100 -> `Call first`, ranks 101-400 -> `Call this week`, ranks 401-1200 -> `Nurture`.
-- **Reply shifts:** `Ready to Buy` and `Active Evaluation` move eligible company accounts up one band; `Not Interested / Competitor` moves them down one band; `Unsubscribe / Do Not Contact` locks accounts into `Do Not Contact` for compliance.
-- **Final counts:** `Call first` (123), `Call this week` (265), `Nurture` (724), `Do Not Contact` (88). Top 100 by score: 100 company, 0 university, 0 K-12, 0 personal, and 49 of the 60 paid conversions.
+- **Reply shifts & operational routing:** `Ready to Buy` and `Active Evaluation` move eligible company accounts up one band; `Not Interested / Competitor` moves them down one band; `Unsubscribe / Do Not Contact` locks accounts into `Do Not Contact` (skipped by the `Call now: 80-100` filter); already-paying customers move out of cold-call bands into `Customer handoff` so reps spend first calls on unconverted teams.
+- **Final counts:** `Call first` (88), `Call this week` (252), `Nurture` (718), `Customer handoff` (54), `Do Not Contact` (88). Top 100 by score: 100 company, 0 university, 0 K-12, 0 personal, and 49 of the 60 paid conversions.
 
 ## Email Reply Taxonomy (n = 840)
 
