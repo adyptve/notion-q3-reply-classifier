@@ -1,0 +1,1201 @@
+account_id,workspace_name,rep_owner,score,band,reason
+ACC-10722,Client Projects,Ethan Brooks,100,Call first,"104 company seats, 95 weekly active users, and 10 pricing page visits; email reply marked Timing / Not Now."
+ACC-10415,Company Handbook,Sofia Marquez,100,Call first,"93 company seats, 57 weekly active users, and 6 pricing page visits (no email reply yet)."
+ACC-10648,Marketing Team,Daniel Okafor,100,Call first,"89 company seats, 82 weekly active users, and 10 pricing page visits (no email reply yet)."
+ACC-10355,Engineering Docs,Ethan Brooks,100,Call this week,"Replied Not Interested / Competitor (moved down a band); 87 company seats, 68 weekly active users, and 7 pricing page visits."
+ACC-11153,Product & Eng Hub,Sofia Marquez,100,Call this week,"Replied Not Interested / Competitor (moved down a band); 86 company seats, 106 weekly active users, and 6 pricing page visits."
+ACC-10787,Ops Wiki,Ethan Brooks,100,Call first,"85 company seats, 76 weekly active users, and 6 pricing page visits (no email reply yet)."
+ACC-10809,Design Studio,Ethan Brooks,100,Call first,"83 company seats, 102 weekly active users, and 10 pricing page visits; email reply marked Timing / Not Now."
+ACC-11038,Team Home,Ethan Brooks,100,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 83 company seats, 74 weekly active users, and 14 pricing page visits."
+ACC-10409,Marketing Team,Sofia Marquez,100,Call first,"Replied Active Evaluation; 77 company seats, 54 weekly active users, and 9 pricing page visits."
+ACC-10832,Design Studio,Daniel Okafor,100,Call first,"76 company seats, 66 weekly active users, and 13 pricing page visits (no email reply yet)."
+ACC-10858,Client Projects,Daniel Okafor,100,Call this week,"Replied Not Interested / Competitor (moved down a band); 73 company seats, 57 weekly active users, and 8 pricing page visits."
+ACC-10663,Design Studio,Ethan Brooks,100,Call first,"71 company seats, 51 weekly active users, and 10 pricing page visits (no email reply yet)."
+ACC-10940,Roadmap & Planning,Daniel Okafor,100,Call first,"67 company seats, 63 weekly active users, and 9 pricing page visits (no email reply yet)."
+ACC-10582,Ops Wiki,Sofia Marquez,100,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 56 company seats, 86 weekly active users, and 10 pricing page visits."
+ACC-10563,Engineering Docs,Sofia Marquez,100,Call first,"55 company seats, 101 weekly active users, and 8 pricing page visits (no email reply yet)."
+ACC-10264,Design Studio,Daniel Okafor,100,Call first,"53 company seats, 109 weekly active users, and 9 pricing page visits (no email reply yet)."
+ACC-10598,Ops Wiki,Ethan Brooks,100,Call first,"51 company seats, 57 weekly active users, and 6 integrations connected (no email reply yet)."
+ACC-10922,Sales Playbook,Sofia Marquez,98,Call first,"109 company seats, 94 weekly active users, and 9 integrations connected; email reply marked Timing / Not Now."
+ACC-11178,Ops Wiki,Ethan Brooks,98,Call first,"84 company seats, 106 weekly active users, and 12 pricing page visits (no email reply yet)."
+ACC-11066,Client Projects,Daniel Okafor,98,Call first,"83 company seats, 108 weekly active users, and 11 pricing page visits (no email reply yet)."
+ACC-10528,Product & Eng Hub,Daniel Okafor,98,Call first,"63 company seats, 97 weekly active users, and 14 pricing page visits; email reply marked Timing / Not Now."
+ACC-10154,Client Projects,Daniel Okafor,98,Call first,"51 company seats, 90 weekly active users, and 7 pricing page visits (no email reply yet)."
+ACC-10204,Company Handbook,Daniel Okafor,97,Call first,"101 company seats, 49 weekly active users, and 9 pricing page visits; email reply marked Timing / Not Now."
+ACC-10406,Ops Wiki,Sofia Marquez,97,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 99 company seats, 46 weekly active users, and 9 pricing page visits."
+ACC-10632,Company Handbook,Sofia Marquez,97,Call first,"91 company seats, 42 weekly active users, and 6 pricing page visits (no email reply yet)."
+ACC-10348,Company Handbook,Ethan Brooks,97,Call first,"86 company seats, 33 weekly active users, and 6 integrations connected (no email reply yet)."
+ACC-10571,Sales Playbook,Ethan Brooks,97,Call first,"81 company seats, 34 weekly active users, and 10 pricing page visits (no email reply yet)."
+ACC-10070,Roadmap & Planning,Sofia Marquez,97,Call first,"78 company seats, 46 weekly active users, and 17 pricing page visits (no email reply yet)."
+ACC-10566,Company Handbook,Sofia Marquez,96,Call first,"107 company seats, 67 weekly active users, and 6 pricing page visits (no email reply yet)."
+ACC-11175,Sales Playbook,Daniel Okafor,96,Call first,"95 company seats, 102 weekly active users, and 3 integrations connected (no email reply yet)."
+ACC-10046,Engineering Docs,Sofia Marquez,96,Call this week,"Replied Not Interested / Competitor (moved down a band); 70 company seats, 74 weekly active users, and 6 integrations connected."
+ACC-10534,Engineering Docs,Ethan Brooks,96,Call first,"63 company seats, 108 weekly active users, and 5 integrations connected (no email reply yet)."
+ACC-10801,Marketing Team,Sofia Marquez,96,Call first,"Replied Ready to Buy; 63 company seats, 106 weekly active users, and 5 integrations connected."
+ACC-11131,Sales Playbook,Sofia Marquez,96,Call first,"60 company seats, 107 weekly active users, and 4 integrations connected (no email reply yet)."
+ACC-10731,Ops Wiki,Ethan Brooks,96,Call first,"Replied Ready to Buy; 56 company seats, 79 weekly active users, and 8 pricing page visits."
+ACC-10047,Team Home,Sofia Marquez,96,Call first,"Replied Active Evaluation; 54 company seats, 77 weekly active users, and 3 integrations connected."
+ACC-10240,Design Studio,Sofia Marquez,95,Call this week,"Replied Not Interested / Competitor (moved down a band); 62 company seats, 48 weekly active users, and 11 pricing page visits."
+ACC-11089,Design Studio,Ethan Brooks,95,Call first,"48 company seats, 86 weekly active users, and 10 pricing page visits (no email reply yet)."
+ACC-11083,Product & Eng Hub,Ethan Brooks,95,Call first,"46 company seats, 60 weekly active users, and 15 pricing page visits (no email reply yet)."
+ACC-10107,Ops Wiki,Sofia Marquez,95,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 45 company seats, 105 weekly active users, and 8 pricing page visits."
+ACC-10488,Team Home,Ethan Brooks,95,Call this week,"Replied Not Interested / Competitor (moved down a band); 36 company seats, 96 weekly active users, and 9 pricing page visits."
+ACC-10772,Ops Wiki,Daniel Okafor,95,Call first,"Replied Ready to Buy; 32 company seats, 68 weekly active users, and 11 pricing page visits."
+ACC-11039,Engineering Docs,Daniel Okafor,95,Call first,"31 company seats, 77 weekly active users, and 12 pricing page visits (no email reply yet)."
+ACC-10380,Product & Eng Hub,Ethan Brooks,94,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 86 company seats, 109 weekly active users, and 12 pricing page visits."
+ACC-11047,Client Projects,Ethan Brooks,94,Call first,"Replied Active Evaluation; 80 company seats, 55 weekly active users, and 3 integrations connected."
+ACC-11091,Engineering Docs,Ethan Brooks,93,Call this week,"Replied Not Interested / Competitor (moved down a band); 105 company seats, 50 weekly active users, and 4 integrations connected."
+ACC-10542,Team Home,Ethan Brooks,93,Call first,"Replied Active Evaluation; 57 company seats, 38 weekly active users, and 5 integrations connected."
+ACC-11146,Product & Eng Hub,Ethan Brooks,93,Call first,"54 company seats, 33 weekly active users, and 9 integrations connected (no email reply yet)."
+ACC-10286,Engineering Docs,Sofia Marquez,93,Call first,"51 company seats, 40 weekly active users, and 7 integrations connected; email reply marked Wrong Person / Referral."
+ACC-10281,Marketing Team,Ethan Brooks,93,Call this week,"Replied Not Interested / Competitor (moved down a band); 46 company seats, 76 weekly active users, and 13 pricing page visits."
+ACC-10780,Engineering Docs,Sofia Marquez,93,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 36 company seats, 73 weekly active users, and 10 pricing page visits."
+ACC-10224,Design Studio,Sofia Marquez,92,Call this week,"Replied Not Interested / Competitor (moved down a band); 88 company seats, 57 weekly active users, and 3 pricing page visits."
+ACC-10059,Design Studio,Ethan Brooks,92,Call first,"Replied Active Evaluation; 39 company seats, 48 weekly active users, and 14 pricing page visits."
+ACC-10717,Engineering Docs,Sofia Marquez,92,Call first,"37 company seats, 35 weekly active users, and 11 pricing page visits; email reply marked Wrong Person / Referral."
+ACC-10079,Team Home,Ethan Brooks,92,Call first,"37 company seats, 33 weekly active users, and 12 pricing page visits (no email reply yet)."
+ACC-10779,Engineering Docs,Ethan Brooks,92,Call this week,"Replied Not Interested / Competitor (moved down a band); 36 company seats, 34 weekly active users, and 6 integrations connected."
+ACC-10087,Engineering Docs,Daniel Okafor,92,Call first,"34 company seats, 37 weekly active users, and 12 pricing page visits (no email reply yet)."
+ACC-10158,Ops Wiki,Ethan Brooks,91,Call first,"Replied Active Evaluation; 73 company seats, 46 weekly active users, and 3 integrations connected."
+ACC-10008,Roadmap & Planning,Daniel Okafor,91,Call first,"35 company seats, 101 weekly active users, and 4 integrations connected (no email reply yet)."
+ACC-10748,Client Projects,Sofia Marquez,90,Call first,"80 company seats, 97 weekly active users, and 3 pricing page visits (no email reply yet)."
+ACC-11071,Engineering Docs,Daniel Okafor,89,Call first,"44 company seats, 97 weekly active users, and 13 pricing page visits (no email reply yet)."
+ACC-10704,Company Handbook,Sofia Marquez,89,Call first,"41 company seats, 77 weekly active users, and 7 pricing page visits (no email reply yet)."
+ACC-10821,Client Projects,Ethan Brooks,89,Call first,"39 company seats, 100 weekly active users, and 3 integrations connected (no email reply yet)."
+ACC-10983,Roadmap & Planning,Ethan Brooks,88,Call first,"34 company seats, 39 weekly active users, and 7 integrations connected (no email reply yet)."
+ACC-10654,Engineering Docs,Sofia Marquez,85,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 38 company seats, 21 weekly active users, and 13 pricing page visits."
+ACC-10318,Ops Wiki,Daniel Okafor,84,Call first,"90 company seats, 28 weekly active users, and 6 pricing page visits; email reply marked Timing / Not Now."
+ACC-10861,Product & Eng Hub,Ethan Brooks,40,Call first,"Replied Active Evaluation; 3 integrations connected, 3 pricing page visits, and 9 weekly active users."
+ACC-10541,Sales Playbook,Ethan Brooks,40,Call first,"Replied Active Evaluation; 3 pricing page visits, 2 integrations connected, and 4 teamspaces."
+ACC-10943,Sales Playbook,Daniel Okafor,40,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 4 pricing page visits, 2 integrations connected, and 4 teamspaces."
+ACC-10272,Marketing Team,Ethan Brooks,40,Call first,"3 pricing page visits, 2 integrations connected, and 4 teamspaces (no email reply yet)."
+ACC-10517,Sales Playbook,Sofia Marquez,40,Call first,"3 pricing page visits, 2 integrations connected, and 4 teamspaces (no email reply yet)."
+ACC-10422,Marketing Team,Sofia Marquez,37,Call first,"10 company seats, 3 pricing page visits, and 10 weekly active users (no email reply yet)."
+ACC-10635,Engineering Docs,Ethan Brooks,37,Call this week,"Replied Not Interested / Competitor (moved down a band); 10 company seats, 2 integrations connected, and 9 weekly active users."
+ACC-10585,Client Projects,Daniel Okafor,37,Call first,"10 company seats, 4 pricing page visits, and 8 weekly active users (no email reply yet)."
+ACC-10601,Company Handbook,Ethan Brooks,37,Call first,"10 company seats, 4 pricing page visits, and 7 weekly active users (no email reply yet)."
+ACC-11005,Design Studio,Ethan Brooks,36,Call first,"Replied Active Evaluation; 10 company seats, 3 pricing page visits, and 4 teamspaces."
+ACC-10449,Ops Wiki,Sofia Marquez,36,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 pricing page visits, 2 integrations connected, and 9 company seats."
+ACC-10178,Product & Eng Hub,Daniel Okafor,36,Call first,"3 pricing page visits, 2 integrations connected, and 9 weekly active users (no email reply yet)."
+ACC-11011,Roadmap & Planning,Sofia Marquez,36,Call first,"3 integrations connected, 3 pricing page visits, and 8 weekly active users (no email reply yet)."
+ACC-10929,Client Projects,Daniel Okafor,35,Call first,"3 pricing page visits, 2 integrations connected, and 4 teamspaces (no email reply yet)."
+ACC-10944,Marketing Team,Sofia Marquez,34,Call first,"4 pricing page visits, 4 teamspaces, and 9 company seats (no email reply yet)."
+ACC-10162,Company Handbook,Ethan Brooks,34,Call first,"3 integrations connected, 9 company seats, and 8 weekly active users (no email reply yet)."
+ACC-10606,Company Handbook,Ethan Brooks,34,Call first,"4 pricing page visits, 4 teamspaces, and 9 company seats (no email reply yet)."
+ACC-11168,Engineering Docs,Ethan Brooks,34,Call first,"2 integrations connected, 4 teamspaces, and 10 weekly active users (no email reply yet)."
+ACC-11156,Product & Eng Hub,Ethan Brooks,34,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 5 pricing page visits, 4 teamspaces, and 8 company seats."
+ACC-10081,Team Home,Sofia Marquez,34,Call first,"2 integrations connected, 4 teamspaces, and 7 company seats; email reply marked Timing / Not Now."
+ACC-10727,Engineering Docs,Ethan Brooks,34,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 integrations connected, 4 teamspaces, and 7 company seats."
+ACC-10655,Sales Playbook,Ethan Brooks,34,Call first,"5 pricing page visits, 4 teamspaces, and 8 weekly active users (no email reply yet)."
+ACC-10268,Product & Eng Hub,Ethan Brooks,34,Call first,"3 integrations connected, 7 weekly active users, and 6 company seats (no email reply yet)."
+ACC-10112,Ops Wiki,Ethan Brooks,34,Call first,"3 pricing page visits, 4 teamspaces, and 9 weekly active users (no email reply yet)."
+ACC-10211,Company Handbook,Sofia Marquez,34,Call first,"Replied Active Evaluation; 3 integrations connected, 9 weekly active users, and 5 company seats."
+ACC-10347,Team Home,Ethan Brooks,34,Call first,"2 integrations connected, 4 teamspaces, and 8 weekly active users (no email reply yet)."
+ACC-10902,Marketing Team,Ethan Brooks,33,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 10 company seats, 2 integrations connected, and 6 weekly active users."
+ACC-10339,Company Handbook,Ethan Brooks,32,Call first,"10 company seats, 3 pricing page visits, and 7 weekly active users (no email reply yet)."
+ACC-10274,Design Studio,Sofia Marquez,32,Call first,"10 company seats, 3 pricing page visits, and 1 integration connected (no email reply yet)."
+ACC-10438,Engineering Docs,Daniel Okafor,32,Call first,"10 company seats, 2 integrations connected, and 1 pricing page visit (no email reply yet)."
+ACC-10676,Design Studio,Daniel Okafor,32,Call first,"10 company seats, 3 pricing page visits, and 1 integration connected (no email reply yet)."
+ACC-11046,Design Studio,Ethan Brooks,32,Call first,"Replied Active Evaluation; 10 company seats, 2 integrations connected, and 2 pricing page visits."
+ACC-10714,Marketing Team,Sofia Marquez,32,Call first,"3 pricing page visits, 2 integrations connected, and 6 company seats (no email reply yet)."
+ACC-10800,Roadmap & Planning,Ethan Brooks,31,Call first,"10 company seats, 8 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-10901,Ops Wiki,Daniel Okafor,31,Call this week,"3 pricing page visits, 2 integrations connected, and 6 company seats (no email reply yet)."
+ACC-11182,Team Home,Ethan Brooks,31,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 2 integrations connected, and 6 company seats."
+ACC-11106,Product & Eng Hub,Ethan Brooks,31,Call this week,"3 pricing page visits, 2 integrations connected, and 5 company seats (no email reply yet)."
+ACC-10910,Product & Eng Hub,Ethan Brooks,31,Call this week,"3 pricing page visits, 2 integrations connected, and 9 weekly active users; email reply marked Wrong Person / Referral."
+ACC-11035,Engineering Docs,Sofia Marquez,31,Call first,"Replied Active Evaluation (moved up a band); 4 pricing page visits, 2 integrations connected, and 8 weekly active users."
+ACC-10845,Company Handbook,Sofia Marquez,31,Call first,"Replied Active Evaluation (moved up a band); 3 pricing page visits, 2 integrations connected, and 8 weekly active users."
+ACC-11096,Company Handbook,Daniel Okafor,30,Call this week,"10 company seats, 4 teamspaces, and 9 weekly active users (no email reply yet)."
+ACC-10283,Ops Wiki,Ethan Brooks,30,Call this week,"10 company seats, 4 teamspaces, and 2 pricing page visits; email reply marked Wrong Person / Referral."
+ACC-11140,Ops Wiki,Sofia Marquez,30,Call this week,"3 pricing page visits, 9 company seats, and 8 weekly active users; email reply marked Timing / Not Now."
+ACC-11157,Design Studio,Sofia Marquez,30,Call this week,"3 pricing page visits, 9 company seats, and 8 weekly active users (no email reply yet)."
+ACC-10604,Roadmap & Planning,Ethan Brooks,30,Call this week,"3 pricing page visits, 9 company seats, and 7 weekly active users; email reply marked Wrong Person / Referral."
+ACC-10208,Client Projects,Ethan Brooks,30,Call this week,"3 integrations connected, 9 company seats, and 7 weekly active users; email reply marked Timing / Not Now."
+ACC-10789,Client Projects,Sofia Marquez,30,Call this week,"2 integrations connected, 9 company seats, and 7 weekly active users; email reply marked Timing / Not Now."
+ACC-10452,Sales Playbook,Ethan Brooks,30,Call this week,"2 integrations connected, 9 company seats, and 6 weekly active users (no email reply yet)."
+ACC-10626,Ops Wiki,Ethan Brooks,30,Call this week,"3 pricing page visits, 8 company seats, and 8 weekly active users; email reply marked Timing / Not Now."
+ACC-10417,Sales Playbook,Ethan Brooks,30,Call this week,"2 integrations connected, 8 company seats, and 7 weekly active users (no email reply yet)."
+ACC-10045,Ops Wiki,Daniel Okafor,30,Call this week,"2 integrations connected, 8 company seats, and 7 weekly active users (no email reply yet)."
+ACC-10590,Engineering Docs,Daniel Okafor,30,Call this week,"2 integrations connected, 8 company seats, and 7 weekly active users (no email reply yet)."
+ACC-10791,Design Studio,Sofia Marquez,30,Call this week,"2 integrations connected, 10 weekly active users, and 7 company seats; email reply marked Timing / Not Now."
+ACC-10577,Client Projects,Daniel Okafor,30,Call first,"Replied Ready to Buy (moved up a band); 2 integrations connected, 8 weekly active users, and 7 company seats."
+ACC-10156,Sales Playbook,Sofia Marquez,30,Call first,"Replied Ready to Buy (moved up a band); 2 integrations connected, 8 weekly active users, and 7 company seats."
+ACC-10889,Engineering Docs,Sofia Marquez,30,Call this week,"4 pricing page visits, 7 company seats, and 7 weekly active users (no email reply yet)."
+ACC-11130,Company Handbook,Daniel Okafor,30,Call first,"Replied Ready to Buy (moved up a band); 2 integrations connected, 7 company seats, and 7 weekly active users."
+ACC-10535,Roadmap & Planning,Sofia Marquez,30,Call this week,"5 pricing page visits, 7 company seats, and 6 weekly active users; email reply marked Timing / Not Now."
+ACC-10475,Company Handbook,Sofia Marquez,30,Call this week,"3 pricing page visits, 7 company seats, and 6 weekly active users (no email reply yet)."
+ACC-10080,Engineering Docs,Daniel Okafor,30,Call this week,"3 pricing page visits, 10 weekly active users, and 6 company seats (no email reply yet)."
+ACC-11195,Product & Eng Hub,Ethan Brooks,30,Call first,"Replied Ready to Buy (moved up a band); 2 integrations connected, 10 weekly active users, and 6 company seats."
+ACC-10375,Roadmap & Planning,Ethan Brooks,30,Call this week,"2 integrations connected, 8 weekly active users, and 6 company seats; email reply marked Out of Office / Auto-Reply."
+ACC-10854,Engineering Docs,Sofia Marquez,30,Call this week,"2 integrations connected, 7 weekly active users, and 6 company seats (no email reply yet)."
+ACC-10323,Ops Wiki,Ethan Brooks,30,Call this week,"2 integrations connected, 6 company seats, and 6 weekly active users (no email reply yet)."
+ACC-10157,Roadmap & Planning,Daniel Okafor,30,Call this week,"2 integrations connected, 8 weekly active users, and 5 company seats (no email reply yet)."
+ACC-11173,Team Home,Sofia Marquez,30,Call this week,"2 integrations connected, 8 weekly active users, and 5 company seats (no email reply yet)."
+ACC-11103,Marketing Team,Daniel Okafor,30,Call this week,"2 integrations connected, 7 weekly active users, and 5 company seats (no email reply yet)."
+ACC-10657,Client Projects,Sofia Marquez,30,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 6 weekly active users, and 5 company seats."
+ACC-10694,Sales Playbook,Ethan Brooks,30,Call this week,"5 pricing page visits, 2 integrations connected, and 4 teamspaces; email reply marked Timing / Not Now."
+ACC-10366,Sales Playbook,Ethan Brooks,30,Call this week,"8 pricing page visits, 2 integrations connected, and 2 teamspaces (no email reply yet)."
+ACC-10496,Client Projects,Sofia Marquez,30,Call this week,"6 pricing page visits, 2 integrations connected, and 2 teamspaces (no email reply yet)."
+ACC-10329,Engineering Docs,Sofia Marquez,30,Nurture,"Replied Not Interested / Competitor (moved down a band); 12 pricing page visits, 2 integrations connected, and 2 teamspaces."
+ACC-10520,Client Projects,Sofia Marquez,30,Call this week,"7 pricing page visits, 2 integrations connected, and 2 teamspaces (no email reply yet)."
+ACC-10191,Company Handbook,Ethan Brooks,30,Call first,"Replied Ready to Buy (moved up a band); 9 pricing page visits, 2 integrations connected, and 2 teamspaces."
+ACC-10620,Engineering Docs,Ethan Brooks,30,Call this week,"8 pricing page visits, 2 integrations connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10138,Ops Wiki,Ethan Brooks,30,Call this week,"6 pricing page visits, 2 integrations connected, and 2 teamspaces (no email reply yet)."
+ACC-10909,Roadmap & Planning,Daniel Okafor,29,Call this week,"2 integrations connected, 4 teamspaces, and 9 company seats (no email reply yet)."
+ACC-10362,Team Home,Sofia Marquez,29,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 integrations connected, 9 company seats, and 2 pricing page visits."
+ACC-10751,Sales Playbook,Ethan Brooks,29,Call this week,"3 pricing page visits, 4 teamspaces, and 9 company seats; email reply marked Timing / Not Now."
+ACC-10996,Marketing Team,Ethan Brooks,29,Call this week,"3 pricing page visits, 4 teamspaces, and 9 weekly active users (no email reply yet)."
+ACC-11099,Product & Eng Hub,Ethan Brooks,29,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 4 teamspaces, and 6 company seats."
+ACC-10532,Engineering Docs,Ethan Brooks,29,Call this week,"3 pricing page visits, 4 teamspaces, and 7 weekly active users (no email reply yet)."
+ACC-10186,Team Home,Ethan Brooks,29,Call this week,"2 integrations connected, 4 teamspaces, and 7 weekly active users (no email reply yet)."
+ACC-11055,Company Handbook,Ethan Brooks,29,Call this week,"3 pricing page visits, 4 teamspaces, and 6 weekly active users (no email reply yet)."
+ACC-10859,Client Projects,Ethan Brooks,28,Call this week,"4 teamspaces, 9 company seats, and 7 weekly active users; email reply marked Timing / Not Now."
+ACC-11120,Team Home,Daniel Okafor,28,Call first,"Replied Active Evaluation (moved up a band); 4 teamspaces, 9 company seats, and 7 weekly active users."
+ACC-11184,Company Handbook,Ethan Brooks,28,Call first,"Replied Ready to Buy (moved up a band); 4 teamspaces, 9 weekly active users, and 7 company seats."
+ACC-10097,Roadmap & Planning,Sofia Marquez,27,Call this week,"10 company seats, 3 pricing page visits, and 3 teamspaces (no email reply yet)."
+ACC-10292,Client Projects,Ethan Brooks,27,Call first,"Replied Ready to Buy (moved up a band); 4 pricing page visits, 2 integrations connected, and 6 company seats."
+ACC-10849,Product & Eng Hub,Ethan Brooks,26,Call this week,"10 company seats, 10 weekly active users, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10853,Product & Eng Hub,Sofia Marquez,26,Call this week,"10 company seats, 10 weekly active users, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-11179,Client Projects,Ethan Brooks,26,Call first,"Replied Active Evaluation (moved up a band); 10 company seats, 7 weekly active users, and 1 integration connected."
+ACC-10933,Design Studio,Ethan Brooks,26,Call this week,"10 company seats, 1 integration connected, and 1 pricing page visit (no email reply yet)."
+ACC-10363,Engineering Docs,Sofia Marquez,26,Call this week,"2 integrations connected, 9 company seats, and 9 weekly active users (no email reply yet)."
+ACC-10607,Marketing Team,Ethan Brooks,26,Call this week,"2 integrations connected, 9 company seats, and 7 weekly active users; email reply marked Timing / Not Now."
+ACC-10067,Ops Wiki,Sofia Marquez,26,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 10 weekly active users, and 7 company seats."
+ACC-10454,Sales Playbook,Sofia Marquez,26,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 integrations connected, 8 weekly active users, and 6 company seats."
+ACC-10985,Client Projects,Sofia Marquez,26,Call this week,"3 pricing page visits, 6 company seats, and 6 weekly active users (no email reply yet)."
+ACC-10028,Marketing Team,Daniel Okafor,26,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 integrations connected, 6 weekly active users, and 5 company seats."
+ACC-10755,Product & Eng Hub,Ethan Brooks,26,Call first,"Replied Active Evaluation (moved up a band); 3 pricing page visits, 2 integrations connected, and 2 teamspaces."
+ACC-10212,Engineering Docs,Sofia Marquez,26,Call this week,6 pricing page visits and 2 integrations connected (no email reply yet).
+ACC-10994,Marketing Team,Sofia Marquez,26,Call this week,"5 pricing page visits, 2 integrations connected, and 2 teamspaces (no email reply yet)."
+ACC-11181,Client Projects,Ethan Brooks,26,Call first,"Replied Ready to Buy (moved up a band); 4 pricing page visits, 2 integrations connected, and 2 teamspaces."
+ACC-10537,Engineering Docs,Ethan Brooks,26,Call this week,"3 pricing page visits, 2 integrations connected, and 2 teamspaces (no email reply yet)."
+ACC-11116,Design Studio,Sofia Marquez,26,Call first,"Replied Active Evaluation (moved up a band); 5 pricing page visits, 2 integrations connected, and 2 teamspaces."
+ACC-10592,Team Home,Ethan Brooks,26,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 10 pricing page visits and 2 integrations connected.
+ACC-10786,Roadmap & Planning,Ethan Brooks,26,Call first,Replied Active Evaluation (moved up a band); 10 pricing page visits and 2 integrations connected.
+ACC-11155,Company Handbook,Sofia Marquez,26,Call this week,7 pricing page visits and 2 integrations connected; email reply marked Wrong Person / Referral.
+ACC-10584,Company Handbook,Sofia Marquez,26,Nurture,Replied Not Interested / Competitor (moved down a band); 6 pricing page visits and 2 integrations connected.
+ACC-11147,Roadmap & Planning,Sofia Marquez,26,Call this week,9 pricing page visits and 2 integrations connected (no email reply yet).
+ACC-10229,Roadmap & Planning,Daniel Okafor,25,Call this week,"10 company seats, 4 teamspaces, and 1 integration connected; email reply marked Wrong Person / Referral."
+ACC-10757,Ops Wiki,Sofia Marquez,25,Call this week,"4 pricing page visits, 9 company seats, and 6 weekly active users; email reply marked Wrong Person / Referral."
+ACC-10470,Product & Eng Hub,Sofia Marquez,25,Call this week,"3 pricing page visits, 9 company seats, and 6 weekly active users (no email reply yet)."
+ACC-10128,Marketing Team,Sofia Marquez,25,Call this week,"3 pricing page visits, 9 company seats, and 1 integration connected; email reply marked Wrong Person / Referral."
+ACC-10433,Engineering Docs,Ethan Brooks,25,Call first,"Replied Active Evaluation (moved up a band); 3 pricing page visits, 9 company seats, and 1 integration connected."
+ACC-11076,Client Projects,Sofia Marquez,25,Call first,"Replied Active Evaluation (moved up a band); 4 pricing page visits, 9 company seats, and 1 integration connected."
+ACC-10280,Engineering Docs,Sofia Marquez,25,Call first,"Replied Active Evaluation (moved up a band); 4 pricing page visits, 8 company seats, and 8 weekly active users."
+ACC-10043,Product & Eng Hub,Ethan Brooks,25,Call this week,"2 integrations connected, 8 company seats, and 8 weekly active users (no email reply yet)."
+ACC-10551,Ops Wiki,Daniel Okafor,25,Call this week,"2 integrations connected, 8 company seats, and 8 weekly active users; email reply marked Wrong Person / Referral."
+ACC-10679,Engineering Docs,Ethan Brooks,25,Call this week,"4 pricing page visits, 8 company seats, and 6 weekly active users (no email reply yet)."
+ACC-10299,Sales Playbook,Daniel Okafor,25,Call this week,"2 integrations connected, 8 company seats, and 2 pricing page visits; email reply marked Timing / Not Now."
+ACC-10567,Roadmap & Planning,Ethan Brooks,25,Call this week,"2 integrations connected, 8 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10296,Team Home,Sofia Marquez,25,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 pricing page visits, 8 company seats, and 1 integration connected."
+ACC-11027,Sales Playbook,Sofia Marquez,25,Call first,"Replied Ready to Buy (moved up a band); 2 integrations connected, 8 company seats, and 2 pricing page visits."
+ACC-10698,Sales Playbook,Ethan Brooks,25,Call this week,"5 pricing page visits, 9 weekly active users, and 7 company seats (no email reply yet)."
+ACC-10999,Engineering Docs,Daniel Okafor,25,Call this week,"3 pricing page visits, 8 weekly active users, and 7 company seats (no email reply yet)."
+ACC-10275,Design Studio,Sofia Marquez,25,Call this week,"3 pricing page visits, 7 company seats, and 7 weekly active users (no email reply yet)."
+ACC-10872,Sales Playbook,Ethan Brooks,25,Call this week,"3 pricing page visits, 7 company seats, and 6 weekly active users (no email reply yet)."
+ACC-11070,Ops Wiki,Sofia Marquez,25,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 7 company seats, and 1 integration connected."
+ACC-10322,Marketing Team,Sofia Marquez,25,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 integrations connected, 7 company seats, and 2 pricing page visits."
+ACC-10413,Roadmap & Planning,Ethan Brooks,25,Call this week,"2 integrations connected, 7 company seats, and 2 pricing page visits; email reply marked Timing / Not Now."
+ACC-10284,Company Handbook,Daniel Okafor,25,Call this week,"3 integrations connected, 7 company seats, and 1 pricing page visit; email reply marked Timing / Not Now."
+ACC-10331,Engineering Docs,Sofia Marquez,25,Call this week,"2 integrations connected, 7 company seats, and 1 pricing page visit; email reply marked Wrong Person / Referral."
+ACC-10188,Sales Playbook,Sofia Marquez,25,Call this week,"4 pricing page visits, 7 company seats, and 1 integration connected (no email reply yet)."
+ACC-10688,Design Studio,Sofia Marquez,25,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 7 company seats, and 1 integration connected."
+ACC-10897,Sales Playbook,Ethan Brooks,25,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 pricing page visits, 10 weekly active users, and 6 company seats."
+ACC-10402,Product & Eng Hub,Ethan Brooks,25,Call this week,"3 pricing page visits, 9 weekly active users, and 6 company seats; email reply marked Out of Office / Auto-Reply."
+ACC-10146,Roadmap & Planning,Sofia Marquez,25,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 pricing page visits, 6 company seats, and 1 integration connected."
+ACC-10207,Sales Playbook,Ethan Brooks,25,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 5 company seats, and 1 integration connected."
+ACC-10463,Marketing Team,Ethan Brooks,25,Call this week,"3 pricing page visits, 5 company seats, and 1 integration connected; email reply marked Wrong Person / Referral."
+ACC-10677,Ops Wiki,Ethan Brooks,25,Call this week,"5 pricing page visits, 7 weekly active users, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10198,Product & Eng Hub,Daniel Okafor,24,Call this week,"10 weekly active users, 9 company seats, and 2 pricing page visits; email reply marked Out of Office / Auto-Reply."
+ACC-10540,Design Studio,Sofia Marquez,24,Call this week,"10 weekly active users, 9 company seats, and 1 integration connected (no email reply yet)."
+ACC-10599,Team Home,Ethan Brooks,24,Call this week,"9 company seats, 9 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-11128,Marketing Team,Ethan Brooks,24,Call this week,"9 company seats, 9 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-11085,Sales Playbook,Ethan Brooks,24,Call this week,"9 company seats, 8 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-10136,Company Handbook,Sofia Marquez,24,Call this week,"9 company seats, 7 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10437,Sales Playbook,Ethan Brooks,24,Call this week,"9 company seats, 7 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-10881,Ops Wiki,Ethan Brooks,24,Call this week,"9 company seats, 6 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-11158,Roadmap & Planning,Ethan Brooks,24,Call this week,"10 weekly active users, 8 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10232,Ops Wiki,Sofia Marquez,24,Call first,"Replied Active Evaluation (moved up a band); 8 company seats, 6 weekly active users, and 1 integration connected."
+ACC-10369,Team Home,Ethan Brooks,24,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 8 company seats, 6 weekly active users, and 1 integration connected."
+ACC-10915,Team Home,Sofia Marquez,24,Call first,"Replied Ready to Buy (moved up a band); 4 pricing page visits, 4 teamspaces, and 8 company seats."
+ACC-10135,Marketing Team,Sofia Marquez,24,Call this week,"10 weekly active users, 7 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10769,Marketing Team,Sofia Marquez,24,Call this week,"10 weekly active users, 7 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10353,Engineering Docs,Ethan Brooks,24,Call first,"Replied Active Evaluation (moved up a band); 9 weekly active users, 7 company seats, and 2 pricing page visits."
+ACC-10574,Marketing Team,Ethan Brooks,24,Call this week,"7 company seats, 7 weekly active users, and 2 pricing page visits; email reply marked Timing / Not Now."
+ACC-10031,Marketing Team,Sofia Marquez,24,Call this week,"7 company seats, 7 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-11075,Company Handbook,Sofia Marquez,24,Nurture,"Replied Not Interested / Competitor (moved down a band); 7 company seats, 6 weekly active users, and 2 pricing page visits."
+ACC-10857,Engineering Docs,Daniel Okafor,24,Call this week,"7 company seats, 6 weekly active users, and 1 integration connected; email reply marked Wrong Person / Referral."
+ACC-10758,Team Home,Sofia Marquez,24,Call this week,"3 pricing page visits, 4 teamspaces, and 7 company seats (no email reply yet)."
+ACC-10908,Team Home,Sofia Marquez,24,Call this week,"10 weekly active users, 6 company seats, and 1 integration connected (no email reply yet)."
+ACC-10450,Team Home,Ethan Brooks,24,Call this week,"9 weekly active users, 6 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10885,Sales Playbook,Daniel Okafor,24,Call this week,"9 weekly active users, 6 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10387,Marketing Team,Daniel Okafor,24,Call this week,"9 weekly active users, 6 company seats, and 1 integration connected (no email reply yet)."
+ACC-10664,Company Handbook,Sofia Marquez,24,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 9 weekly active users, 6 company seats, and 1 integration connected."
+ACC-10084,Client Projects,Ethan Brooks,24,Call this week,"8 weekly active users, 6 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10544,Client Projects,Ethan Brooks,24,Call this week,"8 weekly active users, 6 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10351,Company Handbook,Ethan Brooks,24,Call this week,"6 company seats, 6 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-11056,Sales Playbook,Daniel Okafor,24,Call this week,"4 pricing page visits, 4 teamspaces, and 6 company seats; email reply marked Timing / Not Now."
+ACC-10461,Company Handbook,Sofia Marquez,24,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 9 weekly active users, 5 company seats, and 1 integration connected."
+ACC-10638,Sales Playbook,Ethan Brooks,24,Call this week,"9 weekly active users, 5 company seats, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10813,Product & Eng Hub,Sofia Marquez,24,Nurture,"Replied Not Interested / Competitor (moved down a band); 8 weekly active users, 5 company seats, and 1 integration connected."
+ACC-11044,Ops Wiki,Ethan Brooks,24,Call this week,"8 weekly active users, 5 company seats, and 1 integration connected (no email reply yet)."
+ACC-11028,Product & Eng Hub,Ethan Brooks,24,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 7 weekly active users, 5 company seats, and 2 pricing page visits."
+ACC-10586,Marketing Team,Sofia Marquez,24,Call this week,"7 weekly active users, 5 company seats, and 1 integration connected (no email reply yet)."
+ACC-10579,Client Projects,Ethan Brooks,24,Call first,"Replied Active Evaluation (moved up a band); 2 integrations connected, 4 teamspaces, and 5 company seats."
+ACC-10850,Engineering Docs,Sofia Marquez,24,Call this week,"4 pricing page visits, 4 teamspaces, and 5 company seats; email reply marked Wrong Person / Referral."
+ACC-10740,Product & Eng Hub,Sofia Marquez,24,Nurture,"Replied Not Interested / Competitor (moved down a band); 2 integrations connected, 4 teamspaces, and 5 company seats."
+ACC-10315,Roadmap & Planning,Daniel Okafor,24,Call this week,"11 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Student / Education Inquiry."
+ACC-10328,Design Studio,Ethan Brooks,24,Call this week,"10 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-11020,Ops Wiki,Sofia Marquez,24,Call this week,"9 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10543,Ops Wiki,Ethan Brooks,24,Call this week,"8 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10653,Ops Wiki,Sofia Marquez,24,Call this week,"8 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10783,Team Home,Daniel Okafor,24,Call this week,"8 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10116,Product & Eng Hub,Daniel Okafor,24,Call this week,"7 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10531,Client Projects,Ethan Brooks,24,Call this week,"7 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10649,Design Studio,Sofia Marquez,24,Call first,"Replied Active Evaluation (moved up a band); 6 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-11009,Company Handbook,Sofia Marquez,24,Call first,"Replied Active Evaluation (moved up a band); 6 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10552,Company Handbook,Daniel Okafor,24,Call this week,"13 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10390,Sales Playbook,Ethan Brooks,24,Call this week,"11 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10798,Company Handbook,Daniel Okafor,24,Nurture,"Replied Not Interested / Competitor (moved down a band); 10 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10947,Team Home,Sofia Marquez,24,Call first,"Replied Active Evaluation (moved up a band); 10 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-11119,Engineering Docs,Sofia Marquez,24,Nurture,"Replied Not Interested / Competitor (moved down a band); 9 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10225,Product & Eng Hub,Daniel Okafor,24,Call this week,"8 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10827,Client Projects,Sofia Marquez,24,Call this week,"8 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10060,Company Handbook,Ethan Brooks,24,Call this week,"7 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10666,Engineering Docs,Ethan Brooks,24,Call this week,"7 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10244,Company Handbook,Sofia Marquez,24,Call this week,"6 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10481,Sales Playbook,Sofia Marquez,24,Call this week,"6 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10775,Company Handbook,Sofia Marquez,24,Call this week,"6 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10916,Marketing Team,Sofia Marquez,24,Call this week,"6 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10237,Product & Eng Hub,Ethan Brooks,24,Call this week,"11 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10951,Team Home,Daniel Okafor,24,Call first,"Replied Active Evaluation (moved up a band); 10 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10981,Company Handbook,Daniel Okafor,24,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 8 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10680,Company Handbook,Ethan Brooks,24,Call first,"Replied Active Evaluation (moved up a band); 7 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10338,Product & Eng Hub,Ethan Brooks,24,Call this week,"6 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10230,Team Home,Sofia Marquez,24,Call this week,"10 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Student / Education Inquiry."
+ACC-10511,Company Handbook,Daniel Okafor,24,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 8 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10361,Roadmap & Planning,Ethan Brooks,24,Call first,"Replied Ready to Buy (moved up a band); 7 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10804,Client Projects,Ethan Brooks,24,Call this week,"7 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-11180,Sales Playbook,Sofia Marquez,24,Call this week,"7 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10750,Company Handbook,Sofia Marquez,23,Call this week,10 company seats and 3 pricing page visits; email reply marked Wrong Person / Referral.
+ACC-10913,Roadmap & Planning,Daniel Okafor,23,Call this week,"4 teamspaces, 9 company seats, and 7 weekly active users (no email reply yet)."
+ACC-11065,Product & Eng Hub,Sofia Marquez,23,Call this week,"4 teamspaces, 9 weekly active users, and 8 company seats (no email reply yet)."
+ACC-10435,Client Projects,Sofia Marquez,23,Call first,"Replied Active Evaluation (moved up a band); 4 teamspaces, 8 company seats, and 7 weekly active users."
+ACC-11029,Ops Wiki,Ethan Brooks,23,Call this week,"4 teamspaces, 9 weekly active users, and 6 company seats (no email reply yet)."
+ACC-10103,Engineering Docs,Daniel Okafor,23,Call this week,"4 teamspaces, 6 weekly active users, and 5 company seats; email reply marked Out of Office / Auto-Reply."
+ACC-10562,Roadmap & Planning,Ethan Brooks,23,Call this week,"4 teamspaces, 5 company seats, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10771,Product & Eng Hub,Ethan Brooks,23,Call this week,"4 teamspaces, 5 company seats, and 1 integration connected; email reply marked Out of Office / Auto-Reply."
+ACC-10829,Company Handbook,Ethan Brooks,23,Call this week,"4 teamspaces, 6 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-10880,Sales Playbook,Sofia Marquez,23,Call this week,"4 teamspaces, 6 weekly active users, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10250,Marketing Team,Sofia Marquez,22,Call this week,"10 company seats, 1 integration connected, and 1 pricing page visit (no email reply yet)."
+ACC-10270,Engineering Docs,Sofia Marquez,22,Call this week,5 pricing page visits and 2 integrations connected; email reply marked Timing / Not Now.
+ACC-10964,Team Home,Sofia Marquez,22,Call this week,3 pricing page visits and 2 integrations connected; email reply marked Timing / Not Now.
+ACC-11142,Design Studio,Sofia Marquez,22,Call this week,4 pricing page visits and 2 integrations connected (no email reply yet).
+ACC-10697,Engineering Docs,Ethan Brooks,22,Call this week,3 pricing page visits and 2 integrations connected (no email reply yet).
+ACC-10236,Sales Playbook,Ethan Brooks,21,Call this week,"10 company seats, 6 weekly active users, and 2 teamspaces (no email reply yet)."
+ACC-10973,Engineering Docs,Sofia Marquez,21,Call this week,"10 company seats, 2 pricing page visits, and 2 teamspaces; email reply marked Out of Office / Auto-Reply."
+ACC-11113,Engineering Docs,Daniel Okafor,21,Nurture,"Replied Not Interested / Competitor (moved down a band); 10 company seats, 1 integration connected, and 3 teamspaces."
+ACC-10754,Marketing Team,Sofia Marquez,21,Call this week,"4 pricing page visits, 8 company seats, and 6 weekly active users; email reply marked Timing / Not Now."
+ACC-11052,Company Handbook,Sofia Marquez,21,Call this week,"3 pricing page visits, 8 company seats, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10682,Sales Playbook,Sofia Marquez,21,Call this week,"4 pricing page visits, 8 company seats, and 1 integration connected (no email reply yet)."
+ACC-10998,Marketing Team,Ethan Brooks,21,Call this week,"3 pricing page visits, 9 weekly active users, and 7 company seats; email reply marked Timing / Not Now."
+ACC-10941,Design Studio,Sofia Marquez,21,Call this week,"3 pricing page visits, 6 company seats, and 6 weekly active users (no email reply yet)."
+ACC-10718,Engineering Docs,Daniel Okafor,21,Call this week,"3 pricing page visits, 6 company seats, and 1 integration connected (no email reply yet)."
+ACC-10810,Team Home,Ethan Brooks,21,Call this week,"4 pricing page visits, 10 weekly active users, and 5 company seats (no email reply yet)."
+ACC-10498,Team Home,Sofia Marquez,21,Call this week,"2 integrations connected, 5 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-11084,Client Projects,Sofia Marquez,21,Call this week,"2 integrations connected, 6 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10167,Sales Playbook,Ethan Brooks,20,Call this week,"10 weekly active users, 9 company seats, and 1 integration connected (no email reply yet)."
+ACC-10491,Company Handbook,Ethan Brooks,20,Call this week,"10 weekly active users, 9 company seats, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10011,Design Studio,Ethan Brooks,20,Call this week,"9 company seats, 9 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-10220,Marketing Team,Daniel Okafor,20,Nurture,"Replied Not Interested / Competitor (moved down a band); 9 company seats, 9 weekly active users, and 1 integration connected."
+ACC-10934,Engineering Docs,Ethan Brooks,20,Nurture,"Replied Not Interested / Competitor (moved down a band); 9 company seats, 7 weekly active users, and 1 integration connected."
+ACC-11115,Roadmap & Planning,Ethan Brooks,20,Call this week,"3 pricing page visits, 9 company seats, and 3 teamspaces; email reply marked Timing / Not Now."
+ACC-10062,Design Studio,Ethan Brooks,20,Call this week,"3 pricing page visits, 9 company seats, and 3 teamspaces (no email reply yet)."
+ACC-10010,Product & Eng Hub,Sofia Marquez,20,Nurture,"Replied Not Interested / Competitor (moved down a band); 9 weekly active users, 8 company seats, and 2 pricing page visits."
+ACC-10163,Company Handbook,Ethan Brooks,20,Call first,"Replied Active Evaluation (moved up a band); 9 weekly active users, 8 company seats, and 1 integration connected."
+ACC-10483,Ops Wiki,Sofia Marquez,20,Call this week,"4 pricing page visits, 8 company seats, and 3 teamspaces; email reply marked Timing / Not Now."
+ACC-10256,Marketing Team,Sofia Marquez,20,Call this week,"10 weekly active users, 7 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-11086,Marketing Team,Sofia Marquez,20,Call this week,"7 company seats, 7 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10100,Product & Eng Hub,Ethan Brooks,20,Call this week,"4 pricing page visits, 7 company seats, and 2 teamspaces (no email reply yet)."
+ACC-11021,Sales Playbook,Daniel Okafor,20,Call this week,"3 pricing page visits, 7 company seats, and 3 teamspaces (no email reply yet)."
+ACC-10761,Client Projects,Ethan Brooks,20,Call this week,"2 integrations connected, 7 company seats, and 2 teamspaces (no email reply yet)."
+ACC-10223,Design Studio,Ethan Brooks,20,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 9 weekly active users, 6 company seats, and 1 integration connected."
+ACC-10610,Sales Playbook,Ethan Brooks,20,Call this week,"3 pricing page visits, 6 company seats, and 3 teamspaces (no email reply yet)."
+ACC-11033,Client Projects,Ethan Brooks,20,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 9 weekly active users, 5 company seats, and 1 integration connected."
+ACC-10196,Client Projects,Ethan Brooks,20,Call this week,"2 integrations connected, 9 weekly active users, and 2 teamspaces (no email reply yet)."
+ACC-10846,Engineering Docs,Daniel Okafor,20,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 11 pricing page visits and 1 integration connected.
+ACC-11144,Client Projects,Sofia Marquez,20,Call this week,9 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10152,Client Projects,Daniel Okafor,20,Call this week,8 pricing page visits and 1 integration connected; email reply marked Out of Office / Auto-Reply.
+ACC-10392,Company Handbook,Sofia Marquez,20,Nurture,Replied Not Interested / Competitor (moved down a band); 8 pricing page visits and 1 integration connected.
+ACC-10684,Client Projects,Daniel Okafor,20,Call first,Replied Active Evaluation (moved up a band); 8 pricing page visits and 1 integration connected.
+ACC-10865,Ops Wiki,Daniel Okafor,20,Call first,Replied Active Evaluation (moved up a band); 8 pricing page visits and 1 integration connected.
+ACC-10019,Sales Playbook,Daniel Okafor,20,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 6 pricing page visits and 1 integration connected.
+ACC-10051,Sales Playbook,Ethan Brooks,20,Call this week,6 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10117,Ops Wiki,Daniel Okafor,20,Call first,Replied Active Evaluation (moved up a band); 6 pricing page visits and 1 integration connected.
+ACC-10201,Marketing Team,Daniel Okafor,20,Call this week,6 pricing page visits and 1 integration connected; email reply marked Wrong Person / Referral.
+ACC-10802,Sales Playbook,Daniel Okafor,20,Call first,Replied Active Evaluation (moved up a band); 6 pricing page visits and 1 integration connected.
+ACC-10514,Ops Wiki,Ethan Brooks,20,Call this week,"5 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10995,Engineering Docs,Daniel Okafor,20,Call this week,"5 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10273,Engineering Docs,Ethan Brooks,20,Call first,"Replied Active Evaluation (moved up a band); 4 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10509,Roadmap & Planning,Sofia Marquez,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10763,Roadmap & Planning,Sofia Marquez,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Out of Office / Auto-Reply."
+ACC-10870,Company Handbook,Sofia Marquez,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10109,Ops Wiki,Daniel Okafor,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-11030,Sales Playbook,Sofia Marquez,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-11187,Ops Wiki,Sofia Marquez,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10628,Ops Wiki,Sofia Marquez,20,Call this week,10 pricing page visits and 1 integration connected (no email reply yet).
+ACC-11162,Marketing Team,Daniel Okafor,20,Call first,Replied Ready to Buy (moved up a band); 9 pricing page visits and 1 integration connected.
+ACC-10262,Roadmap & Planning,Ethan Brooks,20,Call this week,8 pricing page visits and 1 integration connected; email reply marked Wrong Person / Referral.
+ACC-10683,Ops Wiki,Sofia Marquez,20,Call this week,7 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10054,Client Projects,Sofia Marquez,20,Call first,Replied Active Evaluation (moved up a band); 6 pricing page visits and 1 integration connected.
+ACC-10982,Team Home,Sofia Marquez,20,Call this week,"5 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10120,Marketing Team,Ethan Brooks,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10168,Team Home,Daniel Okafor,20,Call first,"Replied Ready to Buy (moved up a band); 4 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10558,Design Studio,Daniel Okafor,20,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 4 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10242,Ops Wiki,Sofia Marquez,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10891,Engineering Docs,Sofia Marquez,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-11118,Team Home,Sofia Marquez,20,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10952,Design Studio,Sofia Marquez,20,Call first,"Replied Active Evaluation (moved up a band); 2 integrations connected, 2 pricing page visits, and 2 teamspaces."
+ACC-10335,Roadmap & Planning,Sofia Marquez,20,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 10 pricing page visits and 1 integration connected.
+ACC-10276,Marketing Team,Ethan Brooks,20,Call this week,9 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10670,Engineering Docs,Sofia Marquez,20,Call this week,9 pricing page visits and 1 integration connected; email reply marked Timing / Not Now.
+ACC-10899,Client Projects,Ethan Brooks,20,Nurture,Replied Not Interested / Competitor (moved down a band); 9 pricing page visits and 1 integration connected.
+ACC-11166,Company Handbook,Sofia Marquez,20,Call this week,9 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10984,Ops Wiki,Ethan Brooks,20,Nurture,Replied Not Interested / Competitor (moved down a band); 7 pricing page visits and 1 integration connected.
+ACC-10215,Design Studio,Daniel Okafor,20,Call first,Replied Active Evaluation (moved up a band); 6 pricing page visits and 1 integration connected.
+ACC-10234,Product & Eng Hub,Sofia Marquez,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10512,Marketing Team,Ethan Brooks,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10524,Product & Eng Hub,Sofia Marquez,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10806,Client Projects,Daniel Okafor,20,Call this week,"4 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10086,Design Studio,Daniel Okafor,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10310,Marketing Team,Daniel Okafor,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10424,Product & Eng Hub,Ethan Brooks,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10457,Client Projects,Daniel Okafor,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Out of Office / Auto-Reply."
+ACC-10726,Sales Playbook,Ethan Brooks,20,Call this week,"3 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10905,Design Studio,Ethan Brooks,20,Nurture,"Replied Not Interested / Competitor (moved down a band); 3 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10243,Roadmap & Planning,Ethan Brooks,20,Call first,Replied Active Evaluation (moved up a band); 12 pricing page visits and 1 integration connected.
+ACC-10142,Roadmap & Planning,Daniel Okafor,20,Call this week,10 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10526,Product & Eng Hub,Daniel Okafor,20,Call this week,10 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10486,Team Home,Ethan Brooks,20,Call this week,9 pricing page visits and 1 integration connected; email reply marked Wrong Person / Referral.
+ACC-10993,Client Projects,Ethan Brooks,20,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 9 pricing page visits and 1 integration connected.
+ACC-10545,Roadmap & Planning,Ethan Brooks,20,Call this week,8 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10904,Ops Wiki,Ethan Brooks,20,Call this week,8 pricing page visits and 1 integration connected; email reply marked Timing / Not Now.
+ACC-10076,Engineering Docs,Ethan Brooks,20,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 7 pricing page visits and 1 integration connected.
+ACC-10294,Team Home,Daniel Okafor,20,Call this week,7 pricing page visits and 1 integration connected; email reply marked Timing / Not Now.
+ACC-10782,Client Projects,Sofia Marquez,20,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 7 pricing page visits and 1 integration connected.
+ACC-10278,Roadmap & Planning,Sofia Marquez,20,Call this week,"5 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10431,Company Handbook,Ethan Brooks,20,Call this week,"5 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10587,Ops Wiki,Sofia Marquez,20,Call first,"Replied Active Evaluation (moved up a band); 4 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10037,Roadmap & Planning,Daniel Okafor,19,Call this week,"10 weekly active users, 9 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10945,Roadmap & Planning,Daniel Okafor,19,Call this week,"9 company seats, 9 weekly active users, and 1 pricing page visit (no email reply yet)."
+ACC-10436,Roadmap & Planning,Ethan Brooks,19,Call this week,"9 company seats, 8 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10024,Client Projects,Daniel Okafor,19,Call this week,"9 company seats, 8 weekly active users, and 1 integration connected (no email reply yet)."
+ACC-10516,Ops Wiki,Sofia Marquez,19,Call this week,"9 company seats, 6 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10327,Product & Eng Hub,Ethan Brooks,19,Call this week,"9 company seats, 6 weekly active users, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10482,Engineering Docs,Daniel Okafor,19,Call this week,"9 company seats, 1 integration connected, and 1 pricing page visit; email reply marked Timing / Not Now."
+ACC-10523,Roadmap & Planning,Ethan Brooks,19,Call first,"Replied Ready to Buy (moved up a band); 9 company seats, 1 integration connected, and 1 pricing page visit."
+ACC-10824,Marketing Team,Ethan Brooks,19,Call this week,"9 company seats, 1 integration connected, and 1 pricing page visit (no email reply yet)."
+ACC-11079,Engineering Docs,Sofia Marquez,19,Call first,"Replied Ready to Buy (moved up a band); 10 weekly active users, 8 company seats, and 1 pricing page visit."
+ACC-11188,Client Projects,Sofia Marquez,19,Call this week,"10 weekly active users, 8 company seats, and 1 integration connected; email reply marked Out of Office / Auto-Reply."
+ACC-10605,Ops Wiki,Sofia Marquez,19,Call this week,"8 company seats, 7 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10197,Sales Playbook,Ethan Brooks,19,Call first,"Replied Active Evaluation (moved up a band); 8 company seats, 7 weekly active users, and 1 pricing page visit."
+ACC-10305,Ops Wiki,Ethan Brooks,19,Nurture,"8 company seats, 7 weekly active users, and 1 pricing page visit (no email reply yet)."
+ACC-10053,Sales Playbook,Daniel Okafor,19,Nurture,"Replied Not Interested / Competitor; 8 company seats, 6 weekly active users, and 1 pricing page visit."
+ACC-10266,Product & Eng Hub,Daniel Okafor,19,Nurture,"8 company seats, 2 pricing page visits, and 1 integration connected (no email reply yet)."
+ACC-10354,Design Studio,Ethan Brooks,19,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 8 company seats, 2 pricing page visits, and 1 integration connected."
+ACC-10856,Marketing Team,Sofia Marquez,19,Nurture,"8 company seats, 2 pricing page visits, and 1 integration connected (no email reply yet)."
+ACC-10023,Client Projects,Sofia Marquez,19,Call this week,"Replied Active Evaluation (moved up a band); 8 company seats, 1 integration connected, and 1 pricing page visit."
+ACC-10326,Product & Eng Hub,Sofia Marquez,19,Nurture,"10 weekly active users, 7 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10447,Roadmap & Planning,Daniel Okafor,19,Call this week,"Replied Active Evaluation (moved up a band); 9 weekly active users, 7 company seats, and 1 pricing page visit."
+ACC-10391,Sales Playbook,Sofia Marquez,19,Nurture,"8 weekly active users, 7 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10580,Engineering Docs,Ethan Brooks,19,Nurture,"8 weekly active users, 7 company seats, and 2 pricing page visits; email reply marked Wrong Person / Referral."
+ACC-10505,Sales Playbook,Daniel Okafor,19,Nurture,"8 weekly active users, 7 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-11041,Client Projects,Ethan Brooks,19,Nurture,"8 weekly active users, 7 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10525,Team Home,Ethan Brooks,19,Call this week,"Replied Ready to Buy (moved up a band); 7 company seats, 6 weekly active users, and 1 integration connected."
+ACC-10143,Product & Eng Hub,Ethan Brooks,19,Nurture,"7 company seats, 2 pricing page visits, and 1 integration connected; email reply marked Out of Office / Auto-Reply."
+ACC-11023,Client Projects,Ethan Brooks,19,Nurture,"7 company seats, 1 integration connected, and 1 pricing page visit (no email reply yet)."
+ACC-11160,Client Projects,Sofia Marquez,19,Nurture,"7 company seats, 1 integration connected, and 1 pricing page visit; email reply marked Timing / Not Now."
+ACC-10709,Design Studio,Sofia Marquez,19,Nurture,"7 company seats, 1 integration connected, and 1 pricing page visit; email reply marked Timing / Not Now."
+ACC-11136,Client Projects,Sofia Marquez,19,Nurture,"9 weekly active users, 6 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10048,Product & Eng Hub,Ethan Brooks,19,Nurture,"9 weekly active users, 6 company seats, and 1 integration connected (no email reply yet)."
+ACC-10164,Team Home,Ethan Brooks,19,Nurture,"Replied Not Interested / Competitor; 8 weekly active users, 6 company seats, and 1 pricing page visit."
+ACC-10493,Ops Wiki,Daniel Okafor,19,Call this week,"Replied Active Evaluation (moved up a band); 7 weekly active users, 6 company seats, and 2 pricing page visits."
+ACC-10659,Ops Wiki,Ethan Brooks,19,Nurture,"7 weekly active users, 6 company seats, and 1 integration connected; email reply marked Timing / Not Now."
+ACC-10797,Team Home,Daniel Okafor,19,Call this week,"Replied Ready to Buy (moved up a band); 6 company seats, 6 weekly active users, and 1 integration connected."
+ACC-10030,Roadmap & Planning,Daniel Okafor,19,Call this week,"Replied Active Evaluation (moved up a band); 6 company seats, 2 pricing page visits, and 1 integration connected."
+ACC-10954,Marketing Team,Ethan Brooks,19,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 6 company seats, 1 integration connected, and 1 pricing page visit."
+ACC-10153,Client Projects,Daniel Okafor,19,Call this week,"Replied Ready to Buy (moved up a band); 6 company seats, 1 integration connected, and 1 pricing page visit."
+ACC-11123,Client Projects,Ethan Brooks,19,Call this week,"Replied Active Evaluation (moved up a band); 6 company seats, 1 integration connected, and 1 pricing page visit."
+ACC-11048,Roadmap & Planning,Ethan Brooks,19,Nurture,"9 weekly active users, 5 company seats, and 1 integration connected (no email reply yet)."
+ACC-11051,Ops Wiki,Ethan Brooks,19,Nurture,"9 weekly active users, 5 company seats, and 1 integration connected; email reply marked Out of Office / Auto-Reply."
+ACC-10425,Product & Eng Hub,Ethan Brooks,19,Nurture,"8 weekly active users, 5 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10400,Marketing Team,Sofia Marquez,19,Nurture,"6 weekly active users, 5 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10931,Team Home,Ethan Brooks,19,Nurture,"6 weekly active users, 5 company seats, and 1 integration connected (no email reply yet)."
+ACC-11092,Company Handbook,Sofia Marquez,19,Nurture,"Replied Not Interested / Competitor; 6 weekly active users, 5 company seats, and 1 integration connected."
+ACC-11152,Marketing Team,Ethan Brooks,19,Nurture,"5 company seats, 1 integration connected, and 1 pricing page visit (no email reply yet)."
+ACC-10259,Engineering Docs,Sofia Marquez,19,Call this week,Replied Active Evaluation (moved up a band); 11 pricing page visits and 2 teamspaces.
+ACC-10629,Roadmap & Planning,Sofia Marquez,19,Call this week,Replied Active Evaluation (moved up a band); 11 pricing page visits and 2 teamspaces.
+ACC-10358,Roadmap & Planning,Daniel Okafor,19,Nurture,10 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10863,Ops Wiki,Sofia Marquez,19,Nurture,10 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10132,Sales Playbook,Sofia Marquez,19,Nurture,8 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10835,Engineering Docs,Sofia Marquez,19,Call this week,Replied Active Evaluation (moved up a band); 7 pricing page visits and 2 teamspaces.
+ACC-10061,Company Handbook,Sofia Marquez,19,Nurture,6 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10426,Company Handbook,Daniel Okafor,19,Nurture,10 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10052,Product & Eng Hub,Daniel Okafor,19,Call this week,Replied Active Evaluation (moved up a band); 9 pricing page visits and 2 teamspaces.
+ACC-10539,Product & Eng Hub,Sofia Marquez,19,Call this week,Replied Active Evaluation (moved up a band); 9 pricing page visits and 2 teamspaces.
+ACC-10012,Company Handbook,Ethan Brooks,19,Call this week,Replied Ready to Buy (moved up a band); 7 pricing page visits and 2 teamspaces.
+ACC-10561,Team Home,Daniel Okafor,19,Call this week,Replied Ready to Buy (moved up a band); 7 pricing page visits and 2 teamspaces.
+ACC-10247,Marketing Team,Sofia Marquez,19,Nurture,6 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10564,Client Projects,Ethan Brooks,19,Nurture,6 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10766,Design Studio,Ethan Brooks,19,Nurture,13 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10101,Team Home,Ethan Brooks,19,Call this week,Replied Active Evaluation (moved up a band); 12 pricing page visits and 2 teamspaces.
+ACC-10678,Team Home,Sofia Marquez,19,Nurture,10 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10072,Marketing Team,Daniel Okafor,19,Nurture,9 pricing page visits and 2 teamspaces; email reply marked Timing / Not Now.
+ACC-11067,Design Studio,Ethan Brooks,19,Nurture,8 pricing page visits and 2 teamspaces; email reply marked Wrong Person / Referral.
+ACC-10877,Roadmap & Planning,Daniel Okafor,19,Nurture,7 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-11133,Company Handbook,Ethan Brooks,19,Nurture,6 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-11138,Ops Wiki,Daniel Okafor,19,Nurture,13 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10873,Ops Wiki,Sofia Marquez,19,Nurture,12 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10795,Team Home,Sofia Marquez,19,Nurture,11 pricing page visits and 2 teamspaces; email reply marked Out of Office / Auto-Reply.
+ACC-10334,Ops Wiki,Sofia Marquez,19,Nurture,9 pricing page visits and 2 teamspaces; email reply marked Timing / Not Now.
+ACC-10172,Sales Playbook,Ethan Brooks,19,Nurture,7 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-11151,Product & Eng Hub,Ethan Brooks,19,Nurture,7 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10321,Design Studio,Daniel Okafor,19,Nurture,6 pricing page visits and 2 teamspaces; email reply marked Timing / Not Now.
+ACC-10527,Product & Eng Hub,Sofia Marquez,19,Nurture,6 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10317,Ops Wiki,Daniel Okafor,18,Nurture,"4 teamspaces, 9 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10793,Engineering Docs,Sofia Marquez,18,Nurture,"4 teamspaces, 9 company seats, and 1 pricing page visit; email reply marked Timing / Not Now."
+ACC-10445,Engineering Docs,Sofia Marquez,18,Nurture,"4 teamspaces, 8 company seats, and 8 weekly active users; email reply marked Out of Office / Auto-Reply."
+ACC-10711,Company Handbook,Daniel Okafor,18,Nurture,"4 teamspaces, 8 company seats, and 1 integration connected (no email reply yet)."
+ACC-10765,Engineering Docs,Ethan Brooks,18,Nurture,"4 teamspaces, 7 company seats, and 7 weekly active users; email reply marked Wrong Person / Referral."
+ACC-10637,Product & Eng Hub,Ethan Brooks,18,Call this week,"Replied Active Evaluation (moved up a band); 4 teamspaces, 6 company seats, and 2 pricing page visits."
+ACC-10340,Ops Wiki,Daniel Okafor,18,Nurture,"4 teamspaces, 7 weekly active users, and 5 company seats; email reply marked Timing / Not Now."
+ACC-10515,Team Home,Ethan Brooks,18,Nurture,"4 teamspaces, 9 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10570,Ops Wiki,Sofia Marquez,16,Call this week,Replied Active Evaluation (moved up a band); 10 company seats and 2 teamspaces.
+ACC-10831,Engineering Docs,Ethan Brooks,16,Nurture,2 integrations connected and 7 company seats (no email reply yet).
+ACC-11192,Sales Playbook,Ethan Brooks,16,Nurture,2 integrations connected and 6 company seats (no email reply yet).
+ACC-10385,Team Home,Sofia Marquez,16,Nurture,5 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10065,Sales Playbook,Sofia Marquez,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10209,Marketing Team,Sofia Marquez,16,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 4 pricing page visits and 1 integration connected.
+ACC-10388,Sales Playbook,Sofia Marquez,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10687,Ops Wiki,Sofia Marquez,16,Nurture,3 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10719,Client Projects,Ethan Brooks,16,Nurture,5 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10860,Marketing Team,Daniel Okafor,16,Nurture,5 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10118,Team Home,Sofia Marquez,16,Call this week,Replied Ready to Buy (moved up a band); 4 pricing page visits and 1 integration connected.
+ACC-10912,Client Projects,Daniel Okafor,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-11107,Roadmap & Planning,Ethan Brooks,16,Nurture,4 pricing page visits and 1 integration connected; email reply marked Wrong Person / Referral.
+ACC-10169,Marketing Team,Ethan Brooks,16,Nurture,3 pricing page visits and 1 integration connected; email reply marked Timing / Not Now.
+ACC-10644,Product & Eng Hub,Ethan Brooks,16,Nurture,3 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10032,Team Home,Ethan Brooks,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-11198,Company Handbook,Sofia Marquez,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10033,Engineering Docs,Sofia Marquez,16,Nurture,3 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10141,Ops Wiki,Ethan Brooks,16,Nurture,3 pricing page visits and 1 integration connected; email reply marked Timing / Not Now.
+ACC-10636,Team Home,Ethan Brooks,16,Nurture,3 pricing page visits and 1 integration connected; email reply marked Timing / Not Now.
+ACC-10407,Roadmap & Planning,Ethan Brooks,16,Nurture,5 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10414,Client Projects,Ethan Brooks,16,Nurture,5 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10148,Sales Playbook,Ethan Brooks,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10672,Product & Eng Hub,Ethan Brooks,16,Call this week,Replied Active Evaluation (moved up a band); 4 pricing page visits and 1 integration connected.
+ACC-10815,Marketing Team,Ethan Brooks,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10942,Sales Playbook,Ethan Brooks,16,Call this week,Replied Active Evaluation (moved up a band); 4 pricing page visits and 1 integration connected.
+ACC-11077,Client Projects,Sofia Marquez,16,Nurture,4 pricing page visits and 1 integration connected (no email reply yet).
+ACC-11114,Engineering Docs,Ethan Brooks,16,Call this week,Replied Active Evaluation (moved up a band); 4 pricing page visits and 1 integration connected.
+ACC-10042,Roadmap & Planning,Ethan Brooks,16,Call this week,Replied Active Evaluation (moved up a band); 3 pricing page visits and 1 integration connected.
+ACC-10113,Marketing Team,Ethan Brooks,16,Call this week,Replied Active Evaluation (moved up a band); 3 pricing page visits and 1 integration connected.
+ACC-10174,Marketing Team,Ethan Brooks,16,Nurture,3 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10411,Sales Playbook,Ethan Brooks,16,Nurture,3 pricing page visits and 1 integration connected; email reply marked Wrong Person / Referral.
+ACC-11193,Team Home,Sofia Marquez,16,Nurture,3 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10077,Sales Playbook,Ethan Brooks,15,Nurture,"10 weekly active users, 9 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10930,Company Handbook,Ethan Brooks,15,Call this week,"Replied Active Evaluation (moved up a band); 9 company seats, 9 weekly active users, and 1 integration connected."
+ACC-10410,Design Studio,Ethan Brooks,15,Nurture,"9 company seats, 7 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10446,Marketing Team,Sofia Marquez,15,Nurture,"9 company seats, 6 weekly active users, and 2 pricing page visits (no email reply yet)."
+ACC-10253,Roadmap & Planning,Sofia Marquez,15,Call this week,"Replied Ready to Buy (moved up a band); 9 company seats, 6 weekly active users, and 1 pricing page visit."
+ACC-10978,Ops Wiki,Ethan Brooks,15,Nurture,"9 company seats, 6 weekly active users, and 1 pricing page visit (no email reply yet)."
+ACC-10732,Roadmap & Planning,Ethan Brooks,15,Nurture,"9 company seats, 1 integration connected, and 1 pricing page visit; email reply marked Wrong Person / Referral."
+ACC-10088,Engineering Docs,Ethan Brooks,15,Nurture,"9 weekly active users, 8 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10710,Roadmap & Planning,Daniel Okafor,15,Nurture,"Replied Not Interested / Competitor; 8 company seats, 2 pricing page visits, and 1 integration connected."
+ACC-10226,Ops Wiki,Daniel Okafor,15,Nurture,"7 company seats, 2 pricing page visits, and 1 integration connected; email reply marked Wrong Person / Referral."
+ACC-10477,Marketing Team,Daniel Okafor,15,Nurture,"9 weekly active users, 6 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10444,Design Studio,Sofia Marquez,15,Nurture,"8 weekly active users, 6 company seats, and 2 pricing page visits; email reply marked Timing / Not Now."
+ACC-10241,Design Studio,Ethan Brooks,15,Nurture,"6 company seats, 1 integration connected, and 1 pricing page visit (no email reply yet)."
+ACC-10389,Product & Eng Hub,Sofia Marquez,15,Nurture,"10 weekly active users, 5 company seats, and 1 integration connected (no email reply yet)."
+ACC-10762,Ops Wiki,Daniel Okafor,15,Nurture,"9 weekly active users, 5 company seats, and 1 pricing page visit (no email reply yet)."
+ACC-10691,Product & Eng Hub,Sofia Marquez,15,Nurture,"6 weekly active users, 5 company seats, and 2 pricing page visits (no email reply yet)."
+ACC-10826,Team Home,Ethan Brooks,15,Nurture,"9 weekly active users, 1 integration connected, and 1 pricing page visit (no email reply yet)."
+ACC-10018,Company Handbook,Sofia Marquez,15,Call this week,"Replied Active Evaluation (moved up a band); 7 pricing page visits, 2 company seats, and 2 weekly active users."
+ACC-10619,Sales Playbook,Daniel Okafor,15,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 6 pricing page visits, 2 company seats, and 2 weekly active users."
+ACC-10729,Product & Eng Hub,Daniel Okafor,15,Nurture,5 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10752,Engineering Docs,Sofia Marquez,15,Nurture,5 pricing page visits and 2 teamspaces; email reply marked Student / Education Inquiry.
+ACC-10559,Company Handbook,Daniel Okafor,15,Call this week,"Replied Ready to Buy (moved up a band); 10 pricing page visits, 2 company seats, and 1 weekly active user."
+ACC-10049,Product & Eng Hub,Daniel Okafor,15,Call this week,"Replied Active Evaluation (moved up a band); 9 pricing page visits, 2 company seats, and 1 weekly active user."
+ACC-10675,Product & Eng Hub,Sofia Marquez,15,Nurture,"7 pricing page visits, 2 company seats, and 1 weekly active user (no email reply yet)."
+ACC-10349,Engineering Docs,Ethan Brooks,15,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 6 pricing page visits, 2 company seats, and 1 weekly active user."
+ACC-10651,Engineering Docs,Sofia Marquez,15,Nurture,"6 pricing page visits, 2 company seats, and 1 weekly active user (no email reply yet)."
+ACC-10968,Team Home,Ethan Brooks,15,Nurture,"6 pricing page visits, 2 company seats, and 1 weekly active user; email reply marked Wrong Person / Referral."
+ACC-10376,Roadmap & Planning,Ethan Brooks,15,Nurture,5 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10705,Sales Playbook,Daniel Okafor,15,Nurture,4 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10851,Sales Playbook,Sofia Marquez,15,Nurture,4 pricing page visits and 2 teamspaces; email reply marked Wrong Person / Referral.
+ACC-10190,Product & Eng Hub,Ethan Brooks,15,Nurture,3 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10210,Engineering Docs,Sofia Marquez,15,Nurture,3 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10615,Ops Wiki,Ethan Brooks,15,Call this week,"Replied Active Evaluation (moved up a band); 10 pricing page visits, 2 weekly active users, and 1 company seat."
+ACC-10745,Roadmap & Planning,Ethan Brooks,15,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 10 pricing page visits, 2 weekly active users, and 1 company seat."
+ACC-10063,Marketing Team,Daniel Okafor,15,Nurture,"8 pricing page visits, 2 weekly active users, and 1 company seat (no email reply yet)."
+ACC-10785,Roadmap & Planning,Sofia Marquez,15,Nurture,"8 pricing page visits, 2 weekly active users, and 1 company seat; email reply marked Wrong Person / Referral."
+ACC-10025,Company Handbook,Ethan Brooks,15,Nurture,"7 pricing page visits, 2 weekly active users, and 1 company seat; email reply marked Timing / Not Now."
+ACC-10248,Roadmap & Planning,Sofia Marquez,15,Nurture,"7 pricing page visits, 2 weekly active users, and 1 company seat (no email reply yet)."
+ACC-10602,Roadmap & Planning,Sofia Marquez,15,Nurture,"6 pricing page visits, 2 weekly active users, and 1 company seat (no email reply yet)."
+ACC-10875,Design Studio,Sofia Marquez,15,Nurture,"6 pricing page visits, 2 weekly active users, and 1 company seat; email reply marked Out of Office / Auto-Reply."
+ACC-11183,Ops Wiki,Sofia Marquez,15,Nurture,"Replied Not Interested / Competitor; 6 pricing page visits, 2 weekly active users, and 1 company seat."
+ACC-10068,Ops Wiki,Daniel Okafor,15,Nurture,5 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10893,Ops Wiki,Ethan Brooks,15,Nurture,5 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10959,Roadmap & Planning,Sofia Marquez,15,Nurture,4 pricing page visits and 2 teamspaces; email reply marked Out of Office / Auto-Reply.
+ACC-11132,Team Home,Ethan Brooks,15,Call this week,Replied Active Evaluation (moved up a band); 4 pricing page visits and 2 teamspaces.
+ACC-10233,Marketing Team,Daniel Okafor,15,Nurture,3 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-11057,Ops Wiki,Daniel Okafor,15,Nurture,3 pricing page visits and 2 teamspaces; email reply marked Timing / Not Now.
+ACC-10324,Company Handbook,Sofia Marquez,15,Call this week,"Replied Active Evaluation (moved up a band); 13 pricing page visits, 1 company seat, and 1 weekly active user."
+ACC-10790,Team Home,Ethan Brooks,15,Nurture,"13 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10671,Roadmap & Planning,Sofia Marquez,15,Nurture,"12 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10442,Marketing Team,Ethan Brooks,15,Nurture,"10 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10613,Marketing Team,Daniel Okafor,15,Nurture,"6 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10159,Roadmap & Planning,Daniel Okafor,15,Nurture,5 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10287,Team Home,Daniel Okafor,15,Call this week,Replied Active Evaluation (moved up a band); 5 pricing page visits and 2 teamspaces.
+ACC-10428,Ops Wiki,Ethan Brooks,15,Nurture,5 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10572,Sales Playbook,Sofia Marquez,15,Nurture,5 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10594,Ops Wiki,Sofia Marquez,15,Nurture,4 pricing page visits and 2 teamspaces; email reply marked Wrong Person / Referral.
+ACC-10346,Design Studio,Daniel Okafor,15,Nurture,3 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10611,Client Projects,Ethan Brooks,15,Nurture,3 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10990,Product & Eng Hub,Daniel Okafor,15,Nurture,3 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10368,Product & Eng Hub,Ethan Brooks,14,Nurture,"9 company seats, 9 weekly active users, and 2 teamspaces (no email reply yet)."
+ACC-10521,Team Home,Sofia Marquez,14,Nurture,"Replied Not Interested / Competitor; 9 company seats, 8 weekly active users, and 3 teamspaces."
+ACC-10569,Design Studio,Sofia Marquez,14,Nurture,"9 company seats, 2 pricing page visits, and 2 teamspaces (no email reply yet)."
+ACC-10900,Team Home,Ethan Brooks,14,Call this week,"Replied Ready to Buy (moved up a band); 9 company seats, 1 integration connected, and 3 teamspaces."
+ACC-10467,Product & Eng Hub,Daniel Okafor,14,Nurture,"Replied Not Interested / Competitor; 9 weekly active users, 8 company seats, and 3 teamspaces."
+ACC-10898,Marketing Team,Ethan Brooks,14,Nurture,"8 company seats, 8 weekly active users, and 3 teamspaces; email reply marked Timing / Not Now."
+ACC-10703,Team Home,Ethan Brooks,14,Nurture,"8 company seats, 6 weekly active users, and 3 teamspaces (no email reply yet)."
+ACC-10265,Product & Eng Hub,Sofia Marquez,14,Call this week,"Replied Ready to Buy (moved up a band); 8 company seats, 2 pricing page visits, and 3 teamspaces."
+ACC-10074,Product & Eng Hub,Sofia Marquez,14,Nurture,"8 company seats, 2 pricing page visits, and 3 teamspaces (no email reply yet)."
+ACC-10874,Company Handbook,Ethan Brooks,14,Nurture,"8 company seats, 2 pricing page visits, and 2 teamspaces (no email reply yet)."
+ACC-10034,Sales Playbook,Ethan Brooks,14,Nurture,"8 company seats, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10501,Company Handbook,Ethan Brooks,14,Nurture,"7 company seats, 7 weekly active users, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10518,Engineering Docs,Sofia Marquez,14,Nurture,"7 company seats, 1 pricing page visit, and 2 teamspaces (no email reply yet)."
+ACC-10820,Ops Wiki,Sofia Marquez,14,Nurture,"7 company seats, 1 pricing page visit, and 2 teamspaces (no email reply yet)."
+ACC-10320,Client Projects,Daniel Okafor,14,Nurture,"7 company seats, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10386,Team Home,Ethan Brooks,14,Nurture,"7 company seats, 2 pricing page visits, and 2 teamspaces (no email reply yet)."
+ACC-10370,Company Handbook,Sofia Marquez,14,Call this week,"Replied Active Evaluation (moved up a band); 7 company seats, 1 pricing page visit, and 3 teamspaces."
+ACC-11199,Product & Eng Hub,Daniel Okafor,14,Nurture,"7 company seats, 1 pricing page visit, and 3 teamspaces (no email reply yet)."
+ACC-11072,Ops Wiki,Sofia Marquez,14,Nurture,"9 weekly active users, 6 company seats, and 2 teamspaces (no email reply yet)."
+ACC-10928,Engineering Docs,Ethan Brooks,14,Nurture,"Replied Not Interested / Competitor; 6 company seats, 2 pricing page visits, and 3 teamspaces."
+ACC-10975,Roadmap & Planning,Ethan Brooks,14,Nurture,"6 company seats, 1 pricing page visit, and 3 teamspaces; email reply marked Student / Education Inquiry."
+ACC-10724,Product & Eng Hub,Sofia Marquez,14,Nurture,"6 company seats, 1 integration connected, and 3 teamspaces (no email reply yet)."
+ACC-10720,Roadmap & Planning,Sofia Marquez,14,Nurture,"6 company seats, 1 pricing page visit, and 2 teamspaces (no email reply yet)."
+ACC-10784,Ops Wiki,Ethan Brooks,14,Nurture,"6 company seats, 1 pricing page visit, and 3 teamspaces (no email reply yet)."
+ACC-10029,Engineering Docs,Ethan Brooks,14,Nurture,"6 company seats, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10840,Roadmap & Planning,Ethan Brooks,14,Nurture,"6 company seats, 1 integration connected, and 3 teamspaces (no email reply yet)."
+ACC-10082,Client Projects,Sofia Marquez,14,Nurture,"6 company seats, 2 pricing page visits, and 2 teamspaces (no email reply yet)."
+ACC-10595,Client Projects,Ethan Brooks,14,Nurture,"6 company seats, 1 pricing page visit, and 2 teamspaces (no email reply yet)."
+ACC-10842,Sales Playbook,Daniel Okafor,14,Nurture,"10 weekly active users, 5 company seats, and 3 teamspaces; email reply marked Timing / Not Now."
+ACC-10485,Marketing Team,Sofia Marquez,14,Nurture,"8 weekly active users, 5 company seats, and 3 teamspaces (no email reply yet)."
+ACC-11032,Ops Wiki,Ethan Brooks,14,Nurture,"Replied Not Interested / Competitor; 5 company seats, 1 integration connected, and 2 teamspaces."
+ACC-10356,Team Home,Sofia Marquez,14,Nurture,"5 company seats, 1 pricing page visit, and 2 teamspaces (no email reply yet)."
+ACC-11069,Ops Wiki,Sofia Marquez,14,Nurture,"8 weekly active users, 1 pricing page visit, and 3 teamspaces (no email reply yet)."
+ACC-10673,Engineering Docs,Sofia Marquez,14,Nurture,"7 weekly active users, 1 pricing page visit, and 3 teamspaces (no email reply yet)."
+ACC-10614,Marketing Team,Ethan Brooks,14,Nurture,"7 weekly active users, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10078,Client Projects,Sofia Marquez,14,Call this week,"Replied Active Evaluation (moved up a band); 6 weekly active users, 1 integration connected, and 3 teamspaces."
+ACC-10503,Client Projects,Daniel Okafor,14,Nurture,"6 weekly active users, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-11124,Ops Wiki,Ethan Brooks,14,Nurture,"2 pricing page visits, 1 integration connected, and 3 teamspaces; email reply marked Timing / Not Now."
+ACC-10894,Roadmap & Planning,Daniel Okafor,14,Nurture,"2 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-11018,Client Projects,Sofia Marquez,14,Nurture,"2 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10003,Product & Eng Hub,Ethan Brooks,14,Call this week,"Replied Active Evaluation (moved up a band); 2 pricing page visits, 1 integration connected, and 2 teamspaces."
+ACC-10257,Design Studio,Daniel Okafor,14,Nurture,"2 pricing page visits, 1 integration connected, and 2 teamspaces (no email reply yet)."
+ACC-10848,Ops Wiki,Daniel Okafor,14,Nurture,"2 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Wrong Person / Referral."
+ACC-10852,Team Home,Sofia Marquez,14,Nurture,"2 pricing page visits, 1 integration connected, and 2 teamspaces; email reply marked Timing / Not Now."
+ACC-10935,Company Handbook,Ethan Brooks,13,Nurture,4 teamspaces and 9 weekly active users (no email reply yet).
+ACC-10040,Marketing Team,Sofia Marquez,13,Call this week,Replied Active Evaluation (moved up a band); 4 teamspaces and 2 pricing page visits.
+ACC-10399,Company Handbook,Daniel Okafor,12,Nurture,"10 company seats, 3 weekly active users, and 1 teamspace (no email reply yet)."
+ACC-10681,Sales Playbook,Sofia Marquez,11,Nurture,"5 pricing page visits, 2 company seats, and 2 weekly active users; email reply marked Wrong Person / Referral."
+ACC-11001,Product & Eng Hub,Sofia Marquez,11,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 5 pricing page visits, 2 company seats, and 2 weekly active users."
+ACC-10105,Design Studio,Sofia Marquez,11,Nurture,"4 pricing page visits, 2 company seats, and 2 weekly active users (no email reply yet)."
+ACC-10350,Marketing Team,Sofia Marquez,11,Nurture,"Replied Not Interested / Competitor; 4 pricing page visits, 2 company seats, and 2 weekly active users."
+ACC-10788,Design Studio,Sofia Marquez,11,Nurture,"4 pricing page visits, 2 company seats, and 2 weekly active users (no email reply yet)."
+ACC-10768,Team Home,Ethan Brooks,11,Nurture,"3 pricing page visits, 2 company seats, and 2 weekly active users (no email reply yet)."
+ACC-10841,Client Projects,Ethan Brooks,11,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 pricing page visits, 2 company seats, and 2 weekly active users."
+ACC-10903,Client Projects,Ethan Brooks,11,Call this week,"Replied Active Evaluation (moved up a band); 3 pricing page visits, 2 company seats, and 2 weekly active users."
+ACC-10175,Marketing Team,Daniel Okafor,11,Nurture,"3 pricing page visits, 2 company seats, and 1 weekly active user (no email reply yet)."
+ACC-10261,Marketing Team,Sofia Marquez,11,Call this week,"Replied Active Evaluation (moved up a band); 3 pricing page visits, 2 company seats, and 1 weekly active user."
+ACC-10643,Ops Wiki,Sofia Marquez,11,Nurture,"3 pricing page visits, 2 company seats, and 1 weekly active user (no email reply yet)."
+ACC-10114,Team Home,Ethan Brooks,11,Nurture,"4 pricing page visits, 2 weekly active users, and 1 company seat (no email reply yet)."
+ACC-10216,Design Studio,Sofia Marquez,11,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 4 pricing page visits, 2 weekly active users, and 1 company seat."
+ACC-11080,Sales Playbook,Sofia Marquez,11,Nurture,"4 pricing page visits, 2 weekly active users, and 1 company seat (no email reply yet)."
+ACC-11191,Marketing Team,Ethan Brooks,11,Nurture,"4 pricing page visits, 2 weekly active users, and 1 company seat (no email reply yet)."
+ACC-10015,Sales Playbook,Sofia Marquez,11,Nurture,"3 pricing page visits, 2 weekly active users, and 1 company seat (no email reply yet)."
+ACC-10291,Client Projects,Sofia Marquez,11,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 3 pricing page visits, 2 weekly active users, and 1 company seat."
+ACC-10238,Product & Eng Hub,Daniel Okafor,11,Nurture,"Replied Not Interested / Competitor; 4 pricing page visits, 1 company seat, and 1 weekly active user."
+ACC-11148,Ops Wiki,Ethan Brooks,11,Nurture,"4 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10300,Engineering Docs,Sofia Marquez,11,Nurture,"3 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10337,Company Handbook,Ethan Brooks,11,Nurture,"3 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10556,Roadmap & Planning,Ethan Brooks,11,Nurture,"3 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-11149,Engineering Docs,Sofia Marquez,11,Nurture,"3 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10608,Client Projects,Ethan Brooks,10,Nurture,9 company seats and 1 pricing page visit (no email reply yet).
+ACC-10665,Ops Wiki,Daniel Okafor,10,Nurture,9 company seats and 2 pricing page visits (no email reply yet).
+ACC-10888,Sales Playbook,Sofia Marquez,10,Call this week,Replied Active Evaluation (moved up a band); 8 weekly active users and 5 company seats.
+ACC-10661,Sales Playbook,Daniel Okafor,10,Call this week,Replied Active Evaluation (moved up a band); 5 company seats and 1 pricing page visit.
+ACC-10963,Design Studio,Sofia Marquez,10,Nurture,5 company seats and 2 pricing page visits (no email reply yet).
+ACC-10478,Ops Wiki,Sofia Marquez,10,Nurture,2 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10557,Company Handbook,Ethan Brooks,10,Call this week,Replied Active Evaluation (moved up a band); 2 pricing page visits and 1 integration connected.
+ACC-10741,Engineering Docs,Sofia Marquez,10,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 pricing page visits and 1 integration connected.
+ACC-11134,Client Projects,Ethan Brooks,10,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 pricing page visits and 1 integration connected.
+ACC-11141,Design Studio,Daniel Okafor,10,Nurture,2 pricing page visits and 1 integration connected (no email reply yet).
+ACC-10004,Marketing Team,Sofia Marquez,9,Nurture,7 company seats and 3 teamspaces (no email reply yet).
+ACC-10597,Marketing Team,Sofia Marquez,9,Call this week,Replied Active Evaluation (moved up a band); 6 company seats and 2 teamspaces.
+ACC-10181,Company Handbook,Ethan Brooks,9,Nurture,Replied Not Interested / Competitor; 5 company seats and 3 teamspaces.
+ACC-10206,Ops Wiki,Sofia Marquez,9,Nurture,6 weekly active users and 3 teamspaces (no email reply yet).
+ACC-10573,Product & Eng Hub,Sofia Marquez,9,Nurture,2 pricing page visits and 2 teamspaces; email reply marked Wrong Person / Referral.
+ACC-10773,Product & Eng Hub,Sofia Marquez,9,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 1 integration connected and 3 teamspaces.
+ACC-10420,Engineering Docs,Ethan Brooks,9,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 pricing page visits and 3 teamspaces.
+ACC-10290,Sales Playbook,Sofia Marquez,9,Call this week,Replied Active Evaluation (moved up a band); 1 pricing page visit and 2 teamspaces.
+ACC-11059,Product & Eng Hub,Ethan Brooks,9,Nurture,1 pricing page visit and 3 teamspaces (no email reply yet).
+ACC-10939,Roadmap & Planning,Sofia Marquez,9,Nurture,2 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-11189,Marketing Team,Ethan Brooks,9,Do Not Contact,Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 2 pricing page visits and 2 teamspaces.
+ACC-10502,Product & Eng Hub,Ethan Brooks,9,Nurture,2 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10359,Client Projects,Sofia Marquez,9,Nurture,2 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-11196,Team Home,Sofia Marquez,9,Nurture,2 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10246,Ops Wiki,Ethan Brooks,9,Nurture,2 pricing page visits and 2 teamspaces (no email reply yet).
+ACC-10781,Design Studio,Daniel Okafor,5,Do Not Contact,"Do not contact: replied Unsubscribe / Do Not Contact (suppressed for compliance); 5 company seats, 5 weekly active users, and 1 teamspace."
+ACC-10295,Product & Eng Hub,Ethan Brooks,5,Nurture,"2 pricing page visits, 2 company seats, and 1 weekly active user (no email reply yet)."
+ACC-10064,Engineering Docs,Ethan Brooks,5,Nurture,"2 pricing page visits, 1 company seat, and 1 weekly active user; email reply marked Wrong Person / Referral."
+ACC-10069,Roadmap & Planning,Sofia Marquez,5,Nurture,"2 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10336,Company Handbook,Daniel Okafor,5,Nurture,"2 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10803,Ops Wiki,Ethan Brooks,5,Nurture,"2 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10966,Client Projects,Sofia Marquez,5,Nurture,"2 pricing page visits, 1 company seat, and 1 weekly active user (no email reply yet)."
+ACC-10759,Student Projects,Sofia Marquez,0,Nurture,University workspace with 250 student signups and 25 company seats; routed to Nurture.
+ACC-10036,Student Projects,Ethan Brooks,0,Nurture,University workspace with 360 student signups and 25 company seats; routed to Nurture.
+ACC-10950,Campus Clubs,Ethan Brooks,0,Nurture,University workspace with 331 student signups and 24 company seats; routed to Nurture.
+ACC-10303,Class of 2027,Daniel Okafor,0,Nurture,University workspace with 205 student signups and 24 company seats; routed to Nurture.
+ACC-10887,Research Group,Ethan Brooks,0,Nurture,University workspace with 245 student signups and 24 company seats; routed to Nurture.
+ACC-10895,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 266 student signups and 24 company seats; routed to Nurture.
+ACC-10035,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 257 student signups and 24 company seats; routed to Nurture.
+ACC-10416,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 368 student signups and 24 company seats; routed to Nurture.
+ACC-10189,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 206 student signups and 23 company seats; routed to Nurture.
+ACC-10932,Student Projects,Ethan Brooks,0,Nurture,University workspace with 214 student signups and 23 company seats; routed to Nurture.
+ACC-10927,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 306 student signups and 23 company seats; routed to Nurture.
+ACC-11081,Research Group,Ethan Brooks,0,Do Not Contact,University workspace with 312 student signups and 23 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10838,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 261 student signups and 23 company seats; routed to Nurture.
+ACC-10282,Research Group,Ethan Brooks,0,Nurture,University workspace with 372 student signups and 23 company seats; routed to Nurture.
+ACC-10106,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 350 student signups and 23 company seats; routed to Nurture.
+ACC-10869,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 367 student signups and 23 company seats; routed to Nurture.
+ACC-10466,Campus Clubs,Sofia Marquez,0,Nurture,University workspace with 256 student signups and 23 company seats; routed to Nurture.
+ACC-10812,Class of 2027,Ethan Brooks,0,Nurture,University workspace with 218 student signups and 22 company seats; routed to Nurture.
+ACC-10455,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 209 student signups and 22 company seats; routed to Nurture.
+ACC-10038,Class of 2027,Daniel Okafor,0,Nurture,University workspace with 330 student signups and 22 company seats; routed to Nurture.
+ACC-10005,Class of 2027,Ethan Brooks,0,Nurture,University workspace with 276 student signups and 21 company seats; routed to Nurture.
+ACC-10429,Class of 2027,Ethan Brooks,0,Nurture,University workspace with 182 student signups and 21 company seats; routed to Nurture.
+ACC-10917,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 156 student signups and 21 company seats; routed to Nurture.
+ACC-10822,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 242 student signups and 21 company seats; routed to Nurture.
+ACC-10953,Research Group,Ethan Brooks,0,Nurture,University workspace with 250 student signups and 20 company seats; routed to Nurture.
+ACC-11126,Research Group,Ethan Brooks,0,Nurture,University workspace with 300 student signups and 20 company seats; routed to Nurture.
+ACC-10490,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 277 student signups and 20 company seats; routed to Nurture.
+ACC-10271,Research Group,Sofia Marquez,0,Nurture,University workspace with 260 student signups and 20 company seats; routed to Nurture.
+ACC-10925,Student Projects,Ethan Brooks,0,Nurture,University workspace with 372 student signups and 20 company seats; routed to Nurture.
+ACC-10408,Research Group,Sofia Marquez,0,Nurture,University workspace with 341 student signups and 20 company seats; routed to Nurture.
+ACC-10616,Campus Clubs,Ethan Brooks,0,Nurture,University workspace with 335 student signups and 20 company seats; routed to Nurture.
+ACC-10091,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 207 student signups and 20 company seats; routed to Nurture.
+ACC-10108,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 231 student signups and 19 company seats; routed to Nurture.
+ACC-10171,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 250 student signups and 19 company seats; routed to Nurture.
+ACC-10553,Student Projects,Ethan Brooks,0,Nurture,University workspace with 278 student signups and 19 company seats; routed to Nurture.
+ACC-10830,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 202 student signups and 19 company seats; routed to Nurture.
+ACC-11003,Campus Clubs,Sofia Marquez,0,Nurture,University workspace with 239 student signups and 19 company seats; routed to Nurture.
+ACC-10195,Course Notes,Sofia Marquez,0,Nurture,University workspace with 367 student signups and 19 company seats; routed to Nurture.
+ACC-10702,Dorm Council,Daniel Okafor,0,Nurture,University workspace with 375 student signups and 19 company seats; routed to Nurture.
+ACC-11093,Research Group,Sofia Marquez,0,Nurture,University workspace with 318 student signups and 19 company seats; routed to Nurture.
+ACC-11019,Course Notes,Daniel Okafor,0,Nurture,University workspace with 271 student signups and 19 company seats; routed to Nurture.
+ACC-10733,Student Projects,Ethan Brooks,0,Nurture,University workspace with 237 student signups and 19 company seats; routed to Nurture.
+ACC-11154,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 352 student signups and 19 company seats; routed to Nurture.
+ACC-10624,Research Group,Sofia Marquez,0,Do Not Contact,University workspace with 301 student signups and 18 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10961,Dorm Council,Daniel Okafor,0,Nurture,University workspace with 260 student signups and 18 company seats; routed to Nurture.
+ACC-10378,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 204 student signups and 18 company seats; routed to Nurture.
+ACC-10298,Research Group,Ethan Brooks,0,Do Not Contact,University workspace with 375 student signups and 18 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10530,Course Notes,Ethan Brooks,0,Nurture,University workspace with 371 student signups and 18 company seats; routed to Nurture.
+ACC-10986,Research Group,Daniel Okafor,0,Nurture,University workspace with 175 student signups and 18 company seats; routed to Nurture.
+ACC-10715,Campus Clubs,Ethan Brooks,0,Nurture,University workspace with 227 student signups and 18 company seats; routed to Nurture.
+ACC-10701,Course Notes,Sofia Marquez,0,Nurture,University workspace with 210 student signups and 18 company seats; routed to Nurture.
+ACC-11002,Class of 2027,Daniel Okafor,0,Nurture,University workspace with 200 student signups and 18 company seats; routed to Nurture.
+ACC-10341,Course Notes,Ethan Brooks,0,Nurture,University workspace with 267 student signups and 18 company seats; routed to Nurture.
+ACC-10907,Student Projects,Sofia Marquez,0,Nurture,University workspace with 214 student signups and 18 company seats; routed to Nurture.
+ACC-11045,Student Projects,Ethan Brooks,0,Nurture,University workspace with 355 student signups and 17 company seats; routed to Nurture.
+ACC-10689,Research Group,Daniel Okafor,0,Nurture,University workspace with 351 student signups and 17 company seats; routed to Nurture.
+ACC-11137,Research Group,Ethan Brooks,0,Nurture,University workspace with 304 student signups and 17 company seats; routed to Nurture.
+ACC-10819,Student Projects,Ethan Brooks,0,Nurture,University workspace with 370 student signups and 17 company seats; routed to Nurture.
+ACC-10314,Course Notes,Ethan Brooks,0,Nurture,University workspace with 303 student signups and 16 company seats; routed to Nurture.
+ACC-10576,Course Notes,Sofia Marquez,0,Do Not Contact,University workspace with 158 student signups and 16 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10946,Dorm Council,Daniel Okafor,0,Nurture,University workspace with 179 student signups and 16 company seats; routed to Nurture.
+ACC-10285,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 267 student signups and 16 company seats; routed to Nurture.
+ACC-10948,Campus Clubs,Sofia Marquez,0,Nurture,University workspace with 340 student signups and 16 company seats; routed to Nurture.
+ACC-11049,Course Notes,Sofia Marquez,0,Nurture,University workspace with 303 student signups and 16 company seats; routed to Nurture.
+ACC-11017,Course Notes,Sofia Marquez,0,Nurture,University workspace with 193 student signups and 16 company seats; routed to Nurture.
+ACC-10706,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 323 student signups and 15 company seats; routed to Nurture.
+ACC-10918,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 379 student signups and 15 company seats; routed to Nurture.
+ACC-10834,Research Group,Ethan Brooks,0,Nurture,University workspace with 358 student signups and 15 company seats; routed to Nurture.
+ACC-10373,Student Projects,Ethan Brooks,0,Nurture,University workspace with 322 student signups and 15 company seats; routed to Nurture.
+ACC-10911,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 381 student signups and 15 company seats; routed to Nurture.
+ACC-10972,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 61 student signups and 15 company seats; routed to Nurture.
+ACC-11050,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 74 student signups and 15 company seats; routed to Nurture.
+ACC-10923,District Staff,Sofia Marquez,0,Nurture,K-12 school workspace with 99 student signups and 15 company seats; routed to Nurture.
+ACC-10814,Research Group,Ethan Brooks,0,Nurture,University workspace with 311 student signups and 14 company seats; routed to Nurture.
+ACC-10448,Student Projects,Ethan Brooks,0,Nurture,University workspace with 249 student signups and 14 company seats; routed to Nurture.
+ACC-10693,Dorm Council,Daniel Okafor,0,Nurture,University workspace with 306 student signups and 14 company seats; routed to Nurture.
+ACC-10700,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 193 student signups and 14 company seats; routed to Nurture.
+ACC-10119,Course Notes,Ethan Brooks,0,Nurture,University workspace with 200 student signups and 14 company seats; routed to Nurture.
+ACC-10949,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 245 student signups and 14 company seats; routed to Nurture.
+ACC-11194,Student Projects,Sofia Marquez,0,Nurture,University workspace with 225 student signups and 14 company seats; routed to Nurture.
+ACC-11100,Student Projects,Sofia Marquez,0,Nurture,University workspace with 280 student signups and 14 company seats; routed to Nurture.
+ACC-11101,Classroom Hub,Sofia Marquez,0,Nurture,K-12 school workspace with 105 student signups and 14 company seats; routed to Nurture.
+ACC-10133,Homework Board,Daniel Okafor,0,Nurture,K-12 school workspace with 93 student signups and 14 company seats; routed to Nurture.
+ACC-10958,School Clubs,Sofia Marquez,0,Nurture,K-12 school workspace with 103 student signups and 14 company seats; routed to Nurture.
+ACC-10173,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 85 student signups and 14 company seats; routed to Nurture.
+ACC-10251,Research Group,Ethan Brooks,0,Nurture,University workspace with 286 student signups and 13 company seats; routed to Nurture.
+ACC-11082,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 288 student signups and 13 company seats; routed to Nurture.
+ACC-10344,Course Notes,Ethan Brooks,0,Nurture,University workspace with 358 student signups and 13 company seats; routed to Nurture.
+ACC-10645,School Clubs,Sofia Marquez,0,Nurture,K-12 school workspace with 83 student signups and 13 company seats; routed to Nurture.
+ACC-10126,Grade 8 Science,Ethan Brooks,0,Nurture,K-12 school workspace with 97 student signups and 13 company seats; routed to Nurture.
+ACC-10104,District Staff,Daniel Okafor,0,Nurture,K-12 school workspace with 88 student signups and 13 company seats; routed to Nurture.
+ACC-10871,Classroom Hub,Sofia Marquez,0,Do Not Contact,K-12 school workspace with 62 student signups and 13 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10418,Student Projects,Sofia Marquez,0,Nurture,University workspace with 367 student signups and 12 company seats; routed to Nurture.
+ACC-10707,Research Group,Ethan Brooks,0,Nurture,University workspace with 264 student signups and 12 company seats; routed to Nurture.
+ACC-10462,Class of 2027,Ethan Brooks,0,Nurture,University workspace with 255 student signups and 12 company seats; routed to Nurture.
+ACC-10735,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 367 student signups and 12 company seats; routed to Nurture.
+ACC-10145,Course Notes,Ethan Brooks,0,Nurture,University workspace with 338 student signups and 12 company seats; routed to Nurture.
+ACC-10506,Student Projects,Ethan Brooks,0,Do Not Contact,University workspace with 252 student signups and 12 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10955,Student Projects,Sofia Marquez,0,Nurture,University workspace with 357 student signups and 12 company seats; routed to Nurture.
+ACC-11058,Classroom Hub,Ethan Brooks,0,Nurture,K-12 school workspace with 100 student signups and 12 company seats; routed to Nurture.
+ACC-10111,School Clubs,Daniel Okafor,0,Nurture,K-12 school workspace with 67 student signups and 12 company seats; routed to Nurture.
+ACC-10403,Classroom Hub,Daniel Okafor,0,Nurture,K-12 school workspace with 82 student signups and 12 company seats; routed to Nurture.
+ACC-10818,School Clubs,Daniel Okafor,0,Nurture,K-12 school workspace with 90 student signups and 12 company seats; routed to Nurture.
+ACC-10056,School Clubs,Ethan Brooks,0,Nurture,K-12 school workspace with 105 student signups and 12 company seats; routed to Nurture.
+ACC-10500,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 65 student signups and 12 company seats; routed to Nurture.
+ACC-10799,Grade 8 Science,Sofia Marquez,0,Do Not Contact,K-12 school workspace with 95 student signups and 12 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10468,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 197 student signups and 11 company seats; routed to Nurture.
+ACC-10085,Course Notes,Ethan Brooks,0,Nurture,University workspace with 286 student signups and 11 company seats; routed to Nurture.
+ACC-11104,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 347 student signups and 11 company seats; routed to Nurture.
+ACC-10744,Research Group,Sofia Marquez,0,Nurture,University workspace with 278 student signups and 11 company seats; routed to Nurture.
+ACC-10879,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 194 student signups and 11 company seats; routed to Nurture.
+ACC-10575,Student Projects,Daniel Okafor,0,Nurture,University workspace with 190 student signups and 11 company seats; routed to Nurture.
+ACC-10976,Homework Board,Ethan Brooks,0,Nurture,K-12 school workspace with 84 student signups and 11 company seats; routed to Nurture.
+ACC-10439,Homework Board,Sofia Marquez,0,Nurture,K-12 school workspace with 103 student signups and 11 company seats; routed to Nurture.
+ACC-10919,Grade 8 Science,Daniel Okafor,0,Nurture,K-12 school workspace with 83 student signups and 11 company seats; routed to Nurture.
+ACC-10381,Grade 8 Science,Sofia Marquez,0,Do Not Contact,K-12 school workspace with 109 student signups and 11 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10020,District Staff,Ethan Brooks,0,Nurture,K-12 school workspace with 100 student signups and 11 company seats; routed to Nurture.
+ACC-10228,Research Group,Sofia Marquez,0,Nurture,University workspace with 357 student signups and 10 company seats; routed to Nurture.
+ACC-10723,Class of 2027,Ethan Brooks,0,Nurture,University workspace with 292 student signups and 10 company seats; routed to Nurture.
+ACC-10014,Student Projects,Daniel Okafor,0,Nurture,University workspace with 238 student signups and 10 company seats; routed to Nurture.
+ACC-10979,Class of 2027,Ethan Brooks,0,Nurture,University workspace with 314 student signups and 10 company seats; routed to Nurture.
+ACC-11190,District Staff,Daniel Okafor,0,Do Not Contact,K-12 school workspace with 110 student signups and 10 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10639,District Staff,Ethan Brooks,0,Nurture,K-12 school workspace with 85 student signups and 10 company seats; routed to Nurture.
+ACC-10621,District Staff,Sofia Marquez,0,Nurture,K-12 school workspace with 102 student signups and 10 company seats; routed to Nurture.
+ACC-10434,School Clubs,Ethan Brooks,0,Nurture,K-12 school workspace with 83 student signups and 10 company seats; routed to Nurture.
+ACC-10231,Homework Board,Ethan Brooks,0,Nurture,K-12 school workspace with 72 student signups and 10 company seats; routed to Nurture.
+ACC-10760,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 75 student signups and 10 company seats; routed to Nurture.
+ACC-10464,School Clubs,Ethan Brooks,0,Nurture,K-12 school workspace with 79 student signups and 10 company seats; routed to Nurture.
+ACC-10460,Grade 8 Science,Daniel Okafor,0,Nurture,K-12 school workspace with 76 student signups and 10 company seats; routed to Nurture.
+ACC-11034,Campus Clubs,Ethan Brooks,0,Nurture,University workspace with 253 student signups and 9 company seats; routed to Nurture.
+ACC-10920,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 254 student signups and 9 company seats; routed to Nurture.
+ACC-10471,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 327 student signups and 9 company seats; routed to Nurture.
+ACC-10269,Course Notes,Sofia Marquez,0,Nurture,University workspace with 316 student signups and 9 company seats; routed to Nurture.
+ACC-11174,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 359 student signups and 9 company seats; routed to Nurture.
+ACC-10139,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 180 student signups and 9 company seats; routed to Nurture.
+ACC-10365,Course Notes,Sofia Marquez,0,Nurture,University workspace with 350 student signups and 9 company seats; routed to Nurture.
+ACC-10367,Campus Clubs,Ethan Brooks,0,Nurture,University workspace with 180 student signups and 9 company seats; routed to Nurture.
+ACC-11110,Student Projects,Ethan Brooks,0,Nurture,University workspace with 215 student signups and 9 company seats; routed to Nurture.
+ACC-10071,Student Projects,Sofia Marquez,0,Nurture,University workspace with 253 student signups and 9 company seats; routed to Nurture.
+ACC-10634,School Clubs,Sofia Marquez,0,Nurture,K-12 school workspace with 90 student signups and 9 company seats; routed to Nurture.
+ACC-10474,Classroom Hub,Daniel Okafor,0,Do Not Contact,K-12 school workspace with 61 student signups and 9 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11163,District Staff,Ethan Brooks,0,Nurture,K-12 school workspace with 88 student signups and 9 company seats; routed to Nurture.
+ACC-10712,Homework Board,Sofia Marquez,0,Nurture,K-12 school workspace with 94 student signups and 9 company seats; routed to Nurture.
+ACC-10202,Classroom Hub,Daniel Okafor,0,Nurture,K-12 school workspace with 99 student signups and 9 company seats; routed to Nurture.
+ACC-10089,Homework Board,Sofia Marquez,0,Do Not Contact,K-12 school workspace with 78 student signups and 9 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11000,Homework Board,Ethan Brooks,0,Nurture,K-12 school workspace with 71 student signups and 9 company seats; routed to Nurture.
+ACC-10200,Grade 8 Science,Daniel Okafor,0,Nurture,K-12 school workspace with 72 student signups and 9 company seats; routed to Nurture.
+ACC-11074,Research Group,Ethan Brooks,0,Nurture,University workspace with 203 student signups and 8 company seats; routed to Nurture.
+ACC-10255,Research Group,Sofia Marquez,0,Nurture,University workspace with 305 student signups and 8 company seats; routed to Nurture.
+ACC-10401,Course Notes,Ethan Brooks,0,Nurture,University workspace with 245 student signups and 8 company seats; routed to Nurture.
+ACC-10451,Student Projects,Ethan Brooks,0,Do Not Contact,University workspace with 353 student signups and 8 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11025,Class of 2027,Daniel Okafor,0,Nurture,University workspace with 318 student signups and 8 company seats; routed to Nurture.
+ACC-10140,Course Notes,Daniel Okafor,0,Nurture,University workspace with 281 student signups and 8 company seats; routed to Nurture.
+ACC-10936,Dorm Council,Sofia Marquez,0,Nurture,University workspace with 377 student signups and 8 company seats; routed to Nurture.
+ACC-10549,Course Notes,Ethan Brooks,0,Nurture,University workspace with 358 student signups and 8 company seats; routed to Nurture.
+ACC-10890,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 110 student signups and 8 company seats; routed to Nurture.
+ACC-11036,Classroom Hub,Ethan Brooks,0,Nurture,K-12 school workspace with 86 student signups and 8 company seats; routed to Nurture.
+ACC-10325,Homework Board,Daniel Okafor,0,Nurture,K-12 school workspace with 72 student signups and 8 company seats; routed to Nurture.
+ACC-10630,School Clubs,Daniel Okafor,0,Nurture,K-12 school workspace with 93 student signups and 8 company seats; routed to Nurture.
+ACC-11098,Dorm Council,Daniel Okafor,0,Nurture,University workspace with 163 student signups and 7 company seats; routed to Nurture.
+ACC-11143,Course Notes,Sofia Marquez,0,Nurture,University workspace with 239 student signups and 7 company seats; routed to Nurture.
+ACC-10083,Class of 2027,Daniel Okafor,0,Nurture,University workspace with 206 student signups and 7 company seats; routed to Nurture.
+ACC-11010,Research Group,Daniel Okafor,0,Nurture,University workspace with 163 student signups and 7 company seats; routed to Nurture.
+ACC-11135,Classroom Hub,Ethan Brooks,0,Nurture,K-12 school workspace with 73 student signups and 7 company seats; routed to Nurture.
+ACC-11040,School Clubs,Sofia Marquez,0,Nurture,K-12 school workspace with 68 student signups and 7 company seats; routed to Nurture.
+ACC-10041,Classroom Hub,Ethan Brooks,0,Nurture,K-12 school workspace with 85 student signups and 7 company seats; routed to Nurture.
+ACC-10656,Research Group,Sofia Marquez,0,Nurture,University workspace with 380 student signups and 6 company seats; routed to Nurture.
+ACC-10130,Dorm Council,Daniel Okafor,0,Nurture,University workspace with 353 student signups and 6 company seats; routed to Nurture.
+ACC-11112,Class of 2027,Ethan Brooks,0,Nurture,University workspace with 320 student signups and 6 company seats; routed to Nurture.
+ACC-10591,Student Projects,Ethan Brooks,0,Nurture,University workspace with 345 student signups and 6 company seats; routed to Nurture.
+ACC-10938,Class of 2027,Daniel Okafor,0,Nurture,University workspace with 199 student signups and 6 company seats; routed to Nurture.
+ACC-10633,District Staff,Ethan Brooks,0,Nurture,K-12 school workspace with 101 student signups and 6 company seats; routed to Nurture.
+ACC-10115,School Clubs,Ethan Brooks,0,Nurture,K-12 school workspace with 86 student signups and 6 company seats; routed to Nurture.
+ACC-10647,School Clubs,Daniel Okafor,0,Nurture,K-12 school workspace with 62 student signups and 6 company seats; routed to Nurture.
+ACC-10441,District Staff,Sofia Marquez,0,Nurture,K-12 school workspace with 85 student signups and 6 company seats; routed to Nurture.
+ACC-11013,Grade 8 Science,Ethan Brooks,0,Nurture,K-12 school workspace with 79 student signups and 6 company seats; routed to Nurture.
+ACC-11102,School Clubs,Ethan Brooks,0,Nurture,K-12 school workspace with 77 student signups and 6 company seats; routed to Nurture.
+ACC-10965,Classroom Hub,Daniel Okafor,0,Do Not Contact,K-12 school workspace with 86 student signups and 6 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10239,Campus Clubs,Sofia Marquez,0,Nurture,University workspace with 202 student signups and 5 company seats; routed to Nurture.
+ACC-11111,Class of 2027,Sofia Marquez,0,Do Not Contact,University workspace with 343 student signups and 5 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10734,Campus Clubs,Sofia Marquez,0,Nurture,University workspace with 196 student signups and 5 company seats; routed to Nurture.
+ACC-10013,Research Group,Ethan Brooks,0,Nurture,University workspace with 355 student signups and 5 company seats; routed to Nurture.
+ACC-10007,Research Group,Daniel Okafor,0,Nurture,University workspace with 350 student signups and 5 company seats; routed to Nurture.
+ACC-10652,Student Projects,Ethan Brooks,0,Do Not Contact,University workspace with 185 student signups and 5 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11172,Class of 2027,Daniel Okafor,0,Nurture,University workspace with 165 student signups and 5 company seats; routed to Nurture.
+ACC-10743,Research Group,Daniel Okafor,0,Nurture,University workspace with 318 student signups and 5 company seats; routed to Nurture.
+ACC-10924,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 251 student signups and 5 company seats; routed to Nurture.
+ACC-10547,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 329 student signups and 5 company seats; routed to Nurture.
+ACC-10165,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 241 student signups and 5 company seats; routed to Nurture.
+ACC-10017,Grade 8 Science,Ethan Brooks,0,Nurture,K-12 school workspace with 71 student signups and 5 company seats; routed to Nurture.
+ACC-11060,Grade 8 Science,Daniel Okafor,0,Nurture,K-12 school workspace with 70 student signups and 5 company seats; routed to Nurture.
+ACC-10690,District Staff,Ethan Brooks,0,Do Not Contact,K-12 school workspace with 102 student signups and 5 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10617,District Staff,Sofia Marquez,0,Nurture,K-12 school workspace with 74 student signups and 5 company seats; routed to Nurture.
+ACC-10044,School Clubs,Daniel Okafor,0,Nurture,K-12 school workspace with 91 student signups and 5 company seats; routed to Nurture.
+ACC-10862,Classroom Hub,Sofia Marquez,0,Nurture,K-12 school workspace with 103 student signups and 5 company seats; routed to Nurture.
+ACC-10823,Classroom Hub,Ethan Brooks,0,Nurture,K-12 school workspace with 91 student signups and 5 company seats; routed to Nurture.
+ACC-11127,Homework Board,Sofia Marquez,0,Nurture,K-12 school workspace with 90 student signups and 5 company seats; routed to Nurture.
+ACC-10837,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 65 student signups and 5 company seats; routed to Nurture.
+ACC-10179,Student Projects,Daniel Okafor,0,Nurture,University workspace with 356 student signups and 4 company seats; routed to Nurture.
+ACC-10177,Course Notes,Sofia Marquez,0,Do Not Contact,University workspace with 367 student signups and 4 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10603,Dorm Council,Sofia Marquez,0,Do Not Contact,University workspace with 162 student signups and 4 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10967,Dorm Council,Ethan Brooks,0,Nurture,University workspace with 155 student signups and 4 company seats; routed to Nurture.
+ACC-10565,Course Notes,Daniel Okafor,0,Nurture,University workspace with 198 student signups and 4 company seats; routed to Nurture.
+ACC-10277,Class of 2027,Sofia Marquez,0,Nurture,University workspace with 194 student signups and 4 company seats; routed to Nurture.
+ACC-10453,Research Group,Sofia Marquez,0,Nurture,University workspace with 225 student signups and 4 company seats; routed to Nurture.
+ACC-10427,Grade 8 Science,Ethan Brooks,0,Nurture,K-12 school workspace with 82 student signups and 4 company seats; routed to Nurture.
+ACC-10343,District Staff,Sofia Marquez,0,Nurture,K-12 school workspace with 96 student signups and 4 company seats; routed to Nurture.
+ACC-10956,District Staff,Sofia Marquez,0,Nurture,K-12 school workspace with 89 student signups and 4 company seats; routed to Nurture.
+ACC-10489,Grade 8 Science,Daniel Okafor,0,Nurture,K-12 school workspace with 103 student signups and 4 company seats; routed to Nurture.
+ACC-10866,Grade 8 Science,Daniel Okafor,0,Nurture,K-12 school workspace with 94 student signups and 4 company seats; routed to Nurture.
+ACC-10396,Homework Board,Daniel Okafor,0,Nurture,K-12 school workspace with 101 student signups and 4 company seats; routed to Nurture.
+ACC-10937,School Clubs,Ethan Brooks,0,Nurture,K-12 school workspace with 71 student signups and 4 company seats; routed to Nurture.
+ACC-11042,Grade 8 Science,Ethan Brooks,0,Nurture,K-12 school workspace with 85 student signups and 4 company seats; routed to Nurture.
+ACC-10137,Grade 8 Science,Ethan Brooks,0,Nurture,K-12 school workspace with 61 student signups and 4 company seats; routed to Nurture.
+ACC-10836,Homework Board,Sofia Marquez,0,Nurture,K-12 school workspace with 81 student signups and 4 company seats; routed to Nurture.
+ACC-11062,Campus Clubs,Daniel Okafor,0,Nurture,University workspace with 311 student signups and 3 company seats; routed to Nurture.
+ACC-10738,Campus Clubs,Sofia Marquez,0,Nurture,University workspace with 361 student signups and 3 company seats; routed to Nurture.
+ACC-10747,Research Group,Daniel Okafor,0,Nurture,University workspace with 344 student signups and 3 company seats; routed to Nurture.
+ACC-11007,Research Group,Sofia Marquez,0,Nurture,University workspace with 367 student signups and 3 company seats; routed to Nurture.
+ACC-10110,Homework Board,Ethan Brooks,0,Nurture,K-12 school workspace with 61 student signups and 3 company seats; routed to Nurture.
+ACC-11145,Classroom Hub,Sofia Marquez,0,Do Not Contact,K-12 school workspace with 92 student signups and 3 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11006,Grade 8 Science,Ethan Brooks,0,Nurture,K-12 school workspace with 60 student signups and 3 company seats; routed to Nurture.
+ACC-10125,Classroom Hub,Sofia Marquez,0,Do Not Contact,K-12 school workspace with 79 student signups and 3 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11087,Grade 8 Science,Sofia Marquez,0,Nurture,K-12 school workspace with 85 student signups and 3 company seats; routed to Nurture.
+ACC-10016,Classroom Hub,Ethan Brooks,0,Do Not Contact,K-12 school workspace with 88 student signups and 3 company seats; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10469,Classroom Hub,Sofia Marquez,0,Nurture,K-12 school workspace with 101 student signups and 3 company seats; routed to Nurture.
+ACC-10254,Homework Board,Sofia Marquez,0,Nurture,K-12 school workspace with 104 student signups and 2 company seats; routed to Nurture.
+ACC-10150,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10235,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10357,Side Project,Ethan Brooks,0,Do Not Contact,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10006,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10021,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10022,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10026,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10027,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10055,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10073,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10096,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10121,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10122,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10129,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10166,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10176,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10245,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10258,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10263,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10304,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10311,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10383,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10397,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10404,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10405,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10419,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10480,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10510,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10522,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10583,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10593,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10631,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10641,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10642,My Notes,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10650,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10660,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10692,Freelance Work,Sofia Marquez,0,Do Not Contact,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10708,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10736,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10742,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10746,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10770,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10774,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10792,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10828,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10882,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10884,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10896,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10926,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10974,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10992,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11008,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11012,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11016,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11031,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11088,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11094,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11097,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11105,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11108,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11121,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11167,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10002,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10009,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10057,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10058,Side Project,Ethan Brooks,0,Do Not Contact,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10075,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10092,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10095,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10098,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10102,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10123,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10124,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10127,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10134,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10144,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10147,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10151,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10170,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10180,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10185,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10187,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10193,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10194,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10199,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10203,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10205,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10213,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10217,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10218,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10219,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10221,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10227,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10252,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10260,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10267,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10297,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10302,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10313,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10319,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10330,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10332,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10342,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10360,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10364,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10371,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10372,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10379,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10393,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10394,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10412,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10421,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10423,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10443,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10456,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10459,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10465,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10476,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10484,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10492,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10494,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10504,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10507,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10513,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10519,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10533,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10546,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10548,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10550,My Notes,Ethan Brooks,0,Do Not Contact,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10555,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10568,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10581,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10589,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10600,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10609,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10622,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10627,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10646,My Notes,Sofia Marquez,0,Do Not Contact,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10662,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10667,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10669,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10674,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10685,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10695,My Notes,Daniel Okafor,0,Do Not Contact,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10696,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10716,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10721,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10737,My Notes,Sofia Marquez,0,Do Not Contact,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10739,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10749,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10777,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10796,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10805,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10807,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10811,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10816,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10843,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10855,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10864,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10867,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10868,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10878,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10957,Side Project,Sofia Marquez,0,Do Not Contact,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10960,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10970,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10971,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10977,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10980,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10988,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11004,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11014,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11022,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11026,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11037,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11053,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11054,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11061,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11063,Freelance Work,Ethan Brooks,0,Do Not Contact,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11068,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11073,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11078,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11090,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11095,My Notes,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11109,My Notes,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11129,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11150,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11161,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11164,My Notes,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11170,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11176,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11186,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11197,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10001,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10039,Habit Tracker,Ethan Brooks,0,Do Not Contact,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10050,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10066,My Notes,Sofia Marquez,0,Do Not Contact,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10090,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10093,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10094,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10099,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10131,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10149,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10155,Freelance Work,Sofia Marquez,0,Do Not Contact,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10160,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10161,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10182,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10183,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10184,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10192,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10214,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10222,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10249,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10279,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10288,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10289,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10293,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10301,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10306,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10307,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10308,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10309,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10312,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10316,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10333,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10345,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10352,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10374,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10377,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10382,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10384,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10395,Freelance Work,Sofia Marquez,0,Do Not Contact,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10398,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10430,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10432,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10440,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10458,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10472,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10473,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10479,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10487,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10495,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10497,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10499,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10508,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10529,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10536,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10538,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10554,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10560,My Notes,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10578,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10588,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10596,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10612,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10618,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10623,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10625,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10640,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10658,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10668,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10686,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10699,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10713,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10725,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10728,Personal Planner,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10730,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10753,Side Project,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10756,Habit Tracker,Sofia Marquez,0,Do Not Contact,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-10764,Habit Tracker,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10767,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10776,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10778,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10794,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10808,My Notes,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10817,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10825,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10833,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10839,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10844,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10847,Personal Planner,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10876,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10883,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10886,Freelance Work,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10892,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10906,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10914,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10921,Reading List,Daniel Okafor,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10962,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10969,Habit Tracker,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10987,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10989,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10991,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-10997,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11015,Personal Planner,Sofia Marquez,0,Do Not Contact,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; replied Unsubscribe / Do Not Contact; suppressed to Do Not Contact.
+ACC-11024,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11043,Reading List,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11064,My Notes,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11117,Freelance Work,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11122,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11125,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11139,Habit Tracker,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11159,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11165,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (yahoo.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11169,Side Project,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11171,Reading List,Sofia Marquez,0,Nurture,Personal email workspace (outlook.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11177,Personal Planner,Daniel Okafor,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11185,Freelance Work,Sofia Marquez,0,Nurture,Personal email workspace (icloud.com) with 0 company seats and 1 weekly active user; routed to Nurture.
+ACC-11200,Side Project,Ethan Brooks,0,Nurture,Personal email workspace (gmail.com) with 0 company seats and 1 weekly active user; routed to Nurture.

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notion Q3 2026 | SDR Call List Dashboard</title>
+  <style>
+    :root {
+      --bg: #f7f6f3;
+      --surface: #ffffff;
+      --border: #e5e4df;
+      --text: #1f1f1f;
+      --muted: #6b6b67;
+      --accent: #2383e2;
+      --accent-soft: #eef5fd;
+      --green: #0f7b6c;
+      --green-bg: #e7f6f2;
+      --green-border: #9fd8cb;
+      --amber: #b45309;
+      --amber-bg: #fef3c7;
+      --red: #c53030;
+      --red-bg: #fde8e8;
+      --slate: #4b5563;
+      --slate-bg: #f3f4f6;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .sheet-link {
+      font-size: 13px;
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-weight: 500;
+    }
+    .sheet-link:hover { background: var(--accent-soft); }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+    }
+    .stat-value {
+      font-size: 22px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .panel h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .lookup-controls {
+      display: grid;
+      grid-template-columns: 1.2fr auto 1.3fr;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 780px) {
+      .lookup-controls { grid-template-columns: 1fr; }
+    }
+
+    input[type="text"], select {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 14px;
+      border: 1px solid #d1d0cb;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--text);
+      outline: none;
+    }
+    input[type="text"]:focus, select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(35, 131, 226, 0.14);
+    }
+
+    button.primary {
+      padding: 10px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      background: var(--text);
+      color: #fff;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    button.primary:hover { background: #373737; }
+
+    .not-found {
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: var(--amber-bg);
+      border: 1px solid #f5d08a;
+      color: #7c2d12;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .result-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      background: #fcfcfb;
+    }
+    .result-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .result-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .result-sub {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+    .badge-paying {
+      background: var(--green-bg);
+      color: var(--green);
+      border: 1.5px solid var(--green-border);
+      padding: 6px 12px;
+      font-size: 13px;
+    }
+    .badge-call-first { background: #fee2e2; color: #b91c1c; }
+    .badge-call-week { background: #fef3c7; color: #92400e; }
+    .badge-nurture { background: var(--slate-bg); color: var(--slate); }
+    .badge-dnc { background: #1f2937; color: #ffffff; }
+    .badge-domain { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+    .paying-alert {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      border-radius: 8px;
+      background: var(--green-bg);
+      border: 1px solid var(--green-border);
+      color: #0b5d52;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 640px) {
+      .metrics-row { grid-template-columns: 1fr; }
+    }
+    .metric-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .metric-box .k {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .metric-box .v {
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .reason-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .reason-box .k {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .reason-box .v {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filter-btn {
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .filter-btn:hover { background: var(--bg); }
+    .filter-btn.active {
+      background: var(--text);
+      color: #fff;
+      border-color: var(--text);
+    }
+
+    .table-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th {
+      text-align: left;
+      padding: 10px 12px;
+      background: #f5f4f0;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #efeee9;
+      vertical-align: top;
+    }
+    tbody tr {
+      cursor: pointer;
+      transition: background 0.1s ease;
+    }
+    tbody tr:hover { background: #f9f9f7; }
+    tbody tr.selected { background: var(--accent-soft); }
+
+    .pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    .pager button {
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .pager button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Notion Q3 2026 | SDR Call List Dashboard</h1>
+        <p>All 1,200 flagged accounts ranked 1 to 1,200, synced with the shared Google Sheet.</p>
+      </div>
+      <a class="sheet-link" href="https://docs.google.com/spreadsheets/d/16UdmYOzeUaXuewI2iCBj36ehWuHE5qGm9BHcSibHccU/edit?usp=drivesdk" target="_blank" rel="noopener">
+        Open Shared Google Sheet
+      </a>
+    </header>
+
+    <div class="stats-grid" id="statsGrid"></div>
+
+    <section class="panel">
+      <h2>Account Lookup</h2>
+      <div class="lookup-controls">
+        <input
+          type="text"
+          id="accountInput"
+          placeholder="Type Account ID (e.g. ACC-10415, acc-10918, or pasted with spaces)"
+          autocomplete="off"
+        />
+        <button class="primary" id="lookupBtn" type="button">Look Up Account</button>
+        <select id="accountDropdown" aria-label="Pick an account from the list">
+          <option value="">Or pick an account by workspace name / ID...</option>
+        </select>
+      </div>
+      <div id="lookupResult"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Call Queue (Sorted by Rank)</h2>
+      <div class="filters" id="filterBar"></div>
+      <div class="table-meta">
+        <span id="tableCount"></span>
+        <span>Click any row to inspect it in the lookup card above.</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Account ID</th>
+              <th>Workspace</th>
+              <th>Type</th>
+              <th>Rep</th>
+              <th>Score</th>
+              <th>Band</th>
+              <th>Status</th>
+              <th>Reason</th>
+            </tr>
+          </thead>
+          <tbody id="queueBody"></tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <button id="prevPage" type="button">Previous</button>
+        <span id="pageInfo"></span>
+        <button id="nextPage" type="button">Next</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="./data.js"></script>
+  <script>
+    const DATA = window.CALL_LIST_DATA || [];
+    const BY_ID = new Map(DATA.map((d) => [d.account_id.toUpperCase(), d]));
+
+    let activeFilter = 'all';
+    let selectedId = null;
+    let currentPage = 1;
+    const PAGE_SIZE = 25;
+
+    function bandClass(band) {
+      if (band === 'Call first') return 'badge-call-first';
+      if (band === 'Call this week') return 'badge-call-week';
+      if (band === 'Do Not Contact') return 'badge-dnc';
+      return 'badge-nurture';
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderStats() {
+      const callNow80 = DATA.filter((d) => d.score >= 80).length;
+      const callFirst = DATA.filter((d) => d.band === 'Call first').length;
+      const paying = DATA.filter((d) => d.converted_to_paid).length;
+      const topEdu = DATA.find((d) => d.domain_type === 'university' || d.domain_type === 'k12_school');
+
+      const stats = [
+        { label: 'Total Accounts', value: DATA.length.toLocaleString() },
+        { label: 'Call Now (80-100)', value: callNow80.toLocaleString() },
+        { label: 'Call First Band', value: callFirst.toLocaleString() },
+        { label: 'Already Paying', value: paying.toLocaleString() },
+        { label: 'Top School Rank', value: topEdu ? `#${topEdu.rank}` : 'N/A' },
+      ];
+
+      document.getElementById('statsGrid').innerHTML = stats
+        .map((s) => `<div class="stat-card"><div class="stat-label">${s.label}</div><div class="stat-value">${s.value}</div></div>`)
+        .join('');
+    }
+
+    function populateDropdown() {
+      const select = document.getElementById('accountDropdown');
+      const frag = document.createDocumentFragment();
+      for (const row of DATA) {
+        const opt = document.createElement('option');
+        opt.value = row.account_id;
+        const paidTag = row.converted_to_paid ? ' [ALREADY PAYING]' : '';
+        opt.textContent = `#${row.rank} | ${row.workspace_name} (${row.account_id}) - Score ${row.score}${paidTag}`;
+        frag.appendChild(opt);
+      }
+      select.appendChild(frag);
+    }
+
+    function renderLookup(query) {
+      const container = document.getElementById('lookupResult');
+      const cleaned = String(query || '').trim().toUpperCase();
+
+      if (!cleaned) {
+        container.innerHTML = `<div style="color:var(--muted);font-size:14px;">Enter an account ID above or pick a workspace from the dropdown to inspect its rank, score, band, and call reason.</div>`;
+        selectedId = null;
+        return;
+      }
+
+      const acc = BY_ID.get(cleaned);
+      if (!acc) {
+        selectedId = null;
+        container.innerHTML = `
+          <div class="not-found" role="alert">
+            Account <strong>${escapeHtml(cleaned)}</strong> is not in this Q3 2026 call list. It has no score on record.
+          </div>
+        `;
+        renderTable();
+        return;
+      }
+
+      selectedId = acc.account_id;
+      document.getElementById('accountInput').value = acc.account_id;
+      document.getElementById('accountDropdown').value = acc.account_id;
+
+      const payingBadge = acc.converted_to_paid
+        ? `<span class="badge badge-paying">&#10003; Already Paying Customer (${escapeHtml(acc.converted_plan || 'Paid')})</span>`
+        : '';
+
+      const payingBanner = acc.converted_to_paid
+        ? `<div class="paying-alert"><span>&#10003;</span><span>Existing paying customer on the <strong>${escapeHtml(acc.converted_plan)}</strong> plan (converted ${escapeHtml(acc.conversion_date)}). Check account status before dialing.</span></div>`
+        : '';
+
+      const callNowNote = acc.score >= 80 ? ' (Call now: 80-100)' : '';
+
+      container.innerHTML = `
+        <div class="result-card" id="activeLookupCard">
+          <div class="result-header">
+            <div>
+              <h3 class="result-title">${escapeHtml(acc.workspace_name)} <span style="color:var(--muted);font-weight:500;font-size:16px;">(${escapeHtml(acc.account_id)})</span></h3>
+              <div class="result-sub">
+                Domain: <strong>${escapeHtml(acc.company_domain)}</strong> &middot;
+                Type: <strong>${escapeHtml(acc.domain_type)}</strong> &middot;
+                Rep Owner: <strong>${escapeHtml(acc.rep_owner)}</strong>
+              </div>
+            </div>
+            <div class="badge-row">
+              ${payingBadge}
+              <span class="badge badge-domain">${escapeHtml(acc.domain_type)}</span>
+            </div>
+          </div>
+
+          ${payingBanner}
+
+          <div class="metrics-row">
+            <div class="metric-box">
+              <div class="k">Rank</div>
+              <div class="v">#${acc.rank} <span style="font-size:14px;color:var(--muted);font-weight:500;">of ${DATA.length.toLocaleString()}</span></div>
+            </div>
+            <div class="metric-box">
+              <div class="k">Score</div>
+              <div class="v">${acc.score} <span style="font-size:14px;color:var(--muted);font-weight:500;">/ 100</span></div>
+            </div>
+            <div class="metric-box">
+              <div class="k">Call Priority Band</div>
+              <div class="v" style="margin-top:6px;">
+                <span class="badge ${bandClass(acc.band)}" style="font-size:14px;padding:5px 12px;">${escapeHtml(acc.band)}${callNowNote}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reason-box">
+            <div class="k">One-Line Call Reason</div>
+            <div class="v">${escapeHtml(acc.reason)}</div>
+          </div>
+        </div>
+      `;
+
+      renderTable();
+    }
+
+    function getFilteredRows() {
+      switch (activeFilter) {
+        case 'call_now': return DATA.filter((d) => d.score >= 80);
+        case 'call_first': return DATA.filter((d) => d.band === 'Call first');
+        case 'call_week': return DATA.filter((d) => d.band === 'Call this week');
+        case 'nurture': return DATA.filter((d) => d.band === 'Nurture');
+        case 'dnc': return DATA.filter((d) => d.band === 'Do Not Contact');
+        case 'paying': return DATA.filter((d) => d.converted_to_paid);
+        case 'edu': return DATA.filter((d) => d.domain_type === 'university' || d.domain_type === 'k12_school');
+        default: return DATA;
+      }
+    }
+
+    function renderFilters() {
+      const filters = [
+        { id: 'all', label: `All (${DATA.length})` },
+        { id: 'call_now', label: `Call now: 80-100 (${DATA.filter((d) => d.score >= 80).length})` },
+        { id: 'call_first', label: `Call first (${DATA.filter((d) => d.band === 'Call first').length})` },
+        { id: 'call_week', label: `Call this week (${DATA.filter((d) => d.band === 'Call this week').length})` },
+        { id: 'nurture', label: `Nurture (${DATA.filter((d) => d.band === 'Nurture').length})` },
+        { id: 'dnc', label: `Do Not Contact (${DATA.filter((d) => d.band === 'Do Not Contact').length})` },
+        { id: 'paying', label: `Already Paying (${DATA.filter((d) => d.converted_to_paid).length})` },
+        { id: 'edu', label: `University & K-12 (${DATA.filter((d) => d.domain_type === 'university' || d.domain_type === 'k12_school').length})` },
+      ];
+
+      const bar = document.getElementById('filterBar');
+      bar.innerHTML = filters
+        .map((f) => `<button type="button" class="filter-btn ${activeFilter === f.id ? 'active' : ''}" data-filter="${f.id}">${f.label}</button>`)
+        .join('');
+
+      bar.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          currentPage = 1;
+          renderFilters();
+          renderTable();
+        });
+      });
+    }
+
+    function renderTable() {
+      const rows = getFilteredRows();
+      const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const slice = rows.slice(start, start + PAGE_SIZE);
+
+      document.getElementById('tableCount').textContent = `Showing ${rows.length === 0 ? 0 : start + 1}-${Math.min(start + PAGE_SIZE, rows.length)} of ${rows.length.toLocaleString()} accounts`;
+      document.getElementById('pageInfo').textContent = `Page ${currentPage} of ${totalPages}`;
+      document.getElementById('prevPage').disabled = currentPage <= 1;
+      document.getElementById('nextPage').disabled = currentPage >= totalPages;
+
+      const tbody = document.getElementById('queueBody');
+      tbody.innerHTML = slice
+        .map((r) => `
+          <tr data-id="${escapeHtml(r.account_id)}" class="${selectedId === r.account_id ? 'selected' : ''}">
+            <td><strong>#${r.rank}</strong></td>
+            <td><code>${escapeHtml(r.account_id)}</code></td>
+            <td>${escapeHtml(r.workspace_name)}</td>
+            <td>${escapeHtml(r.domain_type)}</td>
+            <td>${escapeHtml(r.rep_owner)}</td>
+            <td><strong>${r.score}</strong></td>
+            <td><span class="badge ${bandClass(r.band)}">${escapeHtml(r.band)}</span></td>
+            <td>${r.converted_to_paid ? `<span class="badge badge-paying" style="padding:3px 8px;font-size:11px;">Paying (${escapeHtml(r.converted_plan)})</span>` : '<span style="color:var(--muted);font-size:12px;">Free</span>'}</td>
+            <td>${escapeHtml(r.reason)}</td>
+          </tr>
+        `)
+        .join('');
+
+      tbody.querySelectorAll('tr').forEach((tr) => {
+        tr.addEventListener('click', () => {
+          renderLookup(tr.dataset.id);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+    }
+
+    document.getElementById('lookupBtn').addEventListener('click', () => {
+      renderLookup(document.getElementById('accountInput').value);
+    });
+    document.getElementById('accountInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') renderLookup(e.target.value);
+    });
+    document.getElementById('accountDropdown').addEventListener('change', (e) => {
+      if (e.target.value) renderLookup(e.target.value);
+    });
+    document.getElementById('prevPage').addEventListener('click', () => {
+      if (currentPage > 1) { currentPage--; renderTable(); }
+    });
+    document.getElementById('nextPage').addEventListener('click', () => {
+      currentPage++; renderTable();
+    });
+
+    renderStats();
+    populateDropdown();
+    renderFilters();
+    const initialId = new URLSearchParams(window.location.search).get('id') || '';
+    renderLookup(initialId);
+    renderTable();
+  </script>
+</body>
+</html>
