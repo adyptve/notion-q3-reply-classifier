@@ -3,316 +3,376 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Notion Q3 2026 | SDR Call List Dashboard</title>
+  <title>Call List · Notion Q3 2026</title>
   <style>
     :root {
-      --bg: #f7f6f3;
-      --surface: #ffffff;
-      --border: #e5e4df;
-      --text: #1f1f1f;
-      --muted: #6b6b67;
-      --accent: #2383e2;
-      --accent-soft: #eef5fd;
-      --green: #0f7b6c;
-      --green-bg: #e7f6f2;
-      --green-border: #9fd8cb;
-      --amber: #b45309;
-      --amber-bg: #fef3c7;
-      --red: #c53030;
-      --red-bg: #fde8e8;
-      --slate: #4b5563;
-      --slate-bg: #f3f4f6;
-      --radius: 10px;
+      --canvas: #f5f5f7;
+      --card: #ffffff;
+      --ink: #1d1d1f;
+      --secondary: #6e6e73;
+      --tertiary: #86868b;
+      --hairline: #e8e8ed;
+      --hairline-soft: #f0f0f3;
+      --control-bg: #f2f2f5;
+      --blue: #0071e3;
+      --blue-hover: #0077ed;
+      --green: #16794f;
+      --green-bg: #eaf7f0;
+      --red: #c9342c;
+      --red-bg: #fdeeee;
+      --amber: #9a5b13;
+      --amber-bg: #fef6e7;
+      --slate: #515154;
+      --slate-bg: #f2f2f5;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.04);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 9px;
     }
 
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      font-variant-numeric: tabular-nums;
       line-height: 1.45;
     }
 
-    .container {
-      max-width: 1120px;
+    .page {
+      max-width: 1040px;
       margin: 0 auto;
-      padding: 24px 20px 48px;
+      padding: 36px 24px 64px;
     }
 
-    header {
+    /* Header */
+    .header {
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 12px;
-      margin-bottom: 20px;
+      gap: 16px;
+      margin-bottom: 24px;
     }
-    header h1 {
-      margin: 0;
-      font-size: 24px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-    header p {
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-    .sheet-link {
-      font-size: 13px;
-      color: var(--accent);
-      text-decoration: none;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 7px 12px;
-      border-radius: 8px;
-      font-weight: 500;
-    }
-    .sheet-link:hover { background: var(--accent-soft); }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 12px 14px;
-    }
-    .stat-label {
-      font-size: 12px;
-      color: var(--muted);
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      color: var(--tertiary);
+      margin-bottom: 4px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+    }
+    .summary-strip {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--secondary);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+    .summary-strip strong {
+      color: var(--ink);
       font-weight: 600;
     }
-    .stat-value {
-      font-size: 22px;
-      font-weight: 700;
-      margin-top: 2px;
+    .sheet-link {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--blue);
+      text-decoration: none;
+      white-space: nowrap;
+      padding: 6px 2px;
     }
+    .sheet-link:hover { text-decoration: underline; }
 
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
+    /* Surface Card */
+    .surface {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 24px 28px;
       margin-bottom: 20px;
     }
-    .panel h2 {
-      margin: 0 0 12px;
-      font-size: 16px;
-      font-weight: 700;
-    }
 
-    .lookup-controls {
+    /* Search & Picker */
+    .lookup-bar {
       display: grid;
-      grid-template-columns: 1.2fr auto 1.3fr;
+      grid-template-columns: 1.15fr auto 1.15fr;
       gap: 10px;
       align-items: center;
-      margin-bottom: 16px;
     }
-    @media (max-width: 780px) {
-      .lookup-controls { grid-template-columns: 1fr; }
+    @media (max-width: 760px) {
+      .lookup-bar { grid-template-columns: 1fr; }
+    }
+
+    .input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      width: 15px;
+      height: 15px;
+      color: var(--tertiary);
+      pointer-events: none;
     }
 
     input[type="text"], select {
       width: 100%;
-      padding: 10px 12px;
+      height: 40px;
+      font-family: inherit;
       font-size: 14px;
-      border: 1px solid #d1d0cb;
-      border-radius: 8px;
-      background: #fff;
-      color: var(--text);
+      color: var(--ink);
+      background: var(--control-bg);
+      border: 1px solid transparent;
+      border-radius: 10px;
       outline: none;
+      transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     }
+    input[type="text"] {
+      padding: 0 14px 0 36px;
+    }
+    select {
+      padding: 0 32px 0 12px;
+      cursor: pointer;
+    }
+    input[type="text"]::placeholder { color: var(--tertiary); }
     input[type="text"]:focus, select:focus {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(35, 131, 226, 0.14);
+      background: #ffffff;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3.5px rgba(0, 113, 227, 0.14);
     }
 
-    button.primary {
-      padding: 10px 18px;
+    .btn-primary {
+      height: 40px;
+      padding: 0 18px;
+      font-family: inherit;
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 500;
+      color: #ffffff;
+      background: var(--ink);
       border: none;
-      border-radius: 8px;
-      background: var(--text);
-      color: #fff;
+      border-radius: 10px;
       cursor: pointer;
       white-space: nowrap;
+      transition: opacity 0.15s ease;
     }
-    button.primary:hover { background: #373737; }
+    .btn-primary:hover { opacity: 0.86; }
 
-    .not-found {
-      padding: 14px 16px;
-      border-radius: 8px;
-      background: var(--amber-bg);
-      border: 1px solid #f5d08a;
-      color: #7c2d12;
+    /* Lookup Result */
+    .result-area {
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid var(--hairline);
+    }
+    .empty-state {
       font-size: 14px;
+      color: var(--secondary);
+    }
+    .not-found {
+      font-size: 14px;
+      color: var(--amber);
+      background: var(--amber-bg);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
       font-weight: 500;
     }
 
-    .result-card {
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px 20px;
-      background: #fcfcfb;
-    }
-    .result-header {
+    .account-head {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 12px;
-      margin-bottom: 14px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
+      gap: 12px 20px;
+      margin-bottom: 22px;
     }
-    .result-title {
-      font-size: 20px;
-      font-weight: 700;
-      margin: 0;
-    }
-    .result-sub {
-      margin-top: 4px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .badge-row {
+    .account-name-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.01em;
-    }
-    .badge-paying {
-      background: var(--green-bg);
-      color: var(--green);
-      border: 1.5px solid var(--green-border);
-      padding: 6px 12px;
-      font-size: 13px;
-    }
-    .badge-call-first { background: #fee2e2; color: #b91c1c; }
-    .badge-call-week { background: #fef3c7; color: #92400e; }
-    .badge-nurture { background: var(--slate-bg); color: var(--slate); }
-    .badge-dnc { background: #1f2937; color: #ffffff; }
-    .badge-domain { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
-
-    .paying-alert {
-      display: flex;
-      align-items: center;
+      align-items: baseline;
       gap: 10px;
-      padding: 10px 14px;
-      margin-bottom: 14px;
-      border-radius: 8px;
-      background: var(--green-bg);
-      border: 1px solid var(--green-border);
-      color: #0b5d52;
-      font-size: 13.5px;
+    }
+    .account-name {
+      margin: 0;
+      font-size: 24px;
       font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .account-id-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      color: var(--secondary);
+    }
+    .account-meta {
+      margin-top: 4px;
+      font-size: 13.5px;
+      color: var(--secondary);
     }
 
-    .metrics-row {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 14px;
+    .paying-block {
+      text-align: right;
     }
     @media (max-width: 640px) {
-      .metrics-row { grid-template-columns: 1fr; }
+      .paying-block { text-align: left; }
     }
-    .metric-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 14px;
-    }
-    .metric-box .k {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      font-weight: 700;
-    }
-    .metric-box .v {
-      font-size: 20px;
-      font-weight: 700;
-      margin-top: 4px;
-    }
-
-    .reason-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: 8px;
-      padding: 12px 14px;
-    }
-    .reason-box .k {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-    .reason-box .v {
-      font-size: 15px;
-      font-weight: 500;
-      color: var(--text);
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-    .filter-btn {
-      padding: 7px 12px;
+    .paying-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--green-bg);
+      color: var(--green);
       font-size: 13px;
       font-weight: 600;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      cursor: pointer;
     }
-    .filter-btn:hover { background: var(--bg); }
-    .filter-btn.active {
-      background: var(--text);
-      color: #fff;
-      border-color: var(--text);
+    .paying-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      display: inline-block;
+    }
+    .paying-sub {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--secondary);
     }
 
-    .table-meta {
+    /* Spec-style 3-column metrics */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      padding: 16px 0;
+      border-top: 1px solid var(--hairline-soft);
+      border-bottom: 1px solid var(--hairline-soft);
+      margin-bottom: 18px;
+    }
+    @media (max-width: 600px) {
+      .spec-grid { grid-template-columns: 1fr; gap: 14px; }
+    }
+    .spec-item {
+      padding: 0 20px;
+      border-right: 1px solid var(--hairline-soft);
+    }
+    .spec-item:first-child { padding-left: 0; }
+    .spec-item:last-child { border-right: none; padding-right: 0; }
+    @media (max-width: 600px) {
+      .spec-item { padding: 0; border-right: none; }
+    }
+    .spec-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--tertiary);
+      margin-bottom: 6px;
+    }
+    .spec-value {
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
       display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .spec-unit {
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--secondary);
+    }
+
+    .reason-strip {
+      background: var(--canvas);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+    }
+    .reason-strip .spec-label { margin-bottom: 4px; }
+    .reason-text {
+      font-size: 15px;
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    /* Badges */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .pill-lg {
+      padding: 5px 12px;
+      font-size: 13.5px;
+    }
+    .pill-call-first { background: var(--red-bg); color: var(--red); }
+    .pill-call-week { background: var(--amber-bg); color: var(--amber); }
+    .pill-nurture { background: var(--slate-bg); color: var(--slate); }
+    .pill-dnc { background: var(--ink); color: #ffffff; }
+    .pill-paying { background: var(--green-bg); color: var(--green); }
+
+    /* Queue Controls */
+    .queue-toolbar {
+      display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .segmented {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 2px;
+      background: var(--control-bg);
+      padding: 3px;
+      border-radius: 10px;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--secondary);
+      font-family: inherit;
       font-size: 13px;
-      color: var(--muted);
-    }
-    .table-wrap {
-      overflow-x: auto;
-      border: 1px solid var(--border);
+      font-weight: 500;
+      padding: 6px 11px;
       border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
     }
+    .seg-btn:hover { color: var(--ink); }
+    .seg-btn.active {
+      background: #ffffff;
+      color: var(--ink);
+      font-weight: 600;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    .type-select {
+      width: auto;
+      min-width: 190px;
+      height: 36px;
+      font-size: 13px;
+    }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -320,94 +380,120 @@
     }
     th {
       text-align: left;
-      padding: 10px 12px;
-      background: #f5f4f0;
-      border-bottom: 1px solid var(--border);
-      font-size: 12px;
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
+      color: var(--tertiary);
       white-space: nowrap;
     }
     td {
-      padding: 10px 12px;
-      border-bottom: 1px solid #efeee9;
-      vertical-align: top;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--hairline-soft);
+      vertical-align: middle;
+    }
+    th:first-child, td:first-child { padding-left: 12px; white-space: nowrap; }
+    th:last-child, td:last-child { padding-right: 12px; }
+    td.reason-col {
+      color: var(--secondary);
+      max-width: 340px;
+      line-height: 1.4;
     }
     tbody tr {
       cursor: pointer;
       transition: background 0.1s ease;
     }
-    tbody tr:hover { background: #f9f9f7; }
-    tbody tr.selected { background: var(--accent-soft); }
+    tbody tr:hover { background: #fafafa; }
+    tbody tr.selected { background: #f2f8ff; }
 
-    .pager {
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      color: var(--secondary);
+      white-space: nowrap;
+    }
+    .muted-cell { color: var(--tertiary); font-size: 12.5px; }
+
+    /* Footer / Pager */
+    .table-footer {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-top: 12px;
+      margin-top: 16px;
       font-size: 13px;
+      color: var(--secondary);
     }
-    .pager button {
-      padding: 6px 12px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      border-radius: 6px;
+    .pager-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .pager-btn {
+      height: 32px;
+      padding: 0 12px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--control-bg);
+      border: none;
+      border-radius: 8px;
       cursor: pointer;
-      font-weight: 600;
     }
-    .pager button:disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-    }
+    .pager-btn:hover:not(:disabled) { background: #e6e6eb; }
+    .pager-btn:disabled { opacity: 0.4; cursor: default; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
+  <div class="page">
+    <header class="header">
       <div>
-        <h1>Notion Q3 2026 | SDR Call List Dashboard</h1>
-        <p>All 1,200 flagged accounts ranked 1 to 1,200, synced with the shared Google Sheet.</p>
+        <div class="eyebrow">Notion Q3 2026</div>
+        <h1>Call List</h1>
+        <div class="summary-strip" id="summaryStrip"></div>
       </div>
       <a class="sheet-link" href="https://docs.google.com/spreadsheets/d/16UdmYOzeUaXuewI2iCBj36ehWuHE5qGm9BHcSibHccU/edit?usp=drivesdk" target="_blank" rel="noopener">
-        Open Shared Google Sheet
+        Open Google Sheet &#8599;
       </a>
     </header>
 
-    <div class="stats-grid" id="statsGrid"></div>
-
-    <section class="panel">
-      <h2>Account Lookup</h2>
-      <div class="lookup-controls">
-        <input
-          type="text"
-          id="accountInput"
-          placeholder="Type Account ID (e.g. ACC-10415, acc-10918, or pasted with spaces)"
-          autocomplete="off"
-        />
-        <button class="primary" id="lookupBtn" type="button">Look Up Account</button>
-        <select id="accountDropdown" aria-label="Pick an account from the list">
-          <option value="">Or pick an account by workspace name / ID...</option>
+    <section class="surface">
+      <div class="lookup-bar">
+        <div class="input-wrap">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="9" r="6"></circle>
+            <line x1="13.5" y1="13.5" x2="17.5" y2="17.5" stroke-linecap="round"></line>
+          </svg>
+          <input
+            type="text"
+            id="accountInput"
+            placeholder="Search by Account ID (e.g. ACC-10415)"
+            autocomplete="off"
+          />
+        </div>
+        <button class="btn-primary" id="lookupBtn" type="button">Look up</button>
+        <select id="accountDropdown" aria-label="Pick a workspace">
+          <option value="">Pick a workspace...</option>
         </select>
       </div>
-      <div id="lookupResult"></div>
+      <div class="result-area" id="lookupResult"></div>
     </section>
 
-    <section class="panel">
-      <h2>Call Queue (Sorted by Rank)</h2>
-      <div class="filters" id="filterBar"></div>
-      <div class="table-meta">
-        <span id="tableCount"></span>
-        <span>Click any row to inspect it in the lookup card above.</span>
+    <section class="surface">
+      <div class="queue-toolbar">
+        <div class="segmented" id="bandSegments" role="tablist" aria-label="Filter by band"></div>
+        <select id="typeFilter" class="type-select" aria-label="Filter by account type"></select>
       </div>
+
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Rank</th>
-              <th>Account ID</th>
+              <th>ID</th>
               <th>Workspace</th>
-              <th>Type</th>
               <th>Rep</th>
               <th>Score</th>
               <th>Band</th>
@@ -418,10 +504,14 @@
           <tbody id="queueBody"></tbody>
         </table>
       </div>
-      <div class="pager">
-        <button id="prevPage" type="button">Previous</button>
-        <span id="pageInfo"></span>
-        <button id="nextPage" type="button">Next</button>
+
+      <div class="table-footer">
+        <span id="tableCount"></span>
+        <div class="pager-controls">
+          <button class="pager-btn" id="prevPage" type="button">Previous</button>
+          <span id="pageInfo"></span>
+          <button class="pager-btn" id="nextPage" type="button">Next</button>
+        </div>
       </div>
     </section>
   </div>
@@ -431,17 +521,11 @@
     const DATA = window.CALL_LIST_DATA || [];
     const BY_ID = new Map(DATA.map((d) => [d.account_id.toUpperCase(), d]));
 
-    let activeFilter = 'all';
+    let bandFilter = 'all';
+    let typeFilter = 'all';
     let selectedId = null;
     let currentPage = 1;
-    const PAGE_SIZE = 25;
-
-    function bandClass(band) {
-      if (band === 'Call first') return 'badge-call-first';
-      if (band === 'Call this week') return 'badge-call-week';
-      if (band === 'Do Not Contact') return 'badge-dnc';
-      return 'badge-nurture';
-    }
+    const PAGE_SIZE = 20;
 
     function escapeHtml(str) {
       return String(str ?? '')
@@ -451,23 +535,33 @@
         .replace(/"/g, '&quot;');
     }
 
-    function renderStats() {
-      const callNow80 = DATA.filter((d) => d.score >= 80).length;
-      const callFirst = DATA.filter((d) => d.band === 'Call first').length;
+    function formatDate(iso) {
+      if (!iso) return '';
+      const d = new Date(iso + 'T00:00:00');
+      if (Number.isNaN(d.getTime())) return iso;
+      return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    }
+
+    function pillClass(band) {
+      if (band === 'Call first') return 'pill-call-first';
+      if (band === 'Call this week') return 'pill-call-week';
+      if (band === 'Do Not Contact') return 'pill-dnc';
+      return 'pill-nurture';
+    }
+
+    function renderSummary() {
+      const callNow = DATA.filter((d) => d.score >= 80).length;
       const paying = DATA.filter((d) => d.converted_to_paid).length;
       const topEdu = DATA.find((d) => d.domain_type === 'university' || d.domain_type === 'k12_school');
-
-      const stats = [
-        { label: 'Total Accounts', value: DATA.length.toLocaleString() },
-        { label: 'Call Now (80-100)', value: callNow80.toLocaleString() },
-        { label: 'Call First Band', value: callFirst.toLocaleString() },
-        { label: 'Already Paying', value: paying.toLocaleString() },
-        { label: 'Top School Rank', value: topEdu ? `#${topEdu.rank}` : 'N/A' },
-      ];
-
-      document.getElementById('statsGrid').innerHTML = stats
-        .map((s) => `<div class="stat-card"><div class="stat-label">${s.label}</div><div class="stat-value">${s.value}</div></div>`)
-        .join('');
+      document.getElementById('summaryStrip').innerHTML = `
+        <span><strong>${DATA.length.toLocaleString()}</strong> accounts</span>
+        <span>&middot;</span>
+        <span><strong>${callNow}</strong> call now (80-100)</span>
+        <span>&middot;</span>
+        <span><strong>${paying}</strong> already paying</span>
+        <span>&middot;</span>
+        <span>Top school <strong>#${topEdu ? topEdu.rank : 'N/A'}</strong></span>
+      `;
     }
 
     function populateDropdown() {
@@ -476,11 +570,58 @@
       for (const row of DATA) {
         const opt = document.createElement('option');
         opt.value = row.account_id;
-        const paidTag = row.converted_to_paid ? ' [ALREADY PAYING]' : '';
-        opt.textContent = `#${row.rank} | ${row.workspace_name} (${row.account_id}) - Score ${row.score}${paidTag}`;
+        opt.textContent = `${row.workspace_name} · ${row.account_id} (#${row.rank})`;
         frag.appendChild(opt);
       }
       select.appendChild(frag);
+    }
+
+    function renderControls() {
+      const segs = [
+        { id: 'all', label: 'All' },
+        { id: 'call_now', label: `Call now (${DATA.filter((d) => d.score >= 80).length})` },
+        { id: 'call_first', label: `Call first (${DATA.filter((d) => d.band === 'Call first').length})` },
+        { id: 'call_week', label: `Call this week (${DATA.filter((d) => d.band === 'Call this week').length})` },
+        { id: 'nurture', label: `Nurture (${DATA.filter((d) => d.band === 'Nurture').length})` },
+        { id: 'dnc', label: `Do Not Contact (${DATA.filter((d) => d.band === 'Do Not Contact').length})` },
+      ];
+
+      const bar = document.getElementById('bandSegments');
+      bar.innerHTML = segs
+        .map((s) => `<button type="button" class="seg-btn ${bandFilter === s.id ? 'active' : ''}" data-band="${s.id}">${s.label}</button>`)
+        .join('');
+
+      bar.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          bandFilter = btn.dataset.band;
+          currentPage = 1;
+          renderControls();
+          renderTable();
+        });
+      });
+
+      const typeSel = document.getElementById('typeFilter');
+      if (!typeSel.options.length) {
+        const opts = [
+          { id: 'all', label: 'All account types' },
+          { id: 'company', label: `Company (${DATA.filter((d) => d.domain_type === 'company').length})` },
+          { id: 'edu', label: `University & K-12 (${DATA.filter((d) => d.domain_type === 'university' || d.domain_type === 'k12_school').length})` },
+          { id: 'personal', label: `Personal (${DATA.filter((d) => d.domain_type === 'personal').length})` },
+          { id: 'paying', label: `Already paying (${DATA.filter((d) => d.converted_to_paid).length})` },
+        ];
+        for (const o of opts) {
+          const el = document.createElement('option');
+          el.value = o.id;
+          el.textContent = o.label;
+          typeSel.appendChild(el);
+        }
+        typeSel.addEventListener('change', (e) => {
+          typeFilter = e.target.value;
+          currentPage = 1;
+          renderTable();
+        });
+      }
+      typeSel.value = typeFilter;
     }
 
     function renderLookup(query) {
@@ -488,8 +629,9 @@
       const cleaned = String(query || '').trim().toUpperCase();
 
       if (!cleaned) {
-        container.innerHTML = `<div style="color:var(--muted);font-size:14px;">Enter an account ID above or pick a workspace from the dropdown to inspect its rank, score, band, and call reason.</div>`;
         selectedId = null;
+        container.innerHTML = `<div class="empty-state">Enter an account ID or pick a workspace to see its rank, score, band, and call reason.</div>`;
+        renderTable();
         return;
       }
 
@@ -498,7 +640,7 @@
         selectedId = null;
         container.innerHTML = `
           <div class="not-found" role="alert">
-            Account <strong>${escapeHtml(cleaned)}</strong> is not in this Q3 2026 call list. It has no score on record.
+            <strong>${escapeHtml(cleaned)}</strong> is not in the Q3 2026 call list. No score on record.
           </div>
         `;
         renderTable();
@@ -509,56 +651,54 @@
       document.getElementById('accountInput').value = acc.account_id;
       document.getElementById('accountDropdown').value = acc.account_id;
 
-      const payingBadge = acc.converted_to_paid
-        ? `<span class="badge badge-paying">&#10003; Already Paying Customer (${escapeHtml(acc.converted_plan || 'Paid')})</span>`
+      const payingHtml = acc.converted_to_paid
+        ? `
+          <div class="paying-block">
+            <div class="paying-pill"><span class="paying-dot"></span>Already paying &middot; ${escapeHtml(acc.converted_plan || 'Paid')}</div>
+            <div class="paying-sub">Converted ${escapeHtml(formatDate(acc.conversion_date))}. Existing customer, do not cold-call.</div>
+          </div>
+        `
         : '';
 
-      const payingBanner = acc.converted_to_paid
-        ? `<div class="paying-alert"><span>&#10003;</span><span>Existing paying customer on the <strong>${escapeHtml(acc.converted_plan)}</strong> plan (converted ${escapeHtml(acc.conversion_date)}). Check account status before dialing.</span></div>`
+      const tierNote = acc.score >= 80
+        ? `<span class="spec-unit">Call now (80-100)</span>`
         : '';
-
-      const callNowNote = acc.score >= 80 ? ' (Call now: 80-100)' : '';
 
       container.innerHTML = `
-        <div class="result-card" id="activeLookupCard">
-          <div class="result-header">
-            <div>
-              <h3 class="result-title">${escapeHtml(acc.workspace_name)} <span style="color:var(--muted);font-weight:500;font-size:16px;">(${escapeHtml(acc.account_id)})</span></h3>
-              <div class="result-sub">
-                Domain: <strong>${escapeHtml(acc.company_domain)}</strong> &middot;
-                Type: <strong>${escapeHtml(acc.domain_type)}</strong> &middot;
-                Rep Owner: <strong>${escapeHtml(acc.rep_owner)}</strong>
-              </div>
+        <div class="account-head">
+          <div>
+            <div class="account-name-row">
+              <h2 class="account-name">${escapeHtml(acc.workspace_name)}</h2>
+              <span class="account-id-tag">${escapeHtml(acc.account_id)}</span>
             </div>
-            <div class="badge-row">
-              ${payingBadge}
-              <span class="badge badge-domain">${escapeHtml(acc.domain_type)}</span>
+            <div class="account-meta">
+              ${escapeHtml(acc.company_domain)} &middot; ${escapeHtml(acc.domain_type)} &middot; Owner: ${escapeHtml(acc.rep_owner)}
             </div>
           </div>
+          ${payingHtml}
+        </div>
 
-          ${payingBanner}
-
-          <div class="metrics-row">
-            <div class="metric-box">
-              <div class="k">Rank</div>
-              <div class="v">#${acc.rank} <span style="font-size:14px;color:var(--muted);font-weight:500;">of ${DATA.length.toLocaleString()}</span></div>
-            </div>
-            <div class="metric-box">
-              <div class="k">Score</div>
-              <div class="v">${acc.score} <span style="font-size:14px;color:var(--muted);font-weight:500;">/ 100</span></div>
-            </div>
-            <div class="metric-box">
-              <div class="k">Call Priority Band</div>
-              <div class="v" style="margin-top:6px;">
-                <span class="badge ${bandClass(acc.band)}" style="font-size:14px;padding:5px 12px;">${escapeHtml(acc.band)}${callNowNote}</span>
-              </div>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <div class="spec-label">Rank</div>
+            <div class="spec-value">#${acc.rank} <span class="spec-unit">of ${DATA.length.toLocaleString()}</span></div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Score</div>
+            <div class="spec-value">${acc.score} <span class="spec-unit">/ 100</span></div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Call Priority Band</div>
+            <div class="spec-value" style="align-items:center;flex-wrap:wrap;gap:8px;">
+              <span class="pill pill-lg ${pillClass(acc.band)}">${escapeHtml(acc.band)}</span>
+              ${tierNote}
             </div>
           </div>
+        </div>
 
-          <div class="reason-box">
-            <div class="k">One-Line Call Reason</div>
-            <div class="v">${escapeHtml(acc.reason)}</div>
-          </div>
+        <div class="reason-strip">
+          <div class="spec-label">Call Reason</div>
+          <div class="reason-text">${escapeHtml(acc.reason)}</div>
         </div>
       `;
 
@@ -566,42 +706,18 @@
     }
 
     function getFilteredRows() {
-      switch (activeFilter) {
-        case 'call_now': return DATA.filter((d) => d.score >= 80);
-        case 'call_first': return DATA.filter((d) => d.band === 'Call first');
-        case 'call_week': return DATA.filter((d) => d.band === 'Call this week');
-        case 'nurture': return DATA.filter((d) => d.band === 'Nurture');
-        case 'dnc': return DATA.filter((d) => d.band === 'Do Not Contact');
-        case 'paying': return DATA.filter((d) => d.converted_to_paid);
-        case 'edu': return DATA.filter((d) => d.domain_type === 'university' || d.domain_type === 'k12_school');
-        default: return DATA;
-      }
-    }
+      return DATA.filter((d) => {
+        if (bandFilter === 'call_now' && d.score < 80) return false;
+        if (bandFilter === 'call_first' && d.band !== 'Call first') return false;
+        if (bandFilter === 'call_week' && d.band !== 'Call this week') return false;
+        if (bandFilter === 'nurture' && d.band !== 'Nurture') return false;
+        if (bandFilter === 'dnc' && d.band !== 'Do Not Contact') return false;
 
-    function renderFilters() {
-      const filters = [
-        { id: 'all', label: `All (${DATA.length})` },
-        { id: 'call_now', label: `Call now: 80-100 (${DATA.filter((d) => d.score >= 80).length})` },
-        { id: 'call_first', label: `Call first (${DATA.filter((d) => d.band === 'Call first').length})` },
-        { id: 'call_week', label: `Call this week (${DATA.filter((d) => d.band === 'Call this week').length})` },
-        { id: 'nurture', label: `Nurture (${DATA.filter((d) => d.band === 'Nurture').length})` },
-        { id: 'dnc', label: `Do Not Contact (${DATA.filter((d) => d.band === 'Do Not Contact').length})` },
-        { id: 'paying', label: `Already Paying (${DATA.filter((d) => d.converted_to_paid).length})` },
-        { id: 'edu', label: `University & K-12 (${DATA.filter((d) => d.domain_type === 'university' || d.domain_type === 'k12_school').length})` },
-      ];
-
-      const bar = document.getElementById('filterBar');
-      bar.innerHTML = filters
-        .map((f) => `<button type="button" class="filter-btn ${activeFilter === f.id ? 'active' : ''}" data-filter="${f.id}">${f.label}</button>`)
-        .join('');
-
-      bar.querySelectorAll('button').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          activeFilter = btn.dataset.filter;
-          currentPage = 1;
-          renderFilters();
-          renderTable();
-        });
+        if (typeFilter === 'company' && d.domain_type !== 'company') return false;
+        if (typeFilter === 'edu' && d.domain_type !== 'university' && d.domain_type !== 'k12_school') return false;
+        if (typeFilter === 'personal' && d.domain_type !== 'personal') return false;
+        if (typeFilter === 'paying' && !d.converted_to_paid) return false;
+        return true;
       });
     }
 
@@ -613,8 +729,10 @@
       const start = (currentPage - 1) * PAGE_SIZE;
       const slice = rows.slice(start, start + PAGE_SIZE);
 
-      document.getElementById('tableCount').textContent = `Showing ${rows.length === 0 ? 0 : start + 1}-${Math.min(start + PAGE_SIZE, rows.length)} of ${rows.length.toLocaleString()} accounts`;
-      document.getElementById('pageInfo').textContent = `Page ${currentPage} of ${totalPages}`;
+      document.getElementById('tableCount').textContent = rows.length === 0
+        ? 'No matching accounts'
+        : `Showing ${start + 1}-${Math.min(start + PAGE_SIZE, rows.length)} of ${rows.length.toLocaleString()}`;
+      document.getElementById('pageInfo').textContent = `${currentPage} / ${totalPages}`;
       document.getElementById('prevPage').disabled = currentPage <= 1;
       document.getElementById('nextPage').disabled = currentPage >= totalPages;
 
@@ -623,14 +741,13 @@
         .map((r) => `
           <tr data-id="${escapeHtml(r.account_id)}" class="${selectedId === r.account_id ? 'selected' : ''}">
             <td><strong>#${r.rank}</strong></td>
-            <td><code>${escapeHtml(r.account_id)}</code></td>
-            <td>${escapeHtml(r.workspace_name)}</td>
-            <td>${escapeHtml(r.domain_type)}</td>
+            <td class="mono">${escapeHtml(r.account_id)}</td>
+            <td><strong>${escapeHtml(r.workspace_name)}</strong></td>
             <td>${escapeHtml(r.rep_owner)}</td>
             <td><strong>${r.score}</strong></td>
-            <td><span class="badge ${bandClass(r.band)}">${escapeHtml(r.band)}</span></td>
-            <td>${r.converted_to_paid ? `<span class="badge badge-paying" style="padding:3px 8px;font-size:11px;">Paying (${escapeHtml(r.converted_plan)})</span>` : '<span style="color:var(--muted);font-size:12px;">Free</span>'}</td>
-            <td>${escapeHtml(r.reason)}</td>
+            <td><span class="pill ${pillClass(r.band)}">${escapeHtml(r.band)}</span></td>
+            <td>${r.converted_to_paid ? `<span class="pill pill-paying">Paying &middot; ${escapeHtml(r.converted_plan)}</span>` : '<span class="muted-cell">Free</span>'}</td>
+            <td class="reason-col">${escapeHtml(r.reason)}</td>
           </tr>
         `)
         .join('');
@@ -659,12 +776,11 @@
       currentPage++; renderTable();
     });
 
-    renderStats();
+    renderSummary();
     populateDropdown();
-    renderFilters();
+    renderControls();
     const initialId = new URLSearchParams(window.location.search).get('id') || '';
     renderLookup(initialId);
-    renderTable();
   </script>
 </body>
 </html>
